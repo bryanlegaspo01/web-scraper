@@ -1,0 +1,15 @@
+development:
+  debug: true
+  headless: false
+  timeout: 30
+
+staging:
+  debug: false
+  headless: true
+  timeout: 45
+
+production:
+  debug: false
+  headless: true
+  timeout: 60
+  retry_attempts: 3

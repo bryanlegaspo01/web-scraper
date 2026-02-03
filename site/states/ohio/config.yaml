@@ -1,0 +1,6 @@
+# Ohio state-level defaults
+state: ohio
+timezone: America/New_York
+defaults:
+  retry_attempts: 3
+  timeout: 30

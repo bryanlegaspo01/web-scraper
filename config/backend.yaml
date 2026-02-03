@@ -1,0 +1,5 @@
+endpoint: ${BACKEND_API_URL}
+api_key: ${BACKEND_API_KEY}
+timeout: 30
+retry_attempts: 3
+retry_delay: 5

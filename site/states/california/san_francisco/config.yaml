@@ -1,0 +1,6 @@
+site:
+  name: san francisco County
+  state: california
+  county: san_francisco
+  url: https://example.gov
+  enabled: true

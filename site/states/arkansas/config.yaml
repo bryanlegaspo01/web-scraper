@@ -1,0 +1,6 @@
+# Arkansas state-level defaults
+state: arkansas
+timezone: America/Chicago
+defaults:
+  retry_attempts: 3
+  timeout: 30
