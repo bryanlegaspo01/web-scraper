@@ -1,0 +1,34 @@
+2026-02-03 23:44:47,240 - __main__ - INFO - ================================================================================
+2026-02-03 23:44:47,241 - __main__ - INFO - Starting Okaloosa County, Florida surplus funds scraper
+2026-02-03 23:44:47,241 - __main__ - INFO - ================================================================================
+2026-02-03 23:44:47,241 - __main__ - INFO - Step 1: Initializing scraper...
+2026-02-03 23:44:47,244 - __main__ - INFO - Step 2: Scraping data...
+2026-02-03 23:44:47,244 - scrapers.states.florida.okaloosa.scraper - INFO - Starting Okaloosa County scrape
+2026-02-03 23:44:47,245 - scrapers.states.florida.okaloosa.scraper - INFO - Fetching https://qpublic.schneidercorp.com/application.aspx?AppID=855&LayerID=15999&PageTypeID=3&PageID=7119&Q=52704862 (attempt 1/3)
+2026-02-03 23:44:48,054 - scrapers.states.florida.okaloosa.scraper - WARNING - Request failed (attempt 1/3): 403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/application.aspx?AppID=855&LayerID=15999&PageTypeID=3&PageID=7119&Q=52704862
+2026-02-03 23:44:53,057 - scrapers.states.florida.okaloosa.scraper - INFO - Fetching https://qpublic.schneidercorp.com/application.aspx?AppID=855&LayerID=15999&PageTypeID=3&PageID=7119&Q=52704862 (attempt 2/3)
+2026-02-03 23:44:53,150 - scrapers.states.florida.okaloosa.scraper - WARNING - Request failed (attempt 2/3): 403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/application.aspx?AppID=855&LayerID=15999&PageTypeID=3&PageID=7119&Q=52704862
+2026-02-03 23:44:58,167 - scrapers.states.florida.okaloosa.scraper - INFO - Fetching https://qpublic.schneidercorp.com/application.aspx?AppID=855&LayerID=15999&PageTypeID=3&PageID=7119&Q=52704862 (attempt 3/3)
+2026-02-03 23:44:58,255 - scrapers.states.florida.okaloosa.scraper - WARNING - Request failed (attempt 3/3): 403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/application.aspx?AppID=855&LayerID=15999&PageTypeID=3&PageID=7119&Q=52704862
+2026-02-03 23:44:58,293 - scrapers.states.florida.okaloosa.scraper - ERROR - All retry attempts failed for https://qpublic.schneidercorp.com/application.aspx?AppID=855&LayerID=15999&PageTypeID=3&PageID=7119&Q=52704862
+2026-02-03 23:44:58,312 - scrapers.states.florida.okaloosa.scraper - ERROR - Failed to fetch listing page
+2026-02-03 23:44:58,314 - scrapers.states.florida.okaloosa.scraper - WARNING - No parcels found on listing page
+2026-02-03 23:44:58,361 - __main__ - INFO - Scraped 0 raw records
+2026-02-03 23:44:58,383 - __main__ - WARNING - No data scraped. Check the website or selectors.
+2026-02-03 23:57:50,747 - __main__ - INFO - ================================================================================
+2026-02-03 23:57:50,748 - __main__ - INFO - Starting Okaloosa County, Florida surplus funds scraper
+2026-02-03 23:57:50,748 - __main__ - INFO - ================================================================================
+2026-02-03 23:57:50,749 - __main__ - INFO - Step 1: Initializing scraper...
+2026-02-03 23:57:50,752 - __main__ - INFO - Step 2: Scraping data...
+2026-02-03 23:57:50,753 - scrapers.states.florida.okaloosa.scraper - INFO - Starting Okaloosa County scrape
+2026-02-03 23:57:50,753 - scrapers.states.florida.okaloosa.scraper - INFO - Fetching https://qpublic.schneidercorp.com/application.aspx?AppID=855&LayerID=15999&PageTypeID=3&PageID=7119 (attempt 1/3)
+2026-02-03 23:57:51,483 - scrapers.states.florida.okaloosa.scraper - WARNING - Request failed (attempt 1/3): 403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/application.aspx?AppID=855&LayerID=15999&PageTypeID=3&PageID=7119
+2026-02-03 23:57:53,484 - scrapers.states.florida.okaloosa.scraper - INFO - Fetching https://qpublic.schneidercorp.com/application.aspx?AppID=855&LayerID=15999&PageTypeID=3&PageID=7119 (attempt 2/3)
+2026-02-03 23:57:53,549 - scrapers.states.florida.okaloosa.scraper - WARNING - Request failed (attempt 2/3): 403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/application.aspx?AppID=855&LayerID=15999&PageTypeID=3&PageID=7119
+2026-02-03 23:57:55,550 - scrapers.states.florida.okaloosa.scraper - INFO - Fetching https://qpublic.schneidercorp.com/application.aspx?AppID=855&LayerID=15999&PageTypeID=3&PageID=7119 (attempt 3/3)
+2026-02-03 23:57:55,634 - scrapers.states.florida.okaloosa.scraper - WARNING - Request failed (attempt 3/3): 403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/application.aspx?AppID=855&LayerID=15999&PageTypeID=3&PageID=7119
+2026-02-03 23:57:55,634 - scrapers.states.florida.okaloosa.scraper - ERROR - All retry attempts failed for https://qpublic.schneidercorp.com/application.aspx?AppID=855&LayerID=15999&PageTypeID=3&PageID=7119
+2026-02-03 23:57:55,635 - scrapers.states.florida.okaloosa.scraper - ERROR - Failed to fetch listing page
+2026-02-03 23:57:55,635 - scrapers.states.florida.okaloosa.scraper - WARNING - No parcels found on listing page
+2026-02-03 23:57:55,635 - __main__ - INFO - Scraped 0 raw records
+2026-02-03 23:57:55,635 - __main__ - WARNING - No data scraped. Check the website or selectors.
