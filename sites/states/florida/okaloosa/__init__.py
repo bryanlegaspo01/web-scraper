@@ -1,1 +1,1 @@
-"""Okaloosa County, Florida surplus funds scraper"""
+"""Okaloosa County scraper"""
