@@ -1,0 +1,10 @@
+site:
+  name: Manatee County
+  state: florida
+  county: manatee
+  url: https://www.manateeclerk.com/departments/tax-deeds/list-of-unclaimed-funds/\
+  enabled: true
+
+output:
+  data_dir: data/florida/manatee
+  log_dir: logs/florida/manatee
