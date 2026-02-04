@@ -1,1 +1,1 @@
-"""Site scrapers package"""
+"""Sites scrapers package"""

@@ -2,12 +2,18 @@ from pathlib import Path
 import pdfplumber
 from selenium import webdriver
 from selenium.webdriver.chrome.options import Options
+from webdriver_manager.chrome import ChromeDriverManager
+from selenium.webdriver.chrome.service import Service
 from selenium.webdriver.common.by import By
 from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 from datetime import datetime
 import csv
 import pandas as pd
+from datetime import datetime, timezone
+from selenium.common.exceptions import TimeoutException, NoSuchElementException, WebDriverException
+from .selectors import Selectors
+
 
 from .parser import MarionPDFParser  # OOP parser
 
@@ -15,6 +21,12 @@ class Scraper:
     """Scraper for Marion County Surplus PDF + Parcel Info"""
 
     def __init__(self, config: dict):
+        """Initialize the Marion County scraper.
+        
+        Args:
+            config (dict): Configuration dictionary containing URLs, paths,
+                WebDriver settings, and runtime options.
+        """
         self.config = config
         self.data_dir = Path(config.get("data_dir", "data/raw"))
         self.pdf_file = self.data_dir / "marion_tax_deed_surplus.pdf"
@@ -29,10 +41,18 @@ class Scraper:
     # Utilities
     # ----------------------
     def download_file(self, url: str, path: Path):
+        """
+        Download a file from a URL if it does not already exist.
+
+        Args:
+            url (str): Source URL of the file.
+            path (Path): Local path where the file will be saved.
+        """
         import requests
         if not path.exists():
             print(f"Downloading PDF to: {path.resolve()}")
-            resp = requests.get(url)
+            resp = requests.get(url, timeout=30)
+            resp.raise_for_status()
             path.write_bytes(resp.content)
             print("Download complete.")
         else:
@@ -40,7 +60,13 @@ class Scraper:
 
     @staticmethod
     def utc_now_iso() -> str:
-        return datetime.utcnow().isoformat()
+        """
+        Get the current UTC time in ISO 8601 format.
+
+        Returns:
+            str: Current UTC timestamp.
+        """
+        return datetime.now(timezone.utc).isoformat()
 
     @staticmethod
     def valid_parcel_number(parcel: str) -> bool:
@@ -54,7 +80,8 @@ class Scraper:
     # PDF Scraping
     # ----------------------
     def scrape_pdf(self) -> list[dict]:
-        self.download_file(self.pdf_url, self.pdf_file)
+        """Download and parse the Marion County Tax Deeds Surplus PDF."""
+        self.download_file(self.pdf_url, self.pdf_file) 
         records = []
         parser = MarionPDFParser()
 
@@ -81,29 +108,50 @@ class Scraper:
     # Parcel Scraping
     # ----------------------
     def scrape_parcel(self, driver, parcel_number: str) -> dict:
+        """Scrape parcel info from Marion County Property Search safely."""
         if not self.valid_parcel_number(parcel_number):
             print(f"Skipping invalid parcel number: {parcel_number}")
             return {}
+    
         try:
             url = f"https://www.pa.marion.fl.us/PropertySearch.aspx?SearchBy=ParcelR&Parms={parcel_number}"
             driver.get(url)
             wait = WebDriverWait(driver, self.config.get("timeout", 10))
-            table = wait.until(EC.presence_of_element_located((By.CLASS_NAME, "mctable")))
-            rows = table.find_elements(By.TAG_NAME, "tr")
-            if len(rows) < 2:
-                print(f"No data found for parcel {parcel_number}")
+            table = wait.until(EC.presence_of_element_located((By.CLASS_NAME, Selectors.TABLE)))
+            rows = table.find_elements(By.TAG_NAME, Selectors.ROW)
+
+            if len(rows) < 2:  # no data row
+                print(f"No data row found for parcel {parcel_number}, skipping.")
+                self.log_failed_parcel(parcel_number)
                 return {}
+
             cells = rows[1].find_elements(By.TAG_NAME, "td")
+            if len(cells) < 5:
+                print(f"Unexpected table structure for parcel {parcel_number}, skipping.")
+                self.log_failed_parcel(parcel_number)
+                return {}
+
             owner_name = cells[4].text.strip()
             return {"Parcel Number": parcel_number, "Owner Name": owner_name}
-        except Exception as e:
+
+        except (TimeoutException, NoSuchElementException, WebDriverException) as e:
             print(f"Error scraping parcel {parcel_number}: {e}")
+            self.log_failed_parcel(parcel_number)
             return {}
+
+    def log_failed_parcel(self, parcel_number: str):
+        """Append failed parcel numbers to a CSV for retry."""
+        failed_file = self.enriched_dir / "failed_parcels.csv"
+        failed_file.parent.mkdir(parents=True, exist_ok=True)
+        with open(failed_file, "a", newline="", encoding="utf-8") as f:
+            writer = csv.writer(f)
+            writer.writerow([parcel_number])
 
     # ----------------------
     # CSV Saving
     # ----------------------
     def save_csv(self, records: list[dict], path: Path):
+        """Save records to CSV file."""
         if not records:
             print("No records to save.")
             return
@@ -141,9 +189,11 @@ class Scraper:
             options.add_argument("--headless")
         options.add_argument("--disable-gpu")
         options.add_argument(f"--window-size={self.config.get('window_size','1920,1080')}")
-        driver = webdriver.Chrome(options=options)
+        service = Service(ChromeDriverManager().install())
+        driver = webdriver.Chrome(service=service, options=options)
 
         total = len(records)
+        SAVE_INTERVAL = 10
         try:
             for idx, rec in enumerate(records, start=1):
                 parcel_number = str(rec.get("Parcel Number")).strip()
@@ -160,10 +210,14 @@ class Scraper:
                     enriched_records.append(merged)
                     done_parcels.add(parcel_number)
 
-                    # Save progress after each successful parcel
-                    self.save_csv(enriched_records, enriched_file)
+                    # Save progress periodically
+                    if len(enriched_records) % SAVE_INTERVAL == 0:
+                        self.save_csv(enriched_records, enriched_file)
 
         finally:
+            # Always save remaining progress before exiting
+            if enriched_records:
+                self.save_csv(enriched_records, enriched_file)
             driver.quit()
 
         print(f"Finished scraping. Total saved: {len(enriched_records)}")

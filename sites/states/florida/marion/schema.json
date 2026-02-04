@@ -1,4 +1,5 @@
 {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
   "type": "object",
   "properties": {
     "Parcel Number": {"type": "string"},
@@ -6,7 +7,7 @@
     "County": {"type": "string"},
     "State": {"type": "string"},
     "Source PDF": {"type": "string"},
-    "scraped_at": {"type": "string"}
+    "scraped_at": {"type": "string", "format": "date-time"}
   },
   "required": ["Parcel Number", "Owner Name"]
 }
