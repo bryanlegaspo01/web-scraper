@@ -31,3 +31,8 @@ htmlcov/
 *.egg-info/
 dist/
 build/
+
+# Scraper outputs
+*.json
+data/
+output/

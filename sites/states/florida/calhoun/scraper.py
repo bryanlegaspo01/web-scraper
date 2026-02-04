@@ -12,25 +12,25 @@ class CalhounScraper(BaseScraper):
         driver = create_driver(self.config.get("selenium", {}))
         url = self.config["url"]
 
-        logging.info(f"Loading {url}")
-        driver.get(url)
-
         try:
+            logging.info(f"Loading {url}")
+            driver.get(url)
+
             WebDriverWait(driver, self.config["selenium"]["page_timeout"]).until(
                 lambda d: d.execute_script("return document.readyState") == "complete"
             )
-        except TimeoutException:
-            logging.warning("Page load timeout")
 
-        # Optional popup
-        try:
-            WebDriverWait(driver, self.config["selenium"]["popup_timeout"]).until(
-                EC.element_to_be_clickable((By.CSS_SELECTOR, POPUP_BUTTON))
-            ).click()
-            logging.info("Popup accepted")
-        except TimeoutException:
-            logging.info("No popup found")
+            # Optional popup
+            try:
+                WebDriverWait(driver, self.config["selenium"]["popup_timeout"]).until(
+                    EC.element_to_be_clickable((By.CSS_SELECTOR, POPUP_BUTTON))
+                ).click()
+                logging.info("Popup accepted")
+            except TimeoutException:
+                logging.info("No popup found")
 
-        html = driver.page_source
-        driver.quit()
-        return html
+            return driver.page_source
+
+        finally:
+            driver.quit()
+

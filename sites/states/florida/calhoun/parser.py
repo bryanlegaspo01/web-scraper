@@ -1,6 +1,6 @@
 from bs4 import BeautifulSoup
 from core.base.parser import BaseParser
-from datetime import datetime
+from datetime import datetime, timezone
 import logging
 
 class CalhounParser(BaseParser):
@@ -11,7 +11,9 @@ class CalhounParser(BaseParser):
         cards = soup.select(".grid.border")
         logging.info(f"Found {len(cards)} records")
 
-        for card in cards:
+        scraped_at = datetime.now(timezone.utc).isoformat()
+        
+        for card in soup.select(".grid.border"):
             record = {
                 "file_number": "",
                 "certificate_number": "",
@@ -21,7 +23,7 @@ class CalhounParser(BaseParser):
                 "balance": "",
                 "unclaimed_date": "",
                 "appraiser_url": "",
-                "scraped_at": datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+                "scraped_at": scraped_at
             }
 
             for field in card.select("div[tabindex='0']"):
