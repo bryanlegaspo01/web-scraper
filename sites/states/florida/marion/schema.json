@@ -1,0 +1,12 @@
+{
+  "type": "object",
+  "properties": {
+    "Parcel Number": {"type": "string"},
+    "Owner Name": {"type": "string"},
+    "County": {"type": "string"},
+    "State": {"type": "string"},
+    "Source PDF": {"type": "string"},
+    "scraped_at": {"type": "string"}
+  },
+  "required": ["Parcel Number", "Owner Name"]
+}

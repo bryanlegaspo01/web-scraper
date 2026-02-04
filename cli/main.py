@@ -8,7 +8,8 @@ def run_site(site_path):
     Args:
         site_path: e.g., 'california/los_angeles'
     """
-    module_path = f"site.states.{site_path.replace('/', '.')}.run"
+    # Adjusted to match your folder structure: 'sites', not 'site'
+    module_path = f"sites.states.{site_path.replace('/', '.')}.run"
     try:
         module = importlib.import_module(module_path)
         module.main()
