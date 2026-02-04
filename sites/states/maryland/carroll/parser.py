@@ -2,7 +2,7 @@
 from core.base.parser import BaseParser
 from bs4 import BeautifulSoup
 
-class CarollParser(BaseParser):
+class CarrollParser(BaseParser):
     """Parse Carroll County HTML to normalized format"""
 
     def parse(self, html):

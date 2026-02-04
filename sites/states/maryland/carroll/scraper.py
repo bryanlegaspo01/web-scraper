@@ -3,7 +3,7 @@ import time
 from core.base.scraper import BaseScraper
 from .selectors import Selectors
 
-class CarollScraper(BaseScraper):
+class CarrollScraper(BaseScraper):
     """Scraper for Carroll County surplus site"""
 
     def scrape(self):

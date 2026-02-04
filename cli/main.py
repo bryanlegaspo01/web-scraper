@@ -21,7 +21,8 @@ def run_site(site_path):
 
 def list_sites():
     """List all available sites"""
-    base_path = Path("sites/states")
+    # Use absolute path relative to this file to allow running from any CWD
+    base_path = Path(__file__).resolve().parent.parent / "sites" / "states"
     if not base_path.exists():
         print("No sites found.")
         return

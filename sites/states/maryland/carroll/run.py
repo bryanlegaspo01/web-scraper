@@ -6,9 +6,9 @@ from datetime import datetime
 from pathlib import Path
 from core.browser import create_driver
 from core.logger import get_logger
-from .scraper import CarollScraper
-from .parser import CarollParser
-from .serializer import CarollSerializer
+from .scraper import CarrollScraper
+from .parser import CarrollParser
+from .serializer import CarrollSerializer
 
 def main():
     """Run Carroll County scraper independently"""
@@ -18,19 +18,19 @@ def main():
     with open(base_path / 'config.yaml') as f:
         config = yaml.safe_load(f)
 
-    logger = get_logger('maryland.caroll')
+    logger = get_logger('maryland.carroll')
     logger.info("Starting Carroll County scraper")
 
     # Run scraper
     driver = create_driver(config)
     try:
-        scraper = CarollScraper(config, driver)
+        scraper = CarrollScraper(config, driver)
         raw_data = scraper.scrape()
 
-        parser = CarollParser()
+        parser = CarrollParser()
         parsed_data = parser.parse(raw_data)
 
-        serializer = CarollSerializer()
+        serializer = CarrollSerializer()
         final_data = serializer.serialize(parsed_data)
 
         # Save results to file
