@@ -1,1 +1,1 @@
-"""miami dade County scraper"""
+"""Manatee County scraper"""
