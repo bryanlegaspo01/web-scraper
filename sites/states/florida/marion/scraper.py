@@ -7,7 +7,6 @@ from selenium.webdriver.chrome.service import Service
 from selenium.webdriver.common.by import By
 from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
-from datetime import datetime
 import csv
 import pandas as pd
 from datetime import datetime, timezone
@@ -20,7 +19,7 @@ from .parser import MarionPDFParser  # OOP parser
 class Scraper:
     """Scraper for Marion County Surplus PDF + Parcel Info"""
 
-    def __init__(self, config: dict):
+    def __init__(self, config: dict)-> None:
         """Initialize the Marion County scraper.
         
         Args:
@@ -125,7 +124,7 @@ class Scraper:
                 self.log_failed_parcel(parcel_number)
                 return {}
 
-            cells = rows[1].find_elements(By.TAG_NAME, "td")
+            cells = rows[1].find_elements(By.TAG_NAME, Selectors.DATA_CELL)
             if len(cells) < 5:
                 print(f"Unexpected table structure for parcel {parcel_number}, skipping.")
                 self.log_failed_parcel(parcel_number)
@@ -143,8 +142,11 @@ class Scraper:
         """Append failed parcel numbers to a CSV for retry."""
         failed_file = self.enriched_dir / "failed_parcels.csv"
         failed_file.parent.mkdir(parents=True, exist_ok=True)
+        write_header = not failed_file.exists()
         with open(failed_file, "a", newline="", encoding="utf-8") as f:
             writer = csv.writer(f)
+            if write_header:
+                writer.writerow(["Parcel Number"])
             writer.writerow([parcel_number])
 
     # ----------------------

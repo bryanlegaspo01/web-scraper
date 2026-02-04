@@ -18,7 +18,7 @@ marion/
 ├── parser.py          # PDF text parsing logic
 ├── scraper.py         # Main scraping workflow
 ├── selectors.py       # HTML selectors for parcel lookup
-├── schema.py          # Output data schema
+├── schema.json        # Output data schema
 ├── serializer.py      # CSV serialization helpers
 └── run.py             # Entry point script
 
