@@ -1,0 +1,16 @@
+site:
+  name: Carroll County
+  state: maryland
+  county: caroll
+  url: https://www.carrollcountymd.gov/government/directory/comptroller/collectionstaxes/surplus-funds-list/
+  enabled: true
+
+scraping:
+  wait_timeout: 20
+  page_load_timeout: 30
+  retry_attempts: 3
+
+output:
+  data_dir: data/maryland/caroll
+  log_dir: logs/maryland/caroll
+  save_raw: true

@@ -1,0 +1,18 @@
+# Cron-like job configuration
+jobs:
+  - name: california_all
+    sites:
+      - california/los_angeles
+      - california/san_francisco
+    schedule: "0 2 * * *"  # 2 AM daily
+
+  - name: texas_all
+    sites:
+      - texas/harris
+      - texas/dallas
+    schedule: "0 3 * * *"  # 3 AM daily
+
+  - name: florida_all
+    sites:
+      - florida/miami_dade
+    schedule: "0 4 * * *"  # 4 AM daily
