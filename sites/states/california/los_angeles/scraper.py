@@ -1,6 +1,6 @@
 """Los Angeles County scraper implementation"""
 from core.base.scraper import BaseScraper
-from .selectors import Selectors
+from .css_selectors import Selectors
 
 class LosAngelesScraper(BaseScraper):
     """Scraper for Los Angeles County surplus site"""
