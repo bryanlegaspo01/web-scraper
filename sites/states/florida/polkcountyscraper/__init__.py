@@ -2,4 +2,4 @@
 from .scraper import Scraper
 from .parser import Parser
 
-__all__ = ['Scraper', 'Parser']
+__all__ = ['Parser', 'Scraper']
