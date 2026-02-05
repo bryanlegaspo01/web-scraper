@@ -19,7 +19,7 @@ def main():
     
     # Load configuration
     config_path = Path(__file__).parent / 'config.yaml'
-    with open(config_path, 'r') as f:
+    with open(config_path) as f:
         config = yaml.safe_load(f)
     
     # Create browser driver
