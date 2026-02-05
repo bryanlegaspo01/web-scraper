@@ -1,3 +1,4 @@
+#headless: true
 site:
   name: Carroll County
   state: maryland
