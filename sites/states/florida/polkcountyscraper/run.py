@@ -25,12 +25,12 @@ def main():
     # Create browser driver
     driver = None
     try:
-        driver = create_driver({'headless': False})
+        browser_cfg = {'headless': True, **config.get('browser', {})}
+        driver = create_driver(browser_cfg)
         
         # Run scraper
         scraper = Scraper(config, driver)
         html = scraper.scrape()
-        
         # Parse HTML
         parser = Parser()
         data = parser.parse(html)
