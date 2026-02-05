@@ -13,13 +13,16 @@ class Scraper(BaseScraper):
         # Navigate to the surplus funds page
         self.driver.get(self.config['site']['url'])
         
-        # Wait for the data table to load
+        # Wait for the data table to load using more robust selectors
         try:
+            # Try to wait for any table that's likely the data table
+            # Using a generic table wait since specific selectors may vary
             WebDriverWait(self.driver, 10).until(
-                EC.presence_of_element_located((By.CSS_SELECTOR, Selectors.DATA_TABLE))
+                EC.presence_of_element_located((By.TAG_NAME, "table"))
             )
+            print("Info: Table element loaded on page")
         except Exception as e:
-            print(f"Warning: Table not found with default selector: {e}")
+            print(f"Warning: Table not found: {e}")
         
         # Return the page HTML for parsing
         return self.driver.page_source

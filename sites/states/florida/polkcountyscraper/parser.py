@@ -22,9 +22,7 @@ class Parser(BaseParser):
         rows = table.select(Selectors.TABLE_ROWS)
         
         # Determine if first row is header
-        has_header = False
         if rows and rows[0].select(Selectors.TABLE_HEADERS):
-            has_header = True
             rows = rows[1:]  # Skip header row
         
         # Parse each data row
