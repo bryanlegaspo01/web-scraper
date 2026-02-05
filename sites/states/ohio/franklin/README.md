@@ -6,7 +6,7 @@ Scrapes surplus items from Franklin County website.
 ## Running
 ```bash
 # Direct
-python -m states.ohio.franklin.run
+python -m sites.states.ohio.franklin.run
 
 # Via CLI
 python -m cli.main run ohio/franklin
@@ -18,6 +18,7 @@ Edit `config.yaml` for site-specific settings.
 ## Selectors
 Update `selectors.py` if site structure changes.
 
+```text
 franklin/
 ├── config.yaml       # Site-specific configuration
 ├── scraper.py        # Selenium navigation logic
@@ -27,3 +28,4 @@ franklin/
 ├── schema.json       # Data schema definition
 ├── run.py           # Standalone runner
 └── README.md        # This file
+```

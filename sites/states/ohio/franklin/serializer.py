@@ -42,12 +42,19 @@ class FranklinSerializer:
                 'items': serialized_items
             }
         except Exception as e:
-            self.logger.error(f"Error serializing data: {str(e)}")
+            self.logger.exception("Error serializing data")
             return {
                 'source': {
                     'county': 'franklin',
                     'state': 'ohio',
+                    'url': 'https://clerk.franklincountyohio.gov/pubrecords/Unclaimed-Sales-Proceeds',
+                    'scraped_at': datetime.now().isoformat(),
                     'error': str(e)
+                },
+                'metadata': {
+                    'total_records': 0,
+                    'total_amount': 0,
+                    'average_amount': 0
                 },
                 'items': []
             }

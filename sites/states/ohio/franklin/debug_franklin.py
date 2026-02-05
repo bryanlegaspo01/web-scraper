@@ -14,7 +14,7 @@ def debug_scraper():
     print("=" * 60)
     
     # Load config
-    base_path = Path('site/states/ohio/franklin')
+    base_path = Path('sites/states/ohio/franklin')
     with open(base_path / 'config.yaml') as f:
         config = yaml.safe_load(f)
     
