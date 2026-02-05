@@ -2,7 +2,6 @@
 import yaml
 from pathlib import Path
 from core.browser import create_driver
-from core.logger import get_logger
 from scraper import FranklinScraper
 from parser import FranklinParser
 
@@ -18,7 +17,6 @@ def debug_scraper():
     with open(base_path / 'config.yaml') as f:
         config = yaml.safe_load(f)
     
-    logger = get_logger('ohio.franklin.debug')
     driver = None
     
     try:
@@ -34,14 +32,14 @@ def debug_scraper():
         scraper = FranklinScraper(config, driver)
         raw_html = scraper.scrape()
         
-        print(f"✓ HTML retrieved")
+        print("✓ HTML retrieved")
         print(f"  - HTML length: {len(raw_html)} characters")
         print(f"  - First 200 chars: {raw_html[:200]}...")
         
         # Save raw HTML for inspection
         with open('debug_raw.html', 'w', encoding='utf-8') as f:
             f.write(raw_html)
-        print(f"✓ Raw HTML saved to: debug_raw.html")
+        print("✓ Raw HTML saved to: debug_raw.html")
         
         # Step 3: Check for table
         print("\n[STEP 3] Checking for table in HTML...")
@@ -63,7 +61,7 @@ def debug_scraper():
         
         if len(items) > 0:
             print("✓ Data successfully parsed!")
-            print(f"\n[SAMPLE] First record:")
+            print("\n[SAMPLE] First record:")
             import json
             print(json.dumps(items[0], indent=2))
         else:
