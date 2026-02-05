@@ -12,14 +12,15 @@ import pandas as pd
 from datetime import datetime, timezone
 from selenium.common.exceptions import TimeoutException, NoSuchElementException, WebDriverException
 from .selectors import Selectors
-
+from core.base.scraper import BaseScraper  
 
 from .parser import MarionPDFParser  # OOP parser
 
-class Scraper:
+class Scraper(BaseScraper):
     """Scraper for Marion County Surplus PDF + Parcel Info"""
 
-    def __init__(self, config: dict)-> None:
+    def __init__(self, config: dict) -> None:
+        super().__init__(config)
         """Initialize the Marion County scraper.
         
         Args:
@@ -29,6 +30,8 @@ class Scraper:
         self.config = config
         self.data_dir = Path(config.get("data_dir", "data/raw"))
         self.pdf_file = self.data_dir / "marion_tax_deed_surplus.pdf"
+        if "pdf_url" not in config:
+            raise ValueError("Missing required config key: 'pdf_url'")
         self.pdf_url = config["pdf_url"]
         self.enriched_dir = Path(config.get("enriched_dir", "data/enriched"))
 
@@ -184,6 +187,17 @@ class Scraper:
             done_parcels = set(df["Parcel Number"].astype(str))
             enriched_records = df.to_dict("records")
             print(f"Resuming {len(done_parcels)} parcels already scraped.")
+
+        try:
+            df = pd.read_csv(enriched_file)
+            if "Parcel Number" in df.columns:
+                done_parcels = set(df["Parcel Number"].astype(str))
+                enriched_records = df.to_dict("records")
+                print(f"Resuming {len(done_parcels)} parcels already scraped.")
+            else:
+                print(f"Warning: CSV missing 'Parcel Number' column, starting fresh.")
+        except Exception as e:
+            print(f"Warning: Could not load progress file: {e}, starting fresh.")
 
         # Step 3: open Chrome once
         options = Options()

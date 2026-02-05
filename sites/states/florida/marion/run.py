@@ -1,6 +1,9 @@
-from sites.states.florida.marion.scraper import Scraper
-import yaml
 from pathlib import Path
+
+import yaml
+
+from sites.states.florida.marion.scraper import Scraper
+
 
 def load_config():
     config_path = Path(__file__).parent / "config.yaml"
