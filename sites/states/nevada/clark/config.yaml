@@ -1,0 +1,8 @@
+site:
+  # Using the direct application URL often bypasses landing page loading issues
+  url: "https://treasurer.clarkcountynv.gov/auction/auction/excessproceeds"
+  name: "Clark County Treasurer"
+  
+settings:
+  wait_min: 3
+  wait_max: 6
