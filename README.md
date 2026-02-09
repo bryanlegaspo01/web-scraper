@@ -1,4 +1,4 @@
-# Scraping Server
+cd sites/states/arizona/yuma && python run.py# Scraping Server
 
 Modular web scraping infrastructure organized by state and county.
 
