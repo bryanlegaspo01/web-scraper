@@ -1,30 +1,33 @@
 import yaml
 import json
 import os
+from pathlib import Path
 from .scraper import CalhounScraper
 from .parser import CalhounParser
 from .serializer import CalhounSerializer
 
 def run():
-    # Get path relative to this file
-    base_dir = os.path.dirname(__file__)
-    config_path = os.path.join(base_dir, "config.yaml")
-    output_path = os.path.join(base_dir, "calhoun_output.json")
 
-    # Load config
+    current_dir = Path(__file__).resolve().parent
+    
+    project_root = current_dir.parents[3] 
+    output_dir = project_root / "data" / "florida" / "calhoun"
+    
+    output_dir.mkdir(parents=True, exist_ok=True)
+    
+    config_path = current_dir / "config.yaml"
+    output_path = output_dir / "calhoun_output.json"
+
     with open(config_path, "r", encoding="utf-8") as f:
         config = yaml.safe_load(f)
 
-    # Initialize scraper, parser, serializer
     scraper = CalhounScraper(config, None)
     parser = CalhounParser()
     serializer = CalhounSerializer()
 
-    # Scrape and parse
     html = scraper.scrape()
     records = parser.parse(html)
 
-    # Serialize and save
     output = serializer.serialize(records)
     with open(output_path, "w", encoding="utf-8") as f:
         json.dump(output, f, indent=2)
