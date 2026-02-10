@@ -1,0 +1,6 @@
+site:
+  name: Polk County
+  state: florida
+  county: polk
+  url: https://www.polkclerkfl.gov/280/Surplus-Funds-List
+  enabled: true

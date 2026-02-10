@@ -1,0 +1,10 @@
+county: calhoun
+url: https://calhounclerk.com/county-recorder/tax-deed-surplus/
+
+selenium:
+  headless: false
+  page_timeout: 30
+  popup_timeout: 5
+
+output:
+  format: json

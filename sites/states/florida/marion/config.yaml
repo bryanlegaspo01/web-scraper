@@ -1,0 +1,12 @@
+site:
+  name: Marion County
+  state: Florida
+  county: Marion
+  pdf_url: "https://www.marioncountyclerk.org/uploads/2026/01/Copy-of-Tax-Deeds-Surplus-Funds-2026-01-23.pdf"
+  enabled: true
+  data_dir: "data/raw/marion"
+  enriched_dir: "data/enriched"
+webdriver:
+  headless: true
+  window_size: "1920,1080"
+  timeout: 10
