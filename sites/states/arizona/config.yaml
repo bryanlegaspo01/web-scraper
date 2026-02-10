@@ -1,0 +1,6 @@
+# Arizona state-level defaults
+state: arizona
+timezone: America/Phoenix
+defaults:
+  retry_attempts: 3
+  timeout: 30
