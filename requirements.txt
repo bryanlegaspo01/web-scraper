@@ -1,11 +1,10 @@
 selenium>=4.15.0
 requests>=2.31.0
-beautifulsoup4>=4.12.0
 pyyaml>=6.0
 python-dotenv>=1.0.0
 jsonschema>=4.20.0
+msedgedriver-manager>=1.1.0
 beautifulsoup4==4.12.2
-lxml==4.9.3
 pandas>=3.0.0
 lxml>=6.0.2
 webdriver-manager>=4.0.2

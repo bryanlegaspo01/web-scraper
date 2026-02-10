@@ -8,12 +8,13 @@ import pandas as pd
 class BaseScraper(ABC):
     """Base class for all scrapers"""
 
-    def __init__(self, config: dict)-> None:
+    def init(self, config, driver):
         self.config = config
 
     @abstractmethod
     def scrape(self):
-        """Implement main scraping logic"""
+        """Implement scraping logic"""
+        pass
 
     def save_csv(self, records: list[dict], path: str | Path) -> None:
         path = Path(path) if not isinstance(path, Path) else path
