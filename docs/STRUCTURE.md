@@ -71,7 +71,6 @@ Each county scraper is fully self-contained and can run independently:
 python -m states.california.los_angeles.run
 python -m cli.main run california/los_angeles
 ```
-
 ### 2. Configuration Hierarchy
 - Global config in `config/`
 - State defaults in `site/states/{state}/config.yaml`
