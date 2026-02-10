@@ -9,9 +9,6 @@ scraping:
   use_cdp: true
   cdp_url: http://localhost:9222
   headless: false
-  timeout: 30
-  retry_attempts: 3
-  page_load_wait: 3
 
 output:
   data_dir: data/ohio/richland

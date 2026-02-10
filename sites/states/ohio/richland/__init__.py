@@ -1,1 +1,1 @@
-"""Maui County surplus funds scraper - qPublic (Playwright + BeautifulSoup)"""
+"""Richland County surplus funds scraper - qPublic (Playwright + BeautifulSoup)"""

@@ -14,6 +14,9 @@ PROJECT_ROOT = Path(__file__).resolve().parents[4]
 
 
 def main():
+    """Main entry point - sets up logging, runs scraper/parser, saves output"""
+    
+    # Setup logging
     log_dir = PROJECT_ROOT / 'logs' / 'ohio' / 'richland'
     log_dir.mkdir(parents=True, exist_ok=True)
 
@@ -31,14 +34,17 @@ def main():
     logger.info("Richland County Surplus Funds Scraper")
     logger.info("=" * 60)
 
-    config_path = Path(__file__).parent / 'config.yaml'
-    with open(config_path, 'r', encoding='utf-8') as f:
-        config = yaml.safe_load(f)
-
-    data_dir = PROJECT_ROOT / 'data' / 'ohio' / 'richland'
-    data_dir.mkdir(parents=True, exist_ok=True)
-
     try:
+        # Load configuration
+        config_path = Path(__file__).parent / 'config.yaml'
+        with open(config_path, 'r', encoding='utf-8') as f:
+            config = yaml.safe_load(f)
+
+        # Setup output directory
+        data_dir = PROJECT_ROOT / 'data' / 'ohio' / 'richland'
+        data_dir.mkdir(parents=True, exist_ok=True)
+
+        # Step 1: Scrape HTML from website
         scraper = Scraper(config)
         raw_html = scraper.scrape()
 
@@ -46,6 +52,7 @@ def main():
             logger.warning("No HTML content returned")
             return
 
+        # Step 2: Parse HTML to extract records
         parser = Parser()
         parsed_data = parser.parse(raw_html)
 
@@ -56,19 +63,25 @@ def main():
 
         logger.info(f"Parsed {len(items)} records")
 
+        # Step 3: Serialize data to standard format
         serializer = Serializer()
         output_data = serializer.serialize(parsed_data)
 
+        # Save JSON output in project directory
         output_json = Path(__file__).parent / 'output.json'
         with open(output_json, 'w', encoding='utf-8') as f:
             json.dump(output_data, f, indent=2, ensure_ascii=False)
         logger.info(f"JSON saved to {output_json}")
 
+        # Generate timestamp for output files
         timestamp = datetime.now().strftime('%Y-%m-%d_%H-%M-%S')
+
+        # Save timestamped JSON
         json_file = data_dir / f"richland_{timestamp}.json"
         with open(json_file, 'w', encoding='utf-8') as f:
             json.dump(output_data, f, indent=2, ensure_ascii=False)
 
+        # Save CSV (only if data is available)
         csv_file = data_dir / f"richland_{timestamp}.csv"
         csv_data = serializer.to_csv_format(items)
 
@@ -77,13 +90,24 @@ def main():
                 writer = csv.DictWriter(f, fieldnames=csv_data[0].keys())
                 writer.writeheader()
                 writer.writerows(csv_data)
+            csv_status = f"CSV:  {csv_file}"
+        else:
+            logger.warning("No CSV data generated")
+            csv_status = "CSV:  Not created (no data)"
 
+        # Summary logging
         logger.info("=" * 60)
         logger.info(f"Complete! {len(items)} records scraped")
         logger.info(f"JSON: {json_file}")
-        logger.info(f"CSV:  {csv_file}")
+        logger.info(csv_status)
         logger.info("=" * 60)
 
+    except FileNotFoundError as e:
+        logger.error(f"Configuration file not found: {e}", exc_info=True)
+        raise
+    except yaml.YAMLError as e:
+        logger.error(f"Error parsing configuration file: {e}", exc_info=True)
+        raise
     except Exception as e:
         logger.error(f"Error: {e}", exc_info=True)
         raise
