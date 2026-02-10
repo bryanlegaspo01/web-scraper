@@ -1,0 +1,16 @@
+site:
+  name: Franklin County
+  state: ohio
+  county: franklin
+  url: https://clerk.franklincountyohio.gov/pubrecords/Unclaimed-Sales-Proceeds
+  enabled: true
+
+scraping:
+  wait_timeout: 20
+  page_load_timeout: 30
+  retry_attempts: 3
+
+output:
+  data_dir: data/ohio/franklin
+  log_dir: logs/ohio/franklin
+  save_raw: true
