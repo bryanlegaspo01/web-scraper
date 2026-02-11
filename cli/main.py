@@ -9,7 +9,6 @@ def run_site(site_path):
     Args:
         site_path: e.g., 'california/los_angeles'
     """
-    # Updated to use 'sites' package (avoiding 'site' stdlib conflict)
     module_path = f"sites.states.{site_path.replace('/', '.')}.run"
     try:
         module = importlib.import_module(module_path)

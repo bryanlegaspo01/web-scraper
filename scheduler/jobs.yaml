@@ -15,4 +15,5 @@ jobs:
   - name: florida_all
     sites:
       - florida/miami_dade
+      - florida/marion
     schedule: "0 4 * * *"  # 4 AM daily
