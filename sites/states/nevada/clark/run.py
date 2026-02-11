@@ -5,7 +5,7 @@ import time
 from .scraper import ClarkScraper
 from .parser import ClarkParser
 from .serializer import ClarkSerializer
-import core.browser as browser
+from .browser_factory import create_playwright_session
 
 def main():
     # Load Config with better pathing
@@ -25,9 +25,10 @@ def main():
         return
 
     # Start Browser
-    pw, browser_instance, context, page = browser.create_browser_session()
+    pw, browser_instance, context, page = create_playwright_session()
+  
+
     
-    # ... rest of your code stays the same ...
 
     try:
         # Initialize
