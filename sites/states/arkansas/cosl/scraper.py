@@ -36,28 +36,26 @@ class CoslScraper:
     def scrape(self):
         for letter in self.letters:
             page = 1
+            page_failures = 0
+
             while True:
                 url = f"{self.base_url}?pageNumber={page}&currentFilter={letter}"
                 html = self.fetch_with_retries(url)
+
                 if not html:
-                    print(f"Page {page} failed after {self.max_retries} retries, retrying after 1 sec...")
+                    page_failures += 1
+
+                    if page_failures >= self.max_retries:
+                        print(f"Page {page} failed repeatedly. Skipping to next letter.")
+                        break
+
+                    print(f"Page {page} failed. Retrying...")
                     sleep(1)
-                    continue  # retry the same page
+                    continue
+
+                # reset counter on success
+                page_failures = 0
 
                 rows = self.parser.parse_list_page(html)
                 if not rows:
                     break
-
-                for row in rows:
-                    # Fetch view page with retries
-                    view_html = self.fetch_with_retries(self.view_base_url + row["view_link"])
-                    if view_html:
-                        details = self.parser.parse_view_page(view_html)
-                        row.update(details)
-
-                    # Write row immediately
-                    self.serializer.write_row(row)
-
-                print(f"Letter {letter} page {page} done")
-                page += 1
-                sleep(0.5)  # tiny delay to prevent timeouts
