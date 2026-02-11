@@ -6,7 +6,7 @@ from time import sleep
 from urllib.parse import urljoin
 
 class CoslScraper:
-    def __init__(self, config_file):
+    def __init__(self, config_file: str) -> None:
         with open(config_file) as f:
             self.config = yaml.safe_load(f)
 
@@ -20,8 +20,8 @@ class CoslScraper:
         self.parser = CoslParser()
         self.serializer = CoslSerializer(self.config["output_file"])
 
-    def fetch_with_retries(self, url):
-        """Fetch URL with retry logic"""
+    def fetch_with_retries(self, url: str) -> str | None:
+        """Fetch URL with retry logic and exponential backoff"""
         for attempt in range(1, self.max_retries + 1):
             try:
                 resp = requests.get(url, headers=self.headers, timeout=self.timeout)
@@ -31,8 +31,13 @@ class CoslScraper:
                     print(f"Warning: status {resp.status_code} for {url}")
             except requests.RequestException as e:
                 print(f"Attempt {attempt} failed for {url}: {e}")
+
+            if attempt < self.max_retries:
+                sleep(2 ** attempt)  # 2, 4, 8 seconds
+
         print(f"Failed to fetch {url} after {self.max_retries} attempts")
         return None
+
 
     def scrape(self):
         for letter in self.letters:
