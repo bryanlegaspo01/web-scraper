@@ -1,15 +1,10 @@
 """Logging setup"""
 import logging
 
-
 def get_logger(name, log_file=None):
     """Get configured logger instance"""
     logger = logging.getLogger(name)
 
-    if logger.hasHandlers():  # avoid duplicate handlers
-        return logger
-    logger = logging.getLogger(name)
-    
     if logger.hasHandlers():  # avoid duplicate handlers
         return logger
 

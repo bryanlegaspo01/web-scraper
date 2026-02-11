@@ -1,5 +1,5 @@
 import requests
-from bs4 import BeautifulSoup
+from bs4 import BeautifulSoup, FeatureNotFound
 from .parser import ColumbiaParser
 from requests.exceptions import RequestException, Timeout, HTTPError
 from core.logger import get_logger
@@ -13,11 +13,11 @@ def run_scraper(config: dict[str, Any], *, save_json: bool = False, json_file: s
     Fetch webpage, parse table, return list of records.
     Optionally save results as JSON.
     """
-    url = config["URL"]
-    headers = config.get("HEADERS", {})
-
+    url = config["url"]
+    headers = config.get("headers", {})
+    
     try:
-        response = requests.get(url, headers=headers, timeout=15)
+        response = requests.get(url, headers=headers, timeout=(5, 15))
         response.raise_for_status()
     except Timeout:
         logger.exception("Request timed out for %s", url)
@@ -25,13 +25,14 @@ def run_scraper(config: dict[str, Any], *, save_json: bool = False, json_file: s
     except HTTPError as e:
         logger.exception("HTTP error %s for %s", e.response.status_code, url)
         return []
-    except RequestException as e:
+    except RequestException:
         logger.exception("Request failed for %s", url)
-        return []
+        return []    
+    
     try:
         soup = BeautifulSoup(response.text, "lxml")
-    except Exception as e:
-        logger.warning("lxml parser failed (%s), falling back to html.parser", type(e).__name__)
+    except FeatureNotFound:
+        logger.warning("lxml parser not available, falling back to html.parser")
         soup = BeautifulSoup(response.text, "html.parser")
 
     records = ColumbiaParser.parse_table(soup, source_url=url)
@@ -41,6 +42,6 @@ def run_scraper(config: dict[str, Any], *, save_json: bool = False, json_file: s
             with open(json_file, "w", encoding="utf-8") as f:
                 json.dump(records, f, indent=4)
             logger.info("Saved JSON data to %s", json_file)
-        except OSError as e:
+        except OSError:
             logger.exception("Failed to save JSON file %s", json_file)
     return records

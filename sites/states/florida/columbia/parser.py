@@ -21,12 +21,12 @@ class ColumbiaParser:
 
         rows = table.find_all("tr")
         records = []
-
+        scraped_at = datetime.now(timezone.utc).isoformat()
+        
         for row in rows:
             cols = row.find_all("td")
             if len(cols) < ColumbiaParser.EXPECTED_COLUMNS:  # skip rows with insufficient data
                 continue
-
             cols_text = [col.get_text(strip=True) for col in cols]
             record = {
                 "Certificate Number": cols_text[0],
@@ -38,7 +38,7 @@ class ColumbiaParser:
                 "County": "Columbia",
                 "State": "FL",
                 "Source URL": source_url,
-                "scraped_at": datetime.now(timezone.utc).isoformat()
+                "scraped_at": scraped_at
             }
             records.append(record)
 

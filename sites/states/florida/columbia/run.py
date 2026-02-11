@@ -17,10 +17,9 @@ def main():
     except FileNotFoundError:
         logger.exception("Config file not found: %s", CONFIG_PATH)
         return
-    except yaml.YAMLError as e:
+    except yaml.YAMLError:
         logger.exception("Invalid YAML in config")
         return
-
     logger.info("Starting Columbia scraper...")
 
     records = run_scraper(config)
@@ -29,7 +28,7 @@ def main():
         logger.warning("No records found. Exiting.")
         return
 
-    output_path = config.get("OUTPUT_PATH", "output")
+    output_path = config.get("output_path", "output")
     Serializer.save_csv(records, output_path, "columbia_fl_unclaimed_tax_deed_funds.csv")
     Serializer.save_json(records, output_path, "columbia_fl_unclaimed_tax_deed_funds.json")
 

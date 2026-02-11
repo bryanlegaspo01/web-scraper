@@ -2,7 +2,7 @@ site:
   name: Columbia County
   state: Florida
   county: Columbia
-URL: "https://columbiaclerk.com/tax-deed-unclaimed-funds-list/"
-HEADERS:
+url: "https://columbiaclerk.com/tax-deed-unclaimed-funds-list/"
+headers:
   User-Agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-OUTPUT_PATH: "data/raw/columbia"
+output_path: "data/raw/florida/columbia"

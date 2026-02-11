@@ -11,12 +11,12 @@ It extracts property records—including certificate numbers, parcel IDs, owner 
 
 -  Scrapes unclaimed tax deed funds from Columbia County, FL  
 -  Extracts:
-  - Certificate Number  
-  - Parcel ID  
-  - Case Number  
-  - Unclaimed Amount  
-  - One Year Mark  
-  - Owner Name / Address  
+    - Certificate Number  
+    - Parcel ID  
+    - Case Number  
+    - Unclaimed Amount  
+    - One Year Mark  
+    - Owner Name / Address 
 -  Saves results as **CSV** and **JSON**  
 -  Logs each run for auditing  
 -  Modular and reusable structure  
@@ -26,13 +26,13 @@ It extracts property records—including certificate numbers, parcel IDs, owner 
 ## Project Structure
 
 columbia/
-├── config.yaml # URLs, headers, output paths
-├── parser.py # HTML table parsing logic
-├── scraper.py # Scraping workflow
-├── selectors.py # HTML selectors
-├── schema.json # Output data schema
-├── serializer.py # CSV/JSON helpers
-└── run.py # Entry point
+├── config.yaml     # URLs, headers, output paths
+├── parser.py       # HTML table parsing logic
+├── scraper.py      # Scraping workflow
+├── selectors.py    # HTML selectors
+├── schema.json     # Output data schema
+├── serializer.py   # CSV/JSON helpers
+└── run.py          # Entry point
 
 
 ---
@@ -53,17 +53,8 @@ pip install -r requirements.txt
     - pandas
 
 ## Usage
+
 - Run the scraper:
-```bash
-python -m sites.states.florida.columbia.run
-```
-- What happens:
-
-1. Fetches the unclaimed tax deed HTML page.
-2. Parses parcel and owner records from the table.
-3. Saves records as CSV and JSON.
-4. Logs each run for auditing.
-
 ## Output
 - Saved to:
 ```bash
@@ -83,14 +74,11 @@ Each record contains:
 | County               | "Columbia"                                |
 | State                | "FL"                                      |
 | Source URL           | URL of the scraped page                   |
-| Scraped timestamp    | ISO 8601 timestamp                        |
-
+| scraped_at           | ISO 8601 timestamp                        |
 
 ---
 
 ## Fault Tolerance
-
-- Skips empty or malformed table rows automatically
 - Skips empty or malformed table rows automatically
 - Logs each step for audit purposes
 - Saves all results at the end of each run; progress is preserved only if the script completes normally
