@@ -1,0 +1,28 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "county": {"type": "string"},
+    "state": {"type": "string"},
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "property_id": {"type": "string"},
+          "first_name": {"type": "string"},
+          "last_name": {"type": "string"},
+          "date_sold": {"type": "string"},
+          "date_transferred": {"type": "string"},
+          "bid": {"type": "string"},
+          "deposit": {"type": "string"},
+          "balance_owed": {"type": "string"},
+          "premise": {"type": "string"},
+          "legal_description": {"type": "string"},
+          "current_owner": {"type": "string"},
+          "comment": {"type": "string"}
+        }
+      }
+    }
+  }
+}

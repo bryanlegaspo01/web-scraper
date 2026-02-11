@@ -20,14 +20,23 @@ cp .env.example .env
 ### Individual County
 ```bash
 # Method 1: Direct module execution
+<<<<<<< Updated upstream
 python -m site.states.california.los_angeles.run
+=======
+python -m sites.states.california.los_angeles.run
+>>>>>>> Stashed changes
 
 # Method 2: Via CLI
 python -m cli.main run california/los_angeles
 
 # Other examples
+<<<<<<< Updated upstream
 python -m site.states.ohio.example_county.run
 python -m site.states.florida.miami_dade.run
+=======
+python -m sites.states.ohio.example_county.run
+python -m sites.states.florida.miami_dade.run
+>>>>>>> Stashed changes
 ```
 
 ### Multiple Sites
@@ -40,6 +49,7 @@ python -m site.states.florida.miami_dade.run
 
 ### 1. Create Directory Structure
 ```bash
+<<<<<<< Updated upstream
 mkdir -p site/states/new_state/new_county
 cd site/states/new_state/new_county
 ```
@@ -52,6 +62,20 @@ cp -r states/california/los_angeles/* states/new_state/new_county/
 
 ### 3. Update Configuration
 Edit `site/states/new_state/new_county/config.yaml`:
+=======
+mkdir -p sites/states/new_state/new_county
+cd sites/states/new_state/new_county
+```
+
+### 2. Copy Template Files
+Use `sites/states/california/los_angeles/` as template:
+```bash
+cp -r sites/states/california/los_angeles/* sites/new_state/new_county/
+```
+
+### 3. Update Configuration
+Edit `sites/states/new_state/new_county/config.yaml`:
+>>>>>>> Stashed changes
 ```yaml
 site:
   name: New County
@@ -103,7 +127,11 @@ class NewCountySerializer:
 
 ### 5. Test
 ```bash
+<<<<<<< Updated upstream
 python -m states.new_state.new_county.run
+=======
+python -m sites.states.new_state.new_county.run
+>>>>>>> Stashed changes
 ```
 
 ## Project Organization
@@ -111,8 +139,13 @@ python -m states.new_state.new_county.run
 ### By Feature
 - **Core Framework**: `core/` - Shared utilities (browser, logging, exceptions)
 - **Base Classes**: `core/base/` - Abstract classes to extend
+<<<<<<< Updated upstream
 - **Scrapers**: `site/states/{state}/{county}/` - County surplus sites
 - **Enrichment**: `site/enrichment/{site_name}/` - OSINT and data enrichment sites
+=======
+- **Scrapers**: `sites/states/{state}/{county}/` - County surplus sites
+- **Enrichment**: `sites/enrichment/{site_name}/` - OSINT and data enrichment sites
+>>>>>>> Stashed changes
 - **CLI**: `cli/main.py` - Command-line interface
 - **Scheduling**: `scheduler/` - Cron jobs and automation
 
@@ -141,9 +174,15 @@ URL → scraper.py → raw HTML
 ```
 Global (config/)
     ↓
+<<<<<<< Updated upstream
 State (site/states/{state}/config.yaml)
     ↓
 County (site/states/{state}/{county}/config.yaml)
+=======
+State (sites/states/{state}/config.yaml)
+    ↓
+County (sites/states/{state}/{county}/config.yaml)
+>>>>>>> Stashed changes
 ```
 
 ## Output Structure

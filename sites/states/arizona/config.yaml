@@ -1,8 +1,6 @@
-state:
-  name: Arizona
-  state: arizona
-  timezone: "America/Phoenix"
-
+# Arizona state-level defaults
+state: arizona
+timezone: America/Phoenix
 defaults:
   retry_attempts: 3
-  timeout: 20
+  timeout: 30

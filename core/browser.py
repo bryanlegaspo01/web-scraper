@@ -31,15 +31,5 @@ def create_driver(config):
     options.add_experimental_option('prefs', prefs)
     
     if config.get('headless'):
-        options.add_argument('--headless=new')  # Use new headless mode
-    
-    driver = webdriver.Chrome(options=options)
-    driver.download_dir = download_dir  # Store download dir on driver instance
-    
-    # Set timeouts
-    driver.set_page_load_timeout(config.get('page_load_timeout', 30))
-    driver.set_script_timeout(config.get('page_load_timeout', 30))
-    
-    return driver
-
-
+        options.add_argument('--headless')
+    return webdriver.Chrome(options=options)
