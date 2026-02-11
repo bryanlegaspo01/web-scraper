@@ -1,24 +1,23 @@
 import requests
-from .parser import BaxterParser
-from .serializer import BaxterSerializer
+from .parser import CoslParser
+from .serializer import CoslSerializer
 import yaml
 from time import sleep
 
-class BaxterScraper:
+class CoslScraper:
     def __init__(self, config_file):
         with open(config_file) as f:
             self.config = yaml.safe_load(f)
 
         self.base_url = self.config["base_url"]
         self.view_base_url = self.config["view_base_url"]
-        self.county_filter = self.config["county_filter"]
         self.letters = self.config["letters"]
         self.headers = self.config.get("headers", {})
         self.timeout = self.config.get("timeout", 30)  # updated timeout
         self.max_retries = self.config.get("max_retries", 3)
 
-        self.parser = BaxterParser()
-        self.serializer = BaxterSerializer(self.config["output_file"])
+        self.parser = CoslParser()
+        self.serializer = CoslSerializer(self.config["output_file"])
 
     def fetch_with_retries(self, url):
         """Fetch URL with retry logic"""
@@ -50,9 +49,6 @@ class BaxterScraper:
                     break
 
                 for row in rows:
-                    if row["county"] != self.county_filter:
-                        continue
-
                     # Fetch view page with retries
                     view_html = self.fetch_with_retries(self.view_base_url + row["view_link"])
                     if view_html:

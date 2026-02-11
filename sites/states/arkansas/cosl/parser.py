@@ -1,7 +1,7 @@
 from bs4 import BeautifulSoup
 
-class BaxterParser:
-    """Parse HTML for Baxter County pages"""
+class CoslParser:
+    """Parse HTML for COSL pages"""
 
     def parse_list_page(self, html):
         """Return list of rows as dicts from list page"""

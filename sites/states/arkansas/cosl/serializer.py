@@ -1,7 +1,7 @@
 import os
 import json
 
-class BaxterSerializer:
+class CoslSerializer:
     """Write each row to JSONL immediately"""
 
     def __init__(self, file_path):
