@@ -1,0 +1,14 @@
+site:
+  name: Okaloosa County
+  state: florida
+  county: okaloosa
+  url: https://app.powerbigov.us/view?r=eyJrIjoiY2MwZDFhZWEtODVkYS00ZjM0LTlmNmEtYWNlNjBlZGM4MjI5IiwidCI6IjQwYWI4ZmUzLTMyOTctNDc4Zi04MmVhLTJkYmRhMWIwZmJkOSJ9
+  enabled: true
+
+scraping:
+  timeout: 30
+  retry_attempts: 3
+  page_load_wait: 10
+
+headers:
+  User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36

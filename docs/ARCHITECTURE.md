@@ -46,7 +46,7 @@ scraping-server/
 │   ├── exceptions.py             # Custom exceptions
 │   └── utils.py                  # Shared utilities
 │
-├── 🗺️ Site Scrapers (site/)
+├── 🗺️ Site Scrapers (sites/)
 │   │
 │   ├── states/                   # State/county surplus sites
 │   │   │
@@ -135,7 +135,7 @@ scraping-server/
     │   ├── test_serializers.py
     │   └── test_end_to_end.py
     │
-    └── site/states/             # County-specific tests
+    └── sites/states/             # County-specific tests
         ├── california/
         │   ├── test_los_angeles.py
         │   └── test_san_francisco.py
@@ -157,7 +157,7 @@ scraping-server/
 - **base/parser.py**: Abstract parser interface
 - **backend/client.py**: HTTP client for backend API
 
-### County Modules (`site/states/{state}/{county}/`)
+### County Modules (`sites/states/{state}/{county}/`)
 Each county is completely self-contained:
 
 1. **config.yaml**: Site-specific configuration
@@ -247,9 +247,9 @@ Configuration is loaded and merged in this order:
 ```
 1. config/environment.yaml       (Global defaults)
    ↓
-2. site/states/{state}/config.yaml    (State-level overrides)
+2. sites/states/{state}/config.yaml    (State-level overrides)
    ↓
-3. site/states/{state}/{county}/config.yaml  (County-specific)
+3. sites/states/{state}/{county}/config.yaml  (County-specific)
    ↓
 4. .env                          (Secrets)
 ```

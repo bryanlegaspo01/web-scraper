@@ -1,6 +1,7 @@
 """Main CLI entry point"""
 import sys
 import importlib
+from pathlib import Path
 
 def run_site(site_path):
     """Run a specific site scraper
@@ -8,7 +9,7 @@ def run_site(site_path):
     Args:
         site_path: e.g., 'california/los_angeles'
     """
-    module_path = f"site.states.{site_path.replace('/', '.')}.run"
+    module_path = f"sites.states.{site_path.replace('/', '.')}.run"
     try:
         module = importlib.import_module(module_path)
         module.main()
@@ -17,6 +18,21 @@ def run_site(site_path):
         print(f"Details: {e}")
         sys.exit(1)
 
+def list_sites():
+    """List all available sites"""
+    # Use absolute path relative to this file to allow running from any CWD
+    base_path = Path(__file__).resolve().parent.parent / "sites" / "states"
+    if not base_path.exists():
+        print("No sites found.")
+        return
+
+    print("Available sites:")
+    for state in sorted(base_path.iterdir()):
+        if state.is_dir() and not state.name.startswith('__'):
+            for county in sorted(state.iterdir()):
+                if county.is_dir() and not county.name.startswith('__'):
+                    print(f"  {state.name}/{county.name}")
+ 
 def main():
     """CLI entry point"""
     if len(sys.argv) < 2:
@@ -28,6 +44,8 @@ def main():
 
     if command == 'run' and len(sys.argv) == 3:
         run_site(sys.argv[2])
+    elif command == 'list':
+        list_sites()
     else:
         print(f"Unknown command: {command}")
         sys.exit(1)

@@ -1,0 +1,16 @@
+site:
+  name: Mohave County
+  state: arizona
+  county: mohave
+  url: https://www.mohave.gov/departments/treasurer/general-use/excess-proceeds-list/
+  enabled: true
+
+scraping:
+  wait_timeout: 20
+  page_load_timeout: 30
+  retry_attempts: 3
+
+output:
+  data_dir: data/arizona/mohave
+  log_dir: logs/arizona/mohave
+  save_raw: true
