@@ -1,0 +1,9 @@
+base_url: "https://www.cosl.org/WebParcels/GetExcessByName"
+view_base_url: "https://www.cosl.org"
+county_filter: "BAXT"
+letters: "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+timeout: 30
+max_retries: 3
+headers:
+  User-Agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+output_file: "data/arkansas/baxter/excess_properties.jsonl"
