@@ -35,45 +35,45 @@ class CoslScraper:
         return None
 
     def scrape(self):
-    for letter in self.letters:
-        page = 1
-        page_failures = 0
-
-        while True:
-            url = f"{self.base_url}?pageNumber={page}&currentFilter={letter}"
-            html = self.fetch_with_retries(url)
-
-            if not html:
-                page_failures += 1
-
-                if page_failures >= self.max_retries:
-                    print(f"Page {page} failed repeatedly. Skipping to next letter.")
-                    break
-
-                print(f"Page {page} failed. Retrying...")
-                sleep(1)
-                continue
-
+        for letter in self.letters:
+            page = 1
             page_failures = 0
 
-            rows = self.parser.parse_list_page(html)
-            if not rows:
-                break
+            while True:
+                url = f"{self.base_url}?pageNumber={page}&currentFilter={letter}"
+                html = self.fetch_with_retries(url)
 
-            for row in rows:
-                view_link = row.get("view_link")
+                if not html:
+                    page_failures += 1
 
-                if view_link:
-                    view_url = urljoin(self.view_base_url, view_link)
-                    view_html = self.fetch_with_retries(view_url)
+                    if page_failures >= self.max_retries:
+                        print(f"Page {page} failed repeatedly. Skipping to next letter.")
+                        break
 
-                    if view_html:
-                        details = self.parser.parse_view_page(view_html)
-                        row.update(details)
+                    print(f"Page {page} failed. Retrying...")
+                    sleep(1)
+                    continue
 
-                self.serializer.write_row(row)
+                page_failures = 0
 
-            print(f"Letter {letter} page {page} done")
-            page += 1
-            sleep(0.5)
+                rows = self.parser.parse_list_page(html)
+                if not rows:
+                    break
+
+                for row in rows:
+                    view_link = row.get("view_link")
+
+                    if view_link:
+                        view_url = urljoin(self.view_base_url, view_link)
+                        view_html = self.fetch_with_retries(view_url)
+
+                        if view_html:
+                            details = self.parser.parse_view_page(view_html)
+                            row.update(details)
+
+                    self.serializer.write_row(row)
+
+                print(f"Letter {letter} page {page} done")
+                page += 1
+                sleep(0.5)
 
