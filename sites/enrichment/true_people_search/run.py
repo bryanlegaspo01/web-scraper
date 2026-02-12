@@ -1,0 +1,53 @@
+import yaml
+import json
+from pathlib import Path
+from sites.enrichment.true_people_search.scraper import DecodoTestScraper
+from core.proxy.decodo import DecodoProxy
+
+def main():
+    base_path = Path(__file__).parent
+    config_path = base_path / 'config.yaml'
+    
+    if not config_path.exists():
+        print(f"Config file not found at {config_path}")
+        return
+
+    with open(config_path) as f:
+        config = yaml.safe_load(f)
+        
+    print("Initializing Decodo Proxy...")
+    # Proxy Integration Logic
+    if config.get('proxy') and config['proxy'].get('provider') == 'decodo':
+        proxy_helper = DecodoProxy(config['proxy'])
+        
+        # Determine engine to format proxy correctly
+        engine = config.get('browser', {}).get('engine', 'selenium').lower()
+        
+        if engine == 'playwright':
+            proxy_config = proxy_helper.get_playwright_proxy()
+            if proxy_config:
+                config['browser']['proxy'] = proxy_config
+                print(f"Configured Playwright proxy: {proxy_config['server']}")
+    
+    print("Starting Scraper...")
+    scraper = DecodoTestScraper(config)
+    result = scraper.scrape()
+    
+    print("\n--- Scrape Result ---")
+    # Truncate output for readability if list is long
+    print(json.dumps(result, indent=2))
+    
+    # Save output
+    output_dir = Path(config['output']['data_dir'])
+    output_dir.mkdir(parents=True, exist_ok=True)
+    
+    with open(output_dir / 'result.json', 'w') as f:
+        json.dump(result, f, indent=2)
+        
+    if 'results' in result and len(result['results']) > 0:
+        print(f"\nSUCCESS: Found {len(result['results'])} records.")
+    else:
+        print("\nNote: No specific records found, check logs for details.")
+
+if __name__ == "__main__":
+    main()
