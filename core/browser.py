@@ -90,6 +90,10 @@ class PlaywrightDriver:
         if slow_mo is not None:
             launch_args["slow_mo"] = slow_mo
 
+        # Add proxy configuration if present
+        if config.get("proxy"):
+            launch_args["proxy"] = config["proxy"]
+
         if browser_name == "firefox":
             self._browser = self._pw.firefox.launch(headless=headless, **launch_args)
         elif browser_name == "webkit":
