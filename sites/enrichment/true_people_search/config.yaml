@@ -13,8 +13,8 @@ proxy:
   provider: decodo
   host: us.decodo.com
   port: 10001
-  username: sp0rrdap2x
-  password: Nlo=1R2itIzf7iml7S
+  username: ${DECODO_USERNAME}
+  password: ${DECODO_PASSWORD}
 
 output:
   data_dir: data/enrichment/decodo_test

@@ -5,6 +5,11 @@ from sites.enrichment.true_people_search.scraper import DecodoTestScraper
 from core.proxy.decodo import DecodoProxy
 
 def main():
+    # Load environment variables
+    from dotenv import load_dotenv
+    import os
+    load_dotenv()
+
     base_path = Path(__file__).parent
     config_path = base_path / 'config.yaml'
     
@@ -18,6 +23,12 @@ def main():
     print("Initializing Decodo Proxy...")
     # Proxy Integration Logic
     if config.get('proxy') and config['proxy'].get('provider') == 'decodo':
+        # Inject credentials from env if missing or placeholders
+        if config['proxy'].get('username') == '${DECODO_USERNAME}':
+            config['proxy']['username'] = os.getenv('DECODO_USERNAME')
+        if config['proxy'].get('password') == '${DECODO_PASSWORD}':
+            config['proxy']['password'] = os.getenv('DECODO_PASSWORD')
+
         proxy_helper = DecodoProxy(config['proxy'])
         
         # Determine engine to format proxy correctly
