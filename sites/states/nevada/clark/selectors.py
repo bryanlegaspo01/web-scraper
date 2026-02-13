@@ -1,22 +1,26 @@
 class Selectors:
-    # Main Grid Container
+    # --- SITE A: TREASURER (EXCESS PROCEEDS) ---
     GRID = "#gridParcel"
-    
-    # Rows inside the table body - using the specific Kendo class for stability
     ROWS = "tr.k-master-row"
-    
-    # Kendo Grid Columns (Mapped to the 4 primary data points)
-    # Col 1: Parcel Number
-    PARCEL_ID = "td:nth-child(1)"
-    
-    # Col 2: Owner (Extracts text even if hidden via CSS)
-    OWNER = "td:nth-child(2)"
-    
-    # Col 3: Amount of Excess Proceeds
-    AMOUNT = "td:nth-child(3)"
-    
-    # Col 4: Deed Recording Date
-    DATE = "td:nth-child(4)"
-    
-    # Pagination Controls - Targeted specifically to avoid modal conflicts
     NEXT_BTN = "#gridParcel a[title='Go to the next page']"
+
+    # --- SITE B: ASSESSOR (PROPERTY ENRICHMENT) ---
+    SEARCH_INPUT = "#tbParcel"
+    SEARCH_SUBMIT = "#btnSubmit"
+    
+    # Detail Page - General Info
+    LBL_OWNER = "#lblOwner1"
+    LBL_ADDR1 = "#lblAddr1"
+    LBL_ADDR2 = "#lblAddr2"
+    LBL_ADDR3 = "#lblAddr3"
+    LBL_LOCATION = "#lblLocation"
+    LBL_SALE_PRICE = "#lblSalePrice"
+    LBL_SALE_DATE = "#lblSaleDate"
+    
+    # Action Buttons
+    BTN_OWNER_HISTORY = "#linkOwnerHistory"
+
+    # --- OWNERSHIP HISTORY PAGE ---
+    # Using the specific IDs found in the history table HTML
+    HIST_CURRENT_OWNER = "#ContentPlaceHolder1_lblCurrentOwner"
+    HIST_CURRENT_DATE = "#ContentPlaceHolder1_lblCurrentRecordedDate"

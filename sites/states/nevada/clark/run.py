@@ -2,13 +2,14 @@ import os
 import json
 import yaml
 import time
+import random
 from .scraper import ClarkScraper
 from .parser import ClarkParser
 from .serializer import ClarkSerializer
-from .browser_factory import create_playwright_session
+from core.browser import create_driver
 
 def main():
-    # Load Config with better pathing
+    print("--- SCRAPER STARTING ---")
     base_dir = os.path.dirname(os.path.abspath(__file__))
     config_path = os.path.join(base_dir, 'config.yaml')
     
@@ -19,51 +20,52 @@ def main():
     with open(config_path, 'r') as f:
         config = yaml.safe_load(f)
 
-    # Safety check: Stop if the file was empty
     if config is None:
-        print("ERROR: config.yaml is empty. Please add the site URL and settings.")
+        print("ERROR: config.yaml is empty.")
         return
 
-    # Start Browser
-    pw, browser_instance, context, page = create_playwright_session()
-  
-
-    
+    # Use the mentor's factory with browser_settings from config
+    print("Starting browser via standard factory...")
+    driver = create_driver(config.get("browser_settings", {}))
 
     try:
-        # Initialize
-        scraper = ClarkScraper(config, page)
+        scraper = ClarkScraper(config, driver)
         parser = ClarkParser()
         serializer = ClarkSerializer()
 
-        # 1. Scrape (Iterate all 44 pages)
+        # STAGE 1: Scrape Treasurer
+        print("Stage 1: Scraping Treasurer list...")
         raw_html_pages = scraper.scrape()
-        
-        # 2. Parse
-        print(f"Parsing data from {len(raw_html_pages)} pages...")
         parsed_data = parser.parse(raw_html_pages)
         
-        # 3. Serialize & Save
+        # STAGE 2: Enrichment
         final_leads = []
+        print(f"Stage 2: Starting enrichment for {len(parsed_data['items'])} leads...")
+        
         for item in parsed_data['items']:
+            extra_info = scraper.enrich_data(item['parcel_id'])
+            if extra_info:
+                item.update(extra_info)
+            
             lead = serializer.serialize(item)
             lead['scraped_date'] = time.strftime("%Y-%m-%d")
             final_leads.append(lead)
-            
-        # 4. Save to Single JSON File
+            time.sleep(random.uniform(2, 4))
+
+        # STAGE 3: Save
         output_dir = os.path.join("data", "nevada", "clark")
         os.makedirs(output_dir, exist_ok=True)
-        
-        output_file = os.path.join(output_dir, "clark_results.json")
+        output_file = os.path.join(output_dir, "clark_enriched_results.json")
         with open(output_file, 'w') as f:
             json.dump(final_leads, f, indent=4)
             
-        print(f"SUCCESS: Saved {len(final_leads)} leads to {output_file}")
+        print(f"--- SUCCESS: Saved {len(final_leads)} enriched leads ---")
 
+    except Exception as e:
+        print(f"CRITICAL ERROR: {e}")
     finally:
-        context.close()
-        browser_instance.close()
-        pw.stop()
+        print("Closing browser session...")
+        driver.quit() # Standardized cleanup
 
 if __name__ == "__main__":
     main()
