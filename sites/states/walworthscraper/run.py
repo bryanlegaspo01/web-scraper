@@ -6,16 +6,6 @@ import re
 import io
 import json
 from urllib.parse import urljoin
-    for url in PDF_URLS:
-        print(f"Fetching PDF: {url}")
-        try:
-            text = fetch_pdf_text(url)
-            df = parse_records(text)
-            print(f"Found {len(df)} records")
-            all_dataframes.append(df)
-        except Exception as e:
-            print(f"Error processing {url}: {e}")
-            continue
 def clean_currency(value):
     """Removes symbols and converts to float for the 'price' field."""
     if not value:
