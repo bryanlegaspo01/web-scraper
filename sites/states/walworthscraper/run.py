@@ -66,6 +66,10 @@ def parse_pdf_table(pdf_content):
                     current_municipality = "Unknown"
                     
                     for row in table:
+                        if not row:
+                            continue
+                        if len(row) < 6:
+                            row = list(row) + [""] * (6 - len(row))
                         # Skip header rows based on common keywords in the image
                         if "MUNICIPALITY" in str(row[0]).upper() or "TAX KEY" in str(row[1]).upper():
                             continue
