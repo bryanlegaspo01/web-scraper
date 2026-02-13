@@ -3,7 +3,6 @@ requests>=2.31.0
 pyyaml>=6.0
 python-dotenv>=1.0.0
 jsonschema>=4.20.0
-msedgedriver-manager>=1.1.0
 beautifulsoup4==4.12.2
 pandas>=3.0.0
 lxml>=6.0.2
