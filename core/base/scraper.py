@@ -10,6 +10,7 @@ class BaseScraper(ABC):
 
     def init(self, config, driver):
         self.config = config
+        self.driver = driver
 
     @abstractmethod
     def scrape(self):
