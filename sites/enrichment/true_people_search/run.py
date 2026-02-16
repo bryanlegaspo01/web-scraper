@@ -39,6 +39,8 @@ def main():
             if proxy_config:
                 config['browser']['proxy'] = proxy_config
                 print(f"Configured Playwright proxy: {proxy_config['server']}")
+        else:
+             print("Warning: Proxy configuration is only supported for Playwright engine")
     
     print("Starting Scraper...")
     scraper = DecodoTestScraper(config)
@@ -49,10 +51,11 @@ def main():
     print(json.dumps(result, indent=2))
     
     # Save output
-    output_dir = Path(config['output']['data_dir'])
+    output_config = config.get('output', {})
+    output_dir = Path(output_config.get('data_dir', 'data/output'))
     output_dir.mkdir(parents=True, exist_ok=True)
     
-    with open(output_dir / 'result.json', 'w') as f:
+    with open(output_dir / 'result.json', 'w', encoding='utf-8') as f:
         json.dump(result, f, indent=2)
         
     if 'results' in result and len(result['results']) > 0:

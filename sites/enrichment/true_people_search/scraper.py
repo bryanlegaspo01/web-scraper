@@ -31,16 +31,16 @@ class DecodoTestScraper(BaseScraper):
                     try:
                         name_el = card.find_element("css selector", ".h4")
                         name = name_el.text.strip()
-                    except:
+                    except Exception:
                         name = "Unknown"
                         
                     try:
                         # Age is often in a span following the name or separate
                         age_text = card.text
-                        import re
+                        
                         age_match = re.search(r"Age: (\d+)", age_text)
                         age = age_match.group(1) if age_match else "N/A"
-                    except:
+                    except Exception:
                         age = "N/A"
                     
                     results.append({
