@@ -8,7 +8,7 @@ import pandas as pd
 class BaseScraper(ABC):
     """Base class for all scrapers"""
 
-    def init(self, config, driver):
+    def __init__(self, config, driver):
         self.config = config
         self.driver = driver
 
