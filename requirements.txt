@@ -9,3 +9,6 @@ lxml>=6.0.2
 webdriver-manager>=4.0.2
 pdfplumber>=0.11.0
 playwright>=1.41.0
+fastapi>=0.110.0
+uvicorn>=0.27.0
+httpx>=0.26.0
