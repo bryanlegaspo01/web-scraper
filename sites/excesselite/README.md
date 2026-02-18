@@ -1,86 +1,107 @@
-🏠 Playwright Mortgage Scraper
+ExcessElite Scraper
+A powerful, automated web scraper built with Python and Playwright to extract "Tax Sale Leads" from the ExcessElite platform. It features automated login, state-level filtering, and persistent storage to ensure no data is lost during long runs.
 
-Automated Mortgage Data scraper built with Python + Playwright that logs into ExcessElite, navigates to Mortgage Data, and exports counties with exactly 1 lead list into a CSV file.
+🚀 Features
+Automated Authentication: Logs into the platform automatically using provided credentials.
+Resume Capability: Automatically loads existing CSV data and skips previously processed records.
+State Filtering: Optionally target specific states or scan the entire national database.
+Robust Logging: Detailed logs stored in /logs to track progress and debug errors.
+Safety Handling: Gracefully handles KeyboardInterrupt (Ctrl+C) by saving current progress before exiting.
 
-📌 Features
+🛠️ Installation
+1. Clone the Repository
+Bash
+git clone <your-repo-url>
+cd excess-elite-scraper
+2. Install Dependencies
+Ensure you have Python 3.8+ installed. Install the required packages:
 
-🔐 Secure login using environment variables
+Bash
+pip install playwright
+3. Install Browser Binaries
+Playwright requires specific browser binaries to run:
 
-🌐 Real Chrome browser (less bot detection)
+Bash
+playwright install chromium
+⚙️ Configuration
+Create a config.py file in the root directory with the following variables:
 
-🧠 Human-like delays
+Python
+# config.py
 
-🎯 Scrape:
+BASE_URL = "https://app.excesselite.com" # Replace with actual base URL if different
+EMAIL = "your-email@example.com"
+PASSWORD = "your-secure-password"
 
-All states (--all)
+OUTPUT_DIR = "output"
+OUTPUT_FILE = "leads_data.csv"
 
-Specific states (--states)
+DEFAULT_TIMEOUT = 30000  # 30 seconds
+SLOW_MO = 50             # Delay in ms to stay under the radar
+📖 Usage
+Basic Run
+To scan all available states and counties for tax data:
 
-🔎 Filters counties with exactly 1 lead
+Bash
+python run.py
+Filtering by State
+To target specific states, modify the initialization in run.py:
 
-📄 CSV export
+Python
+# run.py
+from scraper import ExcessEliteScraper
 
-🛠 Requirements
+How to run
+ 🔹 Run All States
+python run.py
 
-Python 3.9+
+What happens:
+Logs in
+Scrapes every state
+Saves progressively to CSV
+Can be stopped anytime
 
-Google Chrome installed
+Automatically resumes on next run
 
-Playwright
+🔹 Run One Specific State
+python run.py --state ohio
 
-Pandas
+Other examples:
 
-📦 Installation
-pip install playwright pandas
-playwright install
-
-🔐 Set Environment Variables
-Windows (CMD)
-set EMAIL=your_email
-set PASSWORD=your_password
-
-Windows (PowerShell)
-$env:EMAIL="your_email"
-$env:PASSWORD="your_password"
-
-Mac/Linux
-export EMAIL=your_email
-export PASSWORD=your_password
-
-▶️ Usage
-Scrape All States
-python scraper.py --all
-
-Scrape Specific States
-python scraper.py --states Arizona,Texas
+python run.py --state arkansas
+python run.py --state georgia
 
 
-✔️ State names are case-insensitive
-✔️ Separate multiple states with commas
+This significantly reduces runtime.
 
-📊 Output
+🔹 Run Multiple States
+python run.py --state ohio arkansas georgia
 
-Creates:
 
-mortgage_leads.csv
 
-CSV Format
-State	County	Lead Count	Lead Link
-Nevada	Clark	1	https://excesselite.com/
-...
+if __name__ == "__main__":
+    # Scrape only Florida and Texas
+    scraper = ExcessEliteScraper(selected_states=["Florida", "Texas"])
+    scraper.run()
+📁 Project Structure
+File	Description
+scraper.py	Contains the ExcessEliteScraper class logic.
+run.py	The entry point for the application.
+config.py	(User Created) Stores credentials and constants.
+output/	Directory where CSV results are saved.
+logs/	Directory for scraper.log files.
+🛡️ How it Works
+Init: Checks for an existing leads_data.csv to build a "processed" list.
 
-Only counties with exactly 1 lead list are included.
+Login: Navigates to the login page and enters credentials.
 
-🧠 How It Works
+Discovery: Scans the national listing to find URLs for every state.
 
-Launches Chrome via Playwright
+County Logic: For each state, it iterates through "County Cards."
 
-Logs into ExcessElite
+Filtering: It only adds records where the lead type is explicitly identified as "Tax Sale Leads."
 
-Collects available states
+Auto-Save: Saves to the CSV every time a state is completed.
 
-Navigates to Mortgage Data
-
-Filters counties with 1 lead
-
-Saves results to CSV
+⚠️ Disclaimer
+This tool is for educational purposes only. Ensure you comply with the website's Terms of Service and robots.txt before running automated scrapers.

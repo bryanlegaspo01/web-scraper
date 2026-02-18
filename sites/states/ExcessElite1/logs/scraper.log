@@ -1,0 +1,89 @@
+2026-02-19 02:04:33,037 | INFO | Saved 0 records.
+2026-02-19 02:06:01,001 | INFO | Loaded 0 existing records.
+2026-02-19 02:06:30,360 | INFO | Saved 0 records.
+2026-02-19 02:06:34,468 | ERROR | Alaska | Error: Locator.inner_text: Error: strict mode violation: locator("div:has(h3):has(p:has-text('Lead Lists'))").first.locator("h3") resolved to 41 elements:
+    1) <h3 class="text-[13px] font-semibold text-[#303030] mb-1 truncate group-hover:text-[#b82601] transition-colors duration-300">Aleutians East Borough</h3> aka get_by_role("link", name="\uf64f Aleutians East Borough")
+    2) <h3 class="text-[13px] font-semibold text-[#303030] mb-1 truncate group-hover:text-[#b82601] transition-colors duration-300">Aleutians West Census Area</h3> aka get_by_role("link", name="\uf64f Aleutians West Census Area")
+    3) <h3 class="text-[13px] font-semibold text-[#303030] mb-1 truncate group-hover:text-[#b82601] transition-colors duration-300">Anchorage Municipality</h3> aka get_by_role("link", name="\uf64f Anchorage Municipality")
+    4) <h3 class="text-[13px] font-semibold text-[#303030] mb-1 truncate group-hover:text-[#b82601] transition-colors duration-300">Bethel Census Area</h3> aka get_by_role("link", name="\uf64f Bethel Census Area")
+    5) <h3 class="text-[13px] font-semibold text-[#303030] mb-1 truncate group-hover:text-[#b82601] transition-colors duration-300">Bristol Bay Borough</h3> aka get_by_role("link", name="\uf64f Bristol Bay Borough")
+    6) <h3 class="text-[13px] font-semibold text-[#303030] mb-1 truncate group-hover:text-[#b82601] transition-colors duration-300">Chugach Census Area</h3> aka get_by_role("link", name="\uf64f Chugach Census Area")
+    7) <h3 class="text-[13px] font-semibold text-[#303030] mb-1 truncate group-hover:text-[#b82601] transition-colors duration-300">Copper River Census Area</h3> aka get_by_role("link", name="\uf64f Copper River Census Area")
+    8) <h3 class="text-[13px] font-semibold text-[#303030] mb-1 truncate group-hover:text-[#b82601] transition-colors duration-300">Denali Borough</h3> aka get_by_role("link", name="\uf64f Denali Borough")
+    9) <h3 class="text-[13px] font-semibold text-[#303030] mb-1 truncate group-hover:text-[#b82601] transition-colors duration-300">Dillingham Census Area</h3> aka get_by_role("link", name="\uf64f Dillingham Census Area")
+    10) <h3 class="text-[13px] font-semibold text-[#303030] mb-1 truncate group-hover:text-[#b82601] transition-colors duration-300">Fairbanks North Star Borough</h3> aka get_by_role("link", name="\uf64f Fairbanks North Star Borough")
+    ...
+
+Call log:
+  - waiting for locator("div:has(h3):has(p:has-text('Lead Lists'))").first.locator("h3")
+
+2026-02-19 02:06:34,479 | INFO | Saved 0 records.
+2026-02-19 02:06:37,771 | ERROR | Arizona | Error: Locator.inner_text: Error: strict mode violation: locator("div:has(h3):has(p:has-text('Lead Lists'))").first.locator("h3") resolved to 26 elements:
+    1) <h3 class="text-[13px] font-semibold text-[#303030] mb-1 truncate group-hover:text-[#b82601] transition-colors duration-300">Apache</h3> aka get_by_role("link", name="\uf64f Apache")
+    2) <h3 class="text-[13px] font-semibold text-[#303030] mb-1 truncate group-hover:text-[#b82601] transition-colors duration-300">Cochise</h3> aka get_by_role("link", name="\uf64f Cochise")
+    3) <h3 class="text-[13px] font-semibold text-[#303030] mb-1 truncate group-hover:text-[#b82601] transition-colors duration-300">Coconino</h3> aka get_by_role("link", name="\uf64f Coconino")
+    4) <h3 class="text-[13px] font-semibold text-[#303030] mb-1 truncate group-hover:text-[#b82601] transition-colors duration-300">Gila</h3> aka get_by_role("link", name="\uf64f Gila")
+    5) <h3 class="text-[13px] font-semibold text-[#303030] mb-1 truncate group-hover:text-[#b82601] transition-colors duration-300">Graham</h3> aka get_by_role("link", name="\uf64f Graham")
+    6) <h3 class="text-[13px] font-semibold text-[#303030] mb-1 truncate group-hover:text-[#b82601] transition-colors duration-300">Greenlee</h3> aka get_by_role("link", name="\uf64f Greenlee")
+    7) <h3 class="text-[13px] font-semibold text-[#303030] mb-1 truncate group-hover:text-[#b82601] transition-colors duration-300">La  Paz</h3> aka get_by_role("link", name="\uf64f La Paz")
+    8) <h3 class="text-[13px] font-semibold text-[#303030] mb-1 truncate group-hover:text-[#b82601] transition-colors duration-300">Maricopa</h3> aka get_by_role("link", name="\uf64f Maricopa")
+    9) <h3 class="text-[13px] font-semibold text-[#303030] mb-1 truncate group-hover:text-[#b82601] transition-colors duration-300">Mohave</h3> aka get_by_role("link", name="\uf64f Mohave")
+    10) <h3 class="text-[13px] font-semibold text-[#303030] mb-1 truncate group-hover:text-[#b82601] transition-colors duration-300">Navajo</h3> aka get_by_role("link", name="\uf64f Navajo")
+    ...
+
+Call log:
+  - waiting for locator("div:has(h3):has(p:has-text('Lead Lists'))").first.locator("h3")
+
+2026-02-19 02:06:37,774 | INFO | Saved 0 records.
+2026-02-19 02:06:42,887 | ERROR | Arkansas | Error: Locator.inner_text: Error: strict mode violation: locator("div:has(h3):has(p:has-text('Lead Lists'))").first.locator("h3") resolved to 87 elements:
+    1) <h3 class="text-[13px] font-semibold text-[#303030] mb-1 truncate group-hover:text-[#b82601] transition-colors duration-300">Arkansas</h3> aka get_by_role("link", name="\uf64f Arkansas")
+    2) <h3 class="text-[13px] font-semibold text-[#303030] mb-1 truncate group-hover:text-[#b82601] transition-colors duration-300">Ashley</h3> aka get_by_role("link", name="\uf64f Ashley 1 Lead Lists")
+    3) <h3 class="text-[13px] font-semibold text-[#303030] mb-1 truncate group-hover:text-[#b82601] transition-colors duration-300">Baxter</h3> aka get_by_role("link", name="\uf64f Baxter")
+    4) <h3 class="text-[13px] font-semibold text-[#303030] mb-1 truncate group-hover:text-[#b82601] transition-colors duration-300">Benton</h3> aka get_by_role("link", name="\uf64f Benton 1 Lead Lists")
+    5) <h3 class="text-[13px] font-semibold text-[#303030] mb-1 truncate group-hover:text-[#b82601] transition-colors duration-300">Boone</h3> aka get_by_role("link", name="\uf64f Boone 1 Lead Lists")
+    6) <h3 class="text-[13px] font-semibold text-[#303030] mb-1 truncate group-hover:text-[#b82601] transition-colors duration-300">Bradley</h3> aka get_by_role("link", name="\uf64f Bradley 1 Lead Lists")
+    7) <h3 class="text-[13px] font-semibold text-[#303030] mb-1 truncate group-hover:text-[#b82601] transition-colors duration-300">Calhoun</h3> aka get_by_role("link", name="\uf64f Calhoun")
+    8) <h3 class="text-[13px] font-semibold text-[#303030] mb-1 truncate group-hover:text-[#b82601] transition-colors duration-300">Carroll</h3> aka get_by_role("link", name="\uf64f Carroll 1 Lead Lists")
+    9) <h3 class="text-[13px] font-semibold text-[#303030] mb-1 truncate group-hover:text-[#b82601] transition-colors duration-300">Chicot</h3> aka get_by_role("link", name="\uf64f Chicot 1 Lead Lists")
+    10) <h3 class="text-[13px] font-semibold text-[#303030] mb-1 truncate group-hover:text-[#b82601] transition-colors duration-300">Clark</h3> aka get_by_role("link", name="\uf64f Clark 1 Lead Lists")
+    ...
+
+Call log:
+  - waiting for locator("div:has(h3):has(p:has-text('Lead Lists'))").first.locator("h3")
+
+2026-02-19 02:06:42,892 | INFO | Saved 0 records.
+2026-02-19 02:06:47,832 | ERROR | California | Error: Locator.inner_text: Error: strict mode violation: locator("div:has(h3):has(p:has-text('Lead Lists'))").first.locator("h3") resolved to 69 elements:
+    1) <h3 class="text-[13px] font-semibold text-[#303030] mb-1 truncate group-hover:text-[#b82601] transition-colors duration-300">Alameda</h3> aka get_by_role("link", name="\uf64f Alameda")
+    2) <h3 class="text-[13px] font-semibold text-[#303030] mb-1 truncate group-hover:text-[#b82601] transition-colors duration-300">Alpine</h3> aka get_by_role("link", name="\uf64f Alpine")
+    3) <h3 class="text-[13px] font-semibold text-[#303030] mb-1 truncate group-hover:text-[#b82601] transition-colors duration-300">Amador</h3> aka get_by_role("link", name="\uf64f Amador 1 Lead Lists")
+    4) <h3 class="text-[13px] font-semibold text-[#303030] mb-1 truncate group-hover:text-[#b82601] transition-colors duration-300">Butte</h3> aka get_by_role("link", name="\uf64f Butte")
+    5) <h3 class="text-[13px] font-semibold text-[#303030] mb-1 truncate group-hover:text-[#b82601] transition-colors duration-300">Calaveras</h3> aka get_by_role("link", name="\uf64f Calaveras 1 Lead Lists")
+    6) <h3 class="text-[13px] font-semibold text-[#303030] mb-1 truncate group-hover:text-[#b82601] transition-colors duration-300">Colusa</h3> aka get_by_role("link", name="\uf64f Colusa")
+    7) <h3 class="text-[13px] font-semibold text-[#303030] mb-1 truncate group-hover:text-[#b82601] transition-colors duration-300">Contra Costa</h3> aka get_by_role("link", name="\uf64f Contra Costa 1 Lead Lists")
+    8) <h3 class="text-[13px] font-semibold text-[#303030] mb-1 truncate group-hover:text-[#b82601] transition-colors duration-300">Del Norte</h3> aka get_by_role("link", name="\uf64f Del Norte")
+    9) <h3 class="text-[13px] font-semibold text-[#303030] mb-1 truncate group-hover:text-[#b82601] transition-colors duration-300">El Dorado</h3> aka get_by_role("link", name="\uf64f El Dorado 1 Lead Lists")
+    10) <h3 class="text-[13px] font-semibold text-[#303030] mb-1 truncate group-hover:text-[#b82601] transition-colors duration-300">Fresno</h3> aka get_by_role("link", name="\uf64f Fresno 1 Lead Lists")
+    ...
+
+Call log:
+  - waiting for locator("div:has(h3):has(p:has-text('Lead Lists'))").first.locator("h3")
+
+2026-02-19 02:06:47,835 | INFO | Saved 0 records.
+2026-02-19 02:06:51,643 | ERROR | Colorado | Error: Locator.inner_text: Error: strict mode violation: locator("div:has(h3):has(p:has-text('Lead Lists'))").first.locator("h3") resolved to 75 elements:
+    1) <h3 class="text-[13px] font-semibold text-[#303030] mb-1 truncate group-hover:text-[#b82601] transition-colors duration-300">Adams</h3> aka get_by_role("link", name="\uf64f Adams")
+    2) <h3 class="text-[13px] font-semibold text-[#303030] mb-1 truncate group-hover:text-[#b82601] transition-colors duration-300">Alamosa</h3> aka get_by_role("link", name="\uf64f Alamosa")
+    3) <h3 class="text-[13px] font-semibold text-[#303030] mb-1 truncate group-hover:text-[#b82601] transition-colors duration-300">Arapahoe</h3> aka get_by_role("link", name="\uf64f Arapahoe")
+    4) <h3 class="text-[13px] font-semibold text-[#303030] mb-1 truncate group-hover:text-[#b82601] transition-colors duration-300">Archuleta</h3> aka get_by_role("link", name="\uf64f Archuleta")
+    5) <h3 class="text-[13px] font-semibold text-[#303030] mb-1 truncate group-hover:text-[#b82601] transition-colors duration-300">Baca</h3> aka get_by_role("link", name="\uf64f Baca")
+    6) <h3 class="text-[13px] font-semibold text-[#303030] mb-1 truncate group-hover:text-[#b82601] transition-colors duration-300">Bent</h3> aka get_by_role("link", name="\uf64f Bent")
+    7) <h3 class="text-[13px] font-semibold text-[#303030] mb-1 truncate group-hover:text-[#b82601] transition-colors duration-300">Boulder</h3> aka get_by_role("link", name="\uf64f Boulder")
+    8) <h3 class="text-[13px] font-semibold text-[#303030] mb-1 truncate group-hover:text-[#b82601] transition-colors duration-300">Broomfield</h3> aka get_by_role("link", name="\uf64f Broomfield")
+    9) <h3 class="text-[13px] font-semibold text-[#303030] mb-1 truncate group-hover:text-[#b82601] transition-colors duration-300">Chaffee</h3> aka get_by_role("link", name="\uf64f Chaffee")
+    10) <h3 class="text-[13px] font-semibold text-[#303030] mb-1 truncate group-hover:text-[#b82601] transition-colors duration-300">Cheyenne</h3> aka get_by_role("link", name="\uf64f Cheyenne")
+    ...
+
+Call log:
+  - waiting for locator("div:has(h3):has(p:has-text('Lead Lists'))").first.locator("h3")
+
+2026-02-19 02:06:51,647 | INFO | Saved 0 records.
+2026-02-19 02:06:53,477 | INFO | Saved 0 records.

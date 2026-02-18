@@ -1,0 +1,27 @@
+🔹 Run All States
+python run.py
+
+
+What happens:
+Logs in
+Scrapes every state
+Saves progressively to CSV
+Can be stopped anytime
+
+Automatically resumes on next run
+
+🔹 Run One Specific State
+python run.py --state ohio
+
+Other examples:
+
+python run.py --state arkansas
+python run.py --state georgia
+
+
+This significantly reduces runtime.
+
+🔹 Run Multiple States
+python run.py --state ohio arkansas georgia
+
+
