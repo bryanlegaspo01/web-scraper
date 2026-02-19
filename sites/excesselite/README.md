@@ -1,107 +1,91 @@
-ExcessElite Scraper
-A powerful, automated web scraper built with Python and Playwright to extract "Tax Sale Leads" from the ExcessElite platform. It features automated login, state-level filtering, and persistent storage to ensure no data is lost during long runs.
+# ExcessElite Scrapers
 
-🚀 Features
-Automated Authentication: Logs into the platform automatically using provided credentials.
-Resume Capability: Automatically loads existing CSV data and skips previously processed records.
-State Filtering: Optionally target specific states or scan the entire national database.
-Robust Logging: Detailed logs stored in /logs to track progress and debug errors.
-Safety Handling: Gracefully handles KeyboardInterrupt (Ctrl+C) by saving current progress before exiting.
+Playwright-based scrapers for ExcessElite with a middleware orchestration mode that:
 
-🛠️ Installation
-1. Clone the Repository
-Bash
-git clone <your-repo-url>
-cd excess-elite-scraper
-2. Install Dependencies
-Ensure you have Python 3.8+ installed. Install the required packages:
+- logs in once per run,
+- runs both tax and mortgage county discovery in one browser/context lifecycle,
+- computes target counties using the intersection of both sources,
+- writes target and audit artifacts for traceability.
 
-Bash
-pip install playwright
-3. Install Browser Binaries
-Playwright requires specific browser binaries to run:
+## Environment variables
 
-Bash
+Set credentials only via environment variables:
+
+- `SCRAPER_EMAIL`
+- `SCRAPER_PASSWORD`
+
+Example (PowerShell):
+
+```powershell
+$env:SCRAPER_EMAIL="your-email@example.com"
+$env:SCRAPER_PASSWORD="your-password"
+```
+
+## Install
+
+```bash
+pip install playwright python-dotenv
 playwright install chromium
-⚙️ Configuration
-Create a config.py file in the root directory with the following variables:
+```
 
-Python
-# config.py
+## Middleware mode (recommended)
 
-BASE_URL = "https://app.excesselite.com" # Replace with actual base URL if different
-EMAIL = "your-email@example.com"
-PASSWORD = "your-secure-password"
+Run from `sites/excesselite`:
 
-OUTPUT_DIR = "output"
-OUTPUT_FILE = "leads_data.csv"
-
-DEFAULT_TIMEOUT = 30000  # 30 seconds
-SLOW_MO = 50             # Delay in ms to stay under the radar
-📖 Usage
-Basic Run
-To scan all available states and counties for tax data:
-
-Bash
+```bash
 python run.py
-Filtering by State
-To target specific states, modify the initialization in run.py:
+```
 
-Python
-# run.py
-from scraper import ExcessEliteScraper
+Useful options:
 
-How to run
- 🔹 Run All States
-python run.py
+- `--state ohio georgia` optional state filter
+- `--dry-run` build outputs only (skip dispatch)
+- `--headless` or `--no-headless`
+- `--output-dir output/custom`
+- `--storage-state output/excesselite_storage_state.json`
 
-What happens:
-Logs in
-Scrapes every state
-Saves progressively to CSV
-Can be stopped anytime
+Example dry-run for one state:
 
-Automatically resumes on next run
+```bash
+python run.py --state ohio --dry-run --no-headless
+```
 
-🔹 Run One Specific State
-python run.py --state ohio
+## Middleware outputs
 
-Other examples:
+By default, files are written under `output/`:
 
-python run.py --state arkansas
-python run.py --state georgia
+- `excesselite_intersection_targets.csv` (final target list)
+- `excesselite_audit.csv` (flat audit by bucket)
+- `excesselite_audit.json` (full structured audit)
+- `excesselite_leads.csv` (lead-level rows with property and contact details)
+- `excesselite_storage_state.json` (session state cache, if enabled)
 
+`excesselite_leads.csv` includes:
 
-This significantly reduces runtime.
+- `address`
+- `owner_name`
+- `surplus_fund`
+- `sale_amount`
+- `contact_information`
 
-🔹 Run Multiple States
-python run.py --state ohio arkansas georgia
+Buckets in audit artifacts:
 
+- `tax_only`
+- `mortgage_only`
+- `intersection` (this is the scrape target list)
 
+## Legacy standalone collectors
 
-if __name__ == "__main__":
-    # Scrape only Florida and Texas
-    scraper = ExcessEliteScraper(selected_states=["Florida", "Texas"])
-    scraper.run()
-📁 Project Structure
-File	Description
-scraper.py	Contains the ExcessEliteScraper class logic.
-run.py	The entry point for the application.
-config.py	(User Created) Stores credentials and constants.
-output/	Directory where CSV results are saved.
-logs/	Directory for scraper.log files.
-🛡️ How it Works
-Init: Checks for an existing leads_data.csv to build a "processed" list.
+Tax collector standalone:
 
-Login: Navigates to the login page and enters credentials.
+```bash
+python scrapers/taxdatascraper.py --state ohio georgia --no-headless
+```
 
-Discovery: Scans the national listing to find URLs for every state.
+Mortgage collector standalone:
 
-County Logic: For each state, it iterates through "County Cards."
+```bash
+python scrapers/mortgageLeadScraper.py --states Ohio,Georgia --no-headless
+```
 
-Filtering: It only adds records where the lead type is explicitly identified as "Tax Sale Leads."
-
-Auto-Save: Saves to the CSV every time a state is completed.
-
-⚠️ Disclaimer
-This tool is for educational purposes only. Ensure you comply with the website's Terms of Service and robots.txt before running automated scrapers.
+Both standalone scripts continue to use Playwright and `SCRAPER_EMAIL` / `SCRAPER_PASSWORD`.
