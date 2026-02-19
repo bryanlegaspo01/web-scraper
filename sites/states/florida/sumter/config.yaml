@@ -1,0 +1,23 @@
+site:
+  name: Surplus Claims Sheet
+  source: Google Sheets PDF Export
+
+request:
+  url: "https://www.sumterclerk.com/surplus-funds-list"
+  method: GET
+  timeout: 60
+
+output:
+  csv_path: "data/raw/florida/sumter/taxdeedsalesurplus.csv"
+  json_path: "data/raw/florida/sumter/taxdeedsalesurplus.json"
+  
+
+parsing:
+  expected_columns:
+    - PROPERTY OWNER & ADDRESS
+    - APPLICATION 
+    - SALE DATE
+    - AMOUNT OF SURPLUS
+    - PARCEL 
+    - APPLICATION DATE
+    - CLAIMS
