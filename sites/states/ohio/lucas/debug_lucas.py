@@ -9,14 +9,14 @@ from .parser import LucasParser
 
 def debug_pdf():
     print("=" * 60)
-    print("LUCAS COUNTY (FL) PDF SCRAPER - DEBUG MODE")
+    print("LUCAS COUNTY (OH) PDF SCRAPER - DEBUG MODE")
     print("=" * 60)
 
     base_path = Path(__file__).parent
     with open(base_path / 'config.yaml') as f:
         config = yaml.safe_load(f)
 
-    url = config['site']['url']
+    url = config['site']['base_url']
     print(f"URL: {url}")
 
     try:

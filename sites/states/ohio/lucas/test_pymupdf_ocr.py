@@ -17,9 +17,13 @@ def extract_text_with_pymupdf_ocr(pdf_path, logger):
         import pytesseract
         from PIL import Image
         import io
+        import os
         
         # Configure Tesseract path
-        pytesseract.pytesseract.tesseract_cmd = r"C:\Users\Lenovo\Documents\GitHub\Tesseract-OCR\tesseract.exe"
+        # Download Tesseract OCR if not in PATH and make sure to set TESSERACT_CMD in .env
+        tesseract_cmd = os.getenv("TESSERACT_CMD")
+        if tesseract_cmd:
+            pytesseract.pytesseract.tesseract_cmd = tesseract_cmd
         
         logger.info("Opening PDF with PyMuPDF for image extraction...")
         doc = fitz.open(str(pdf_path))
@@ -95,7 +99,7 @@ if __name__ == "__main__":
     logging.basicConfig(level=logging.INFO, format='%(message)s')
     logger = logging.getLogger(__name__)
     
-    pdf_path = Path(r"data\ohio\lucas\raw\2026-02-11.pdf")
+    pdf_path = Path(r"data\ohio\lucas\raw\2026-02-19.pdf")
     
     if not pdf_path.exists():
         print(f"Error: PDF not found at {pdf_path}")

@@ -17,13 +17,13 @@ class LucasSerializer:
             serialized_items = [self._serialize_item(item) for item in items]
 
             # Calculate total amount from items if not in metadata
-            total_amount = 0.0
-            for item in items:
-                if 'amount_numeric' in item:
-                    total_amount += item['amount_numeric']
-            
-            avg_amount = total_amount / len(items) if items else 0.0
-
+            amount_values = [
+                v for v in (item.get('amount_numeric') for item in items)
+                if isinstance(v, (int, float))
+            ]
+            total_amount = sum(amount_values)
+            count_with_amount = len(amount_values)
+            avg_amount = total_amount / count_with_amount if count_with_amount else 0.0
             return {
                 'source': {
                     'county': 'lucas',
@@ -34,7 +34,7 @@ class LucasSerializer:
                 'metadata': {
                     'total_records': metadata.get('total_records', len(items)),
                     'records_with_case_number': metadata.get('records_with_case_number', 0),
-                    'records_with_amount': metadata.get('records_with_amount', 0),
+                    'records_with_amount': metadata.get('records_with_amount', count_with_amount),
                     'records_with_address': metadata.get('records_with_address', 0),
                     'total_amount': total_amount,
                     'average_amount': avg_amount,

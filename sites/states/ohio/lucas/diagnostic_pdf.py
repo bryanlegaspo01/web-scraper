@@ -168,7 +168,11 @@ print("-" * 40)
 try:
     if 'images' in locals() and images:
         import pytesseract
-        pytesseract.pytesseract.tesseract_cmd = r"C:\Users\Lenovo\Documents\GitHub\Tesseract-OCR\tesseract.exe"
+        import os
+        # Download Tesseract OCR if not in PATH and make sure to set TESSERACT_CMD in .env
+        tesseract_cmd = os.getenv("TESSERACT_CMD")
+        if tesseract_cmd:
+            pytesseract.pytesseract.tesseract_cmd = tesseract_cmd
         
         print(f"✓ Running OCR on first page...")
         ocr_text = pytesseract.image_to_string(images[0])
