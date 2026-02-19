@@ -1,0 +1,20 @@
+{
+  "type": "object",
+  "required": [
+    "file_number",
+    "owner",
+    "balance",
+    "scraped_at"
+  ],
+  "properties": {
+    "file_number": { "type": "string" },
+    "certificate_number": { "type": "string" },
+    "parcel_id": { "type": "string" },
+    "owner": { "type": "string" },
+    "sale_date": { "type": "string" },
+    "balance": { "type": "string" },
+    "unclaimed_date": { "type": "string" },
+    "appraiser_url": { "type": "string" },
+    "scraped_at": { "type": "string" }
+  }
+}

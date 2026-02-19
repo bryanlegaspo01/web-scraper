@@ -1,0 +1,77 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "county": {
+      "type": "string",
+      "const": "collier"
+    },
+    "state": {
+      "type": "string",
+      "const": "florida"
+    },
+    "source": {
+      "type": "string"
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "sale_date": {
+            "type": "string",
+            "description": "Date of tax deed sale"
+          },
+          "tda_number": {
+            "type": "string",
+            "description": "Tax Deed Application number"
+          },
+          "unclaimed_surplus": {
+            "type": "string",
+            "description": "Amount of unclaimed surplus funds"
+          },
+          "deadline_120_days": {
+            "type": "string",
+            "description": "120-day deadline to file claim"
+          },
+          "owner_and_address": {
+            "type": "string",
+            "description": "Legal titleholder name and address combined"
+          },
+          "property_id": {
+            "type": "string",
+            "description": "Property identification number"
+          },
+          "legal_description": {
+            "type": "string",
+            "description": "Legal property description"
+          }
+        },
+        "required": [
+          "sale_date",
+          "tda_number",
+          "unclaimed_surplus",
+          "deadline_120_days"
+        ]
+      }
+    },
+    "metadata": {
+      "type": "object",
+      "properties": {
+        "source": {
+          "type": "string"
+        },
+        "county": {
+          "type": "string"
+        },
+        "state": {
+          "type": "string"
+        },
+        "total_records": {
+          "type": "integer"
+        }
+      }
+    }
+  },
+  "required": ["county", "state", "source", "items"]
+}

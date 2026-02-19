@@ -1,0 +1,48 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "county": {
+      "type": "string",
+      "const": "mohave"
+    },
+    "state": {
+      "type": "string",
+      "const": "arizona"
+    },
+    "total_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "case_number": {
+            "type": "string",
+            "description": "Case number for the excess proceeds"
+          },
+          "trustor": {
+            "type": "string",
+            "description": "Name of the trustor"
+          },
+          "deposit_date": {
+            "type": "string",
+            "description": "Date when deposit was made"
+          },
+          "deposit_amount": {
+            "type": "number",
+            "description": "Original deposit amount"
+          },
+          "current_balance": {
+            "type": "number",
+            "description": "Current balance available"
+          }
+        },
+        "required": ["case_number", "trustor", "deposit_date", "deposit_amount", "current_balance"]
+      }
+    }
+  },
+  "required": ["county", "state", "items"]
+}

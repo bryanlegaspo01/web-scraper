@@ -1,0 +1,8 @@
+site:
+  name: Montgomery County CaptureCAMA
+  state: alabama
+  county: montgomery
+  # Targeting the downloads page directly to find the XLSX
+  url: https://montgomery.capturecama.com/Downloads.aspx
+  enabled: true
+  type: "Tax Sale / Excess"
