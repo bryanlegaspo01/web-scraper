@@ -1,0 +1,4556 @@
+{
+  "items": [
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00002-2024",
+      "certificate_number": "65412020",
+      "amount_available": 413.98,
+      "previous_owner": "RUMILDO COLON",
+      "property_id": "102625000000032020"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00003-2024",
+      "certificate_number": "65462020",
+      "amount_available": 594.2,
+      "previous_owner": "MANUEL MERCED",
+      "property_id": "102625000000032100"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00004-2024",
+      "certificate_number": "65662020",
+      "amount_available": 174.99,
+      "previous_owner": "HERIBERTO VELEZ BENN/CLOTILDE BOCANEGRA MALDONADO",
+      "property_id": "102625000000034090"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00009-2024",
+      "certificate_number": "68682020",
+      "amount_available": 250.27,
+      "previous_owner": "GEORGINA A BLANCO/MARGARITO G BLANCO",
+      "property_id": "352625000000044080"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00010-2024",
+      "certificate_number": "68732020",
+      "amount_available": 212.81,
+      "previous_owner": "LAKELAND WEST SIDE MOTORS INC",
+      "property_id": "352625298000022150"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00014-2024",
+      "certificate_number": "103062020",
+      "amount_available": 344.36,
+      "previous_owner": "VIRGINIA L STUMER",
+      "property_id": "192626000000034090"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00016-2024",
+      "certificate_number": "183062018",
+      "amount_available": 291.55,
+      "previous_owner": "ROY E SAPP/ROBERT D SAPP",
+      "property_id": "303128000000043190"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00019-2024",
+      "certificate_number": "62332017",
+      "amount_available": 517.81,
+      "previous_owner": "FRANCISCO FERNANDEZ ROCA",
+      "property_id": "082625000000021080"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00020-2024",
+      "certificate_number": "62382017",
+      "amount_available": 1518.24,
+      "previous_owner": "JOSE RODGIGUEZ DELGADO",
+      "property_id": "082625000000021210"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00021-2024",
+      "certificate_number": "62392017",
+      "amount_available": 429.6,
+      "previous_owner": "JOSE A JUARBE ORTIZ",
+      "property_id": "082625000000022010"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00022-2024",
+      "certificate_number": "62452017",
+      "amount_available": 631.74,
+      "previous_owner": "EFRAIN JIMINEZ ORTIZ",
+      "property_id": "082625000000024020"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00023-2024",
+      "certificate_number": "62462017",
+      "amount_available": 927.24,
+      "previous_owner": "DOMINGO LEBRON CORDERO",
+      "property_id": "082625000000024030"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00025-2024",
+      "certificate_number": "62492017",
+      "amount_available": 1025.74,
+      "previous_owner": "LUIS E GIRON MOREL",
+      "property_id": "082625000000024110"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00026-2024",
+      "certificate_number": "105792020",
+      "amount_available": 2243.59,
+      "previous_owner": "DANIEL M MARTINEZ",
+      "property_id": "102726000000013030"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00029-2024",
+      "certificate_number": "59382018",
+      "amount_available": 1852.31,
+      "previous_owner": "KEMEL P SUAREZ/MARINA MENENDEZ",
+      "property_id": "042625000000032050"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00031-2024",
+      "certificate_number": "59722018",
+      "amount_available": 95.41,
+      "previous_owner": "EST OF CLODUARD BERNARD/CARMEN SOCORRO GARCIA BERNARD",
+      "property_id": "042625000000041160"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00032-2024",
+      "certificate_number": "64732020",
+      "amount_available": 6472.44,
+      "previous_owner": "LUZ MARY JARAMILLO/HAROLD GIRALDO/MARIELA GARCIA",
+      "property_id": "092625000000044030"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00035-2024",
+      "certificate_number": "60852018",
+      "amount_available": 4008.65,
+      "previous_owner": "FELIPE VARGAS VARGAS",
+      "property_id": "092625000000033150"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00037-2024",
+      "certificate_number": "61042018",
+      "amount_available": 1954.14,
+      "previous_owner": "CASIMIRO ALVEREZ ROMAN",
+      "property_id": "092625000000043010"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00038-2024",
+      "certificate_number": "61862018",
+      "amount_available": 1182.35,
+      "previous_owner": "MICHAEL KEECH TR/RONALD KEECH/ELIZABETH KEECH/VALERIE KEECH",
+      "property_id": "102625000000033080"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00039-2024",
+      "certificate_number": "61982018",
+      "amount_available": 401.69,
+      "previous_owner": "JC INVESTMENT INC/EDNA MAGAZ",
+      "property_id": "102625000000034130"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00040-2024",
+      "certificate_number": "61992018",
+      "amount_available": 806.98,
+      "previous_owner": "PEDRO M MORALES DE LOS SANTOS",
+      "property_id": "102625000000034140"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00045-2024",
+      "certificate_number": "982021",
+      "amount_available": 421.1,
+      "previous_owner": "AURELIO CARABALLO",
+      "property_id": "222622000000031080"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00046-2024",
+      "certificate_number": "1012021",
+      "amount_available": 1286.73,
+      "previous_owner": "JUAN B MANGUAL/LOURDES DELGADO",
+      "property_id": "222622000000031160"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00047-2024",
+      "certificate_number": "182021",
+      "amount_available": 2312.24,
+      "previous_owner": "JOSE OVIDIO COLON COLON/LUIS M RIVERA",
+      "property_id": "022622000000033190"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00049-2024",
+      "certificate_number": "232021",
+      "amount_available": 2038.06,
+      "previous_owner": "FELICITA ARROYO MORALES",
+      "property_id": "022622000000034200"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00055-2024",
+      "certificate_number": "802021",
+      "amount_available": 1689.28,
+      "previous_owner": "JOHN R MORRISON/DANIEL L BARNES/JASON D YOUNG/BRANDON L RAULERSON",
+      "property_id": "152622000000032280"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00056-2024",
+      "certificate_number": "812021",
+      "amount_available": 1192.48,
+      "previous_owner": "MARIA DEL C MEDINA GRAULAU",
+      "property_id": "152622000000032320"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00058-2024",
+      "certificate_number": "942021",
+      "amount_available": 2586.28,
+      "previous_owner": "MARIA LUISA JIMENEZ",
+      "property_id": "152622000000044010"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00059-2024",
+      "certificate_number": "168552021",
+      "amount_available": 1097.29,
+      "previous_owner": "JAMES P GUILFORD",
+      "property_id": "023130000000011080"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00061-2024",
+      "certificate_number": "188642021",
+      "amount_available": 2436.73,
+      "previous_owner": "DOROTHY F DEMPSEY/RAYMOND C DEMPSEY",
+      "property_id": "183131000000033090"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00062-2024",
+      "certificate_number": "197562021",
+      "amount_available": 1011.86,
+      "previous_owner": "MARY F PRITCHARD/MARY F MCLAIN",
+      "property_id": "133231000000042160"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00063-2024",
+      "certificate_number": "197572021",
+      "amount_available": 1208.86,
+      "previous_owner": "MARY F PRITCHARD/MARY F MCLAIN",
+      "property_id": "133231000000042200"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00064-2024",
+      "certificate_number": "191982021",
+      "amount_available": 2564.55,
+      "previous_owner": "E REILLY SCOTT",
+      "property_id": "293131000000043080"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00067-2024",
+      "certificate_number": "103392020",
+      "amount_available": 1393.09,
+      "previous_owner": "RICHARD J LAURENCE",
+      "property_id": "192626000000043030"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00068-2024",
+      "certificate_number": "125882020",
+      "amount_available": 1727.05,
+      "previous_owner": "EST OF ALBERT E LAWRENCE",
+      "property_id": "153126000000042060"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00069-2024",
+      "certificate_number": "56212021",
+      "amount_available": 913.61,
+      "previous_owner": "DAVID HESS/EST OF OLIVE V HESS",
+      "property_id": "252625000000014040"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00070-2024",
+      "certificate_number": "128892021",
+      "amount_available": 1545.2,
+      "previous_owner": "READY DEVELOPERS LLC",
+      "property_id": "342927872500004020"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00072-2024",
+      "certificate_number": "55172021",
+      "amount_available": 12716.35,
+      "previous_owner": "RAFAEL RAMIREZ AGUAYO",
+      "property_id": "102625000000041030"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00077-2024",
+      "certificate_number": "110812016",
+      "amount_available": 5397.2,
+      "previous_owner": "LOUIDA WOODS A/K/A LOUIDA WOOD",
+      "property_id": "162826538500000080"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00081-2024",
+      "certificate_number": "82042021",
+      "amount_available": 280.03,
+      "previous_owner": "VIOLET GARON/R JOSEPH GARON/ROBERT A GARON/PETER P GARON/CLARK K GARON/CASSIE LAMBERT/DIANE A E GARON",
+      "property_id": "072626000000022310"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00085-2024",
+      "certificate_number": "87622021",
+      "amount_available": 7441.05,
+      "previous_owner": "LEROY J SALEM/JOANNE H SALEM",
+      "property_id": "192626000000043170"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00097-2024",
+      "certificate_number": "137442020",
+      "amount_available": 19198.01,
+      "previous_owner": "ROBERT GIBSON/LOUISE GIBSON",
+      "property_id": "152727739500041602"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00101-2024",
+      "certificate_number": "132412017",
+      "amount_available": 2777.72,
+      "previous_owner": "TUULA K TOWEY/TIIU REIMO",
+      "property_id": "172627000000023200"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00117-2024",
+      "certificate_number": "138142021",
+      "amount_available": 7532.68,
+      "previous_owner": "CORINE W ALLEN EST",
+      "property_id": "062628000000044250"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00130-2024",
+      "certificate_number": "33782021",
+      "amount_available": 8760.27,
+      "previous_owner": "EQUITY TRUST COMPANY/SIJO KURIAKOSE",
+      "property_id": "102824000000013100"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00133-2024",
+      "certificate_number": "16672021",
+      "amount_available": 13775.73,
+      "previous_owner": "ESTATE OF MICHAEL I WHITE/CITIBANK",
+      "property_id": "222823094000001070"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00138-2024",
+      "certificate_number": "66882021",
+      "amount_available": 9043.39,
+      "previous_owner": "EST OF ANNIE D DANIELS/ANNIE D BELL/ANNIE D FULLWOOD/CECIL BELL",
+      "property_id": "242825353600004075"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00139-2024",
+      "certificate_number": "25262021",
+      "amount_available": 48185.37,
+      "previous_owner": "HILDA DOWNEY",
+      "property_id": "023023151000005060"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00150-2024",
+      "certificate_number": "188762021",
+      "amount_available": 1733.06,
+      "previous_owner": "PAUL KOZLOWSKI",
+      "property_id": "193131000000011070"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00151-2024",
+      "certificate_number": "88692021",
+      "amount_available": 111.52,
+      "previous_owner": "JAMES BAIRD WHELAN SR/JAMES BAIRD WHELAN JR/KATHLEEN WHELAN",
+      "property_id": "202626000000042200"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00153-2024",
+      "certificate_number": "102832021",
+      "amount_available": 949.68,
+      "previous_owner": "HANNES B KRISTINSSON",
+      "property_id": "192926000000044200"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00154-2024",
+      "certificate_number": "107382021",
+      "amount_available": 11186.88,
+      "previous_owner": "LILLIAN N HICKS",
+      "property_id": "013226000000042080"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00155-2024",
+      "certificate_number": "107602021",
+      "amount_available": 14044.1,
+      "previous_owner": "VIVIENNE DAWN MADDOX",
+      "property_id": "123226000000022110"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00156-2024",
+      "certificate_number": "138382021",
+      "amount_available": 1246.64,
+      "previous_owner": "JAMES PIETRASZEK",
+      "property_id": "072728000000013140"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00158-2024",
+      "certificate_number": "28142021",
+      "amount_available": 96.11,
+      "previous_owner": "LIBRADA SANTIAGO/CANCIO A SANTIAGO/ALMA V SANTIAGO GONZALEZ/EDGAR A SANTIAGO GONZALEZ",
+      "property_id": "242524000000021040"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00171-2024",
+      "certificate_number": "160532021",
+      "amount_available": 7602.1,
+      "previous_owner": "JULIO R DAVILA CAMACHO",
+      "property_id": "013129994030013323"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00174-2024",
+      "certificate_number": "170712021",
+      "amount_available": 14105.54,
+      "previous_owner": "YU SHIH CHU/AN TZE CHU",
+      "property_id": "043130994100033206"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00176-2024",
+      "certificate_number": "173632021",
+      "amount_available": 9447.61,
+      "previous_owner": "JOHN J FILIPOWICZ/MARIE FILIPOWICZ",
+      "property_id": "063130994020010901"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "00180-2024",
+      "certificate_number": "173832021",
+      "amount_available": 8334.71,
+      "previous_owner": "EDNA H GRUDZIADZ/JOSEPH S GRUDZIADZ EST",
+      "property_id": "063130994020011318"
+    },
+    {
+      "sale_date": "01/18/2024",
+      "tax_deed_number": "01931-2023",
+      "certificate_number": "137132021",
+      "amount_available": 13646.27,
+      "previous_owner": "LEONARD G JACKSON",
+      "property_id": "073227000000043150"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00024-2024",
+      "certificate_number": "170562021",
+      "amount_available": 13741.73,
+      "previous_owner": "JAMES L TILLER",
+      "property_id": "043130994100032632"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00197-2024",
+      "certificate_number": "160862021",
+      "amount_available": 11026.46,
+      "previous_owner": "JERRY A SCHWAB/EST OF A L SCHWAB",
+      "property_id": "013129994030014717"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00200-2024",
+      "certificate_number": "160962021",
+      "amount_available": 8247.63,
+      "previous_owner": "MARY T HENNING/CECILIA C TREADWAY/ERNEST F BRUEGGER",
+      "property_id": "013129994070025402"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00203-2024",
+      "certificate_number": "170642021",
+      "amount_available": 9464.2,
+      "previous_owner": "ESTHER TORRES DE MARTINEZ/SARAH NEGRON/RUTH E MARTINEZ/MIRIAM E MARTINEZ",
+      "property_id": "043130994100032731"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00207-2024",
+      "certificate_number": "173182021",
+      "amount_available": 12411.24,
+      "previous_owner": "RENE S EL/KAREN SHEEHAN",
+      "property_id": "063130994020009719"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00208-2024",
+      "certificate_number": "173542021",
+      "amount_available": 12928.1,
+      "previous_owner": "IPLAN GROUP/PAMELA BECKER IRA",
+      "property_id": "063130994020010611"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00229-2024",
+      "certificate_number": "82462021",
+      "amount_available": 1736.36,
+      "previous_owner": "EST OF ELSIE O S HASHIMOTO",
+      "property_id": "082626000000012190"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00230-2024",
+      "certificate_number": "82482021",
+      "amount_available": 165.2,
+      "previous_owner": "EST OF DOROTHY P IVERSON",
+      "property_id": "082626000000013300"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00232-2024",
+      "certificate_number": "83102021",
+      "amount_available": 188.28,
+      "previous_owner": "DELORES M BIEBER/EST OF HAROLD J BIEBER",
+      "property_id": "082626000000042120"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00233-2024",
+      "certificate_number": "89052021",
+      "amount_available": 2133.52,
+      "previous_owner": "ROGER L JOHNSON/LISA P JOHNSON",
+      "property_id": "282626000000011170"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00234-2024",
+      "certificate_number": "89062021",
+      "amount_available": 1240.06,
+      "previous_owner": "ROGER L JOHNSON/LISA P JOHNSON",
+      "property_id": "282626000000014040"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00236-2024",
+      "certificate_number": "89112021",
+      "amount_available": 132.72,
+      "previous_owner": "ELLSWORTH M BEECHER/MARION W BEECHER",
+      "property_id": "282626000000033040"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00237-2024",
+      "certificate_number": "89192021",
+      "amount_available": 547.68,
+      "previous_owner": "THOMAS M BROTAN/DEFPHINE BROTAN",
+      "property_id": "292626000000012270"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00239-2024",
+      "certificate_number": "89312021",
+      "amount_available": 158.11,
+      "previous_owner": "CARMACKS INVESTMENTS INC",
+      "property_id": "292626000000034140"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00242-2024",
+      "certificate_number": "89462021",
+      "amount_available": 169.77,
+      "previous_owner": "CATO ZACHRISEN/SOLFRID ZACHRISEN",
+      "property_id": "302626000000033060"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00244-2024",
+      "certificate_number": "110022018",
+      "amount_available": 6399.29,
+      "previous_owner": "MTAG CUST FOR FOOTHILL MANAGEMENT LLC",
+      "property_id": "172826544500022100"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00245-2024",
+      "certificate_number": "105982020",
+      "amount_available": 597.35,
+      "previous_owner": "ISRAEL MUNIZ VARGAS",
+      "property_id": "102726000000034060"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00247-2024",
+      "certificate_number": "61622020",
+      "amount_available": 3148.56,
+      "previous_owner": "LUIS RAFAEL CINTRON",
+      "property_id": "032625000000012070"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00248-2024",
+      "certificate_number": "55832019",
+      "amount_available": 553.6,
+      "previous_owner": "PEDRO ZERVIGON AYALA",
+      "property_id": "022625000000022090"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00249-2024",
+      "certificate_number": "59732018",
+      "amount_available": 284.6,
+      "previous_owner": "EST OF CLODUARDO BERNARD/CARMEN SOCORRO DE BERNARD",
+      "property_id": "042625000000041170"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00250-2024",
+      "certificate_number": "57162018",
+      "amount_available": 605.6,
+      "previous_owner": "MILAGROS CRESPO DE MONTILLA",
+      "property_id": "022625000000013050"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00251-2024",
+      "certificate_number": "59242019",
+      "amount_available": 3008.85,
+      "previous_owner": "ERNESTO MALAVE SANCHEZ",
+      "property_id": "092625000000033160"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00254-2024",
+      "certificate_number": "60662018",
+      "amount_available": 374.69,
+      "previous_owner": "LUIS E CRUZ JIMENEZ",
+      "property_id": "092625000000031180"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00256-2024",
+      "certificate_number": "60802018",
+      "amount_available": 3779.76,
+      "previous_owner": "ANGEL MANUEL SANTIAGO",
+      "property_id": "092625000000033040"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00258-2024",
+      "certificate_number": "62052018",
+      "amount_available": 1311.78,
+      "previous_owner": "DINORAH S SALDANA",
+      "property_id": "102625000000041050"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00259-2024",
+      "certificate_number": "103542016",
+      "amount_available": 83.59,
+      "previous_owner": "JOHN A OBOYLE/CATHERINE OBOYLE",
+      "property_id": "202626000000014120"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00263-2024",
+      "certificate_number": "1032021",
+      "amount_available": 2542.15,
+      "previous_owner": "PEDRO J DIAZ/RICARDO LUIS DIAZ RIVERA",
+      "property_id": "222622000000031190"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00264-2024",
+      "certificate_number": "212021",
+      "amount_available": 6998.8,
+      "previous_owner": "ANDRE C LUCIEN/MARIE G LUCIEN",
+      "property_id": "022622000000034060"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00265-2024",
+      "certificate_number": "302021",
+      "amount_available": 14613.28,
+      "previous_owner": "JOSEPH ROQUE MOLINA/HILDA CAMARGO DE ROQUE",
+      "property_id": "022622000000044070"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00266-2024",
+      "certificate_number": "532021",
+      "amount_available": 1113.09,
+      "previous_owner": "JOSE M DEVARONA/ANGELA DEVARONA",
+      "property_id": "152622000000012070"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00268-2024",
+      "certificate_number": "782021",
+      "amount_available": 2102.32,
+      "previous_owner": "ALBERTO SOLARES RODRIGUEZ",
+      "property_id": "152622000000032070"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00269-2024",
+      "certificate_number": "862021",
+      "amount_available": 2966.91,
+      "previous_owner": "OMAIR BADSHAH ALI",
+      "property_id": "152622000000034280"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00270-2024",
+      "certificate_number": "952021",
+      "amount_available": 2260.37,
+      "previous_owner": "ARMANDO ALVAREZ BLANCO/ROSITA FERNANDEZ DE ALVAREZ",
+      "property_id": "152622000000044100"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00271-2024",
+      "certificate_number": "187352021",
+      "amount_available": 3520.95,
+      "previous_owner": "EST JOHN M SWEITZER/WANDA FAY SWEITZER",
+      "property_id": "083131000000012150"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00274-2024",
+      "certificate_number": "198172021",
+      "amount_available": 985.31,
+      "previous_owner": "RONALD J FUNK TR/FUNK LIVING TRUST",
+      "property_id": "243231000000021210"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00275-2024",
+      "certificate_number": "103212020",
+      "amount_available": 121.93,
+      "previous_owner": "CHARLES M READ/EST OF BETTY E READ",
+      "property_id": "192626000000041160"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00276-2024",
+      "certificate_number": "103462020",
+      "amount_available": 121.93,
+      "previous_owner": "GERALD W WILKERSON",
+      "property_id": "192626000000043280"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00277-2024",
+      "certificate_number": "171022021",
+      "amount_available": 10941.87,
+      "previous_owner": "CLAETON G DALRYMPLE/NORMAN E DALRYMPLE",
+      "property_id": "053130994000005510"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00313-2024",
+      "certificate_number": "65342020",
+      "amount_available": 802.42,
+      "previous_owner": "PEDRO GONZALEZ OLIVERA",
+      "property_id": "102625000000031190"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00329-2024",
+      "certificate_number": "84192021",
+      "amount_available": 89.65,
+      "previous_owner": "JOSEPH C DORNER/MARIAN L DORNER",
+      "property_id": "162626000000021330"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00341-2024",
+      "certificate_number": "56612021",
+      "amount_available": 1243.29,
+      "previous_owner": "JOSE ANTONIO OLAVARRIA",
+      "property_id": "282625000000031190"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00343-2024",
+      "certificate_number": "49842021",
+      "amount_available": 1274.01,
+      "previous_owner": "PEARLE GRAEBE/HAROLD W WUPPER/EST OF LUCY M RICE",
+      "property_id": "342525000000013180"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00344-2024",
+      "certificate_number": "83442021",
+      "amount_available": 5528.29,
+      "previous_owner": "PEDRO GRUENER/SUSANA GRUENER",
+      "property_id": "122626488100216007"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00353-2024",
+      "certificate_number": "55642021",
+      "amount_available": 221.0,
+      "previous_owner": "MILTON FUERTES",
+      "property_id": "212625000000024030"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00356-2024",
+      "certificate_number": "102432020",
+      "amount_available": 116.79,
+      "previous_owner": "RICHARD D WEAVER/EILEEN WEAVER",
+      "property_id": "192626000000014310"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00357-2024",
+      "certificate_number": "192362017",
+      "amount_available": 10270.94,
+      "previous_owner": "BRADFORD D SIMMONS/JACQUELINE L SIMMONS",
+      "property_id": "323128968600010024"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00358-2024",
+      "certificate_number": "62342017",
+      "amount_available": 3407.09,
+      "previous_owner": "RAFAEL FERNANDEZ ROCA",
+      "property_id": "082625000000021090"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00359-2024",
+      "certificate_number": "60602018",
+      "amount_available": 397.03,
+      "previous_owner": "IGNACIO A VENEGAS/JC INVESTMENTS INC",
+      "property_id": "092625000000031110"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00360-2024",
+      "certificate_number": "60822018",
+      "amount_available": 857.11,
+      "previous_owner": "AUGUSTO L MENDEZ",
+      "property_id": "092625000000033100"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00361-2024",
+      "certificate_number": "60952018",
+      "amount_available": 773.44,
+      "previous_owner": "ELOISA GOMEZ",
+      "property_id": "092625000000041050"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00362-2024",
+      "certificate_number": "61872018",
+      "amount_available": 2881.49,
+      "previous_owner": "LOURDES RIVERA CORREA",
+      "property_id": "102625000000033100"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00365-2024",
+      "certificate_number": "84892021",
+      "amount_available": 218.81,
+      "previous_owner": "EUGENE L SOMDAHL/JEAN L SOMDAHL",
+      "property_id": "182626000000011030"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00366-2024",
+      "certificate_number": "132021",
+      "amount_available": 1242.34,
+      "previous_owner": "LUCY C DEGARCIA",
+      "property_id": "022622000000032060"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00367-2024",
+      "certificate_number": "372021",
+      "amount_available": 2979.46,
+      "previous_owner": "RAFAEL TORRES ALMODOVAR/REGINA FLORES DE TORRES",
+      "property_id": "102622000000021230"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00371-2024",
+      "certificate_number": "59702018",
+      "amount_available": 410.91,
+      "previous_owner": "NORA TERESA VEGA RIVERA",
+      "property_id": "042625000000041120"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00390-2024",
+      "certificate_number": "82262021",
+      "amount_available": 68.39,
+      "previous_owner": "ANGELA MORGAN YOUNG",
+      "property_id": "072626000000041370"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00392-2024",
+      "certificate_number": "227462020",
+      "amount_available": 982.25,
+      "previous_owner": "MARY L GIRARD",
+      "property_id": "203131000000022030"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00395-2024",
+      "certificate_number": "228122020",
+      "amount_available": 853.86,
+      "previous_owner": "DENNIS BOLANOS/JULIUS SPAIN",
+      "property_id": "213131000000034110"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00396-2024",
+      "certificate_number": "228672020",
+      "amount_available": 853.79,
+      "previous_owner": "LEONARD SCHAUMBERG/DORIS SCHAUMBERG",
+      "property_id": "263131000000034140"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00398-2024",
+      "certificate_number": "142352021",
+      "amount_available": 2344.41,
+      "previous_owner": "JOSE ANTONIO MAYSONET MARTI/EDITH C DE MAYSONET",
+      "property_id": "342728000000033170"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00399-2024",
+      "certificate_number": "122092021",
+      "amount_available": 6917.27,
+      "previous_owner": "SHARON M TERRY/THERON C MOLE/SARA M SUTLEY/T C MOLE/W M MOLE",
+      "property_id": "302727791500007120"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00405-2024",
+      "certificate_number": "65862020",
+      "amount_available": 110.66,
+      "previous_owner": "DAVID WAYNE NESMITH/STEVEN G MAY",
+      "property_id": "102625000000041180"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00408-2024",
+      "certificate_number": "59992018",
+      "amount_available": 978.31,
+      "previous_owner": "AIDA L LOPEZ",
+      "property_id": "082625000000022020"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00409-2024",
+      "certificate_number": "62352017",
+      "amount_available": 1504.89,
+      "previous_owner": "JUANA GION VIUDA DE GUELL",
+      "property_id": "082625000000021120"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00411-2024",
+      "certificate_number": "63022020",
+      "amount_available": 18534.52,
+      "previous_owner": "ONOFRE AGUILO HERNANDEZ",
+      "property_id": "042625000000033050"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00415-2024",
+      "certificate_number": "59102018",
+      "amount_available": 92.16,
+      "previous_owner": "DONATO MEDINA FONT",
+      "property_id": "042625000000022070"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00416-2024",
+      "certificate_number": "59862018",
+      "amount_available": 2884.91,
+      "previous_owner": "JORGE BARTOLOMEI",
+      "property_id": "042625000000044110"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00419-2024",
+      "certificate_number": "60312019",
+      "amount_available": 159.11,
+      "previous_owner": "ANGEL MALDONADO BARRETO",
+      "property_id": "102625000000033170"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "00463-2024",
+      "certificate_number": "65652020",
+      "amount_available": 178.51,
+      "previous_owner": "JESUS INFANZON/JC INVESTMENTS INC",
+      "property_id": "102625000000034060"
+    },
+    {
+      "sale_date": "02/15/2024",
+      "tax_deed_number": "01776-2023",
+      "certificate_number": "103792018",
+      "amount_available": 4636.56,
+      "previous_owner": "JUAN DIAZ",
+      "property_id": "062726000000034130"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00127-2024",
+      "certificate_number": "11702021",
+      "amount_available": 1053.39,
+      "previous_owner": "MAIN KEY CONSTRUCTION LLC",
+      "property_id": "122823049000018060"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00210-2024",
+      "certificate_number": "176342020",
+      "amount_available": 43420.35,
+      "previous_owner": "JESSIE ORTEGA/AVATAR PROPERTIES INC",
+      "property_id": "152828935360071060"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00282-2024",
+      "certificate_number": "177812021",
+      "amount_available": 7405.61,
+      "previous_owner": "BACKSIDE FRONT",
+      "property_id": "093130994110034814"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00286-2024",
+      "certificate_number": "223082020",
+      "amount_available": 963.62,
+      "previous_owner": "ALEXIS SANTOS/CAMELIA FELIX",
+      "property_id": "043131000000013070"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00288-2024",
+      "certificate_number": "211582019",
+      "amount_available": 2835.8,
+      "previous_owner": "ROBERT T MCGEE/JUANITA I MC GEE",
+      "property_id": "043131000000033320"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00289-2024",
+      "certificate_number": "218002018",
+      "amount_available": 867.37,
+      "previous_owner": "ISAAC HART/CRYSTAL SMITH/LARRY H HART/LARRY G HART",
+      "property_id": "043131000000033060"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00304-2024",
+      "certificate_number": "84162019",
+      "amount_available": 7274.13,
+      "previous_owner": "EZRA FULSE JR/LOLA MAE FULSE",
+      "property_id": "343125477000011045"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00330-2024",
+      "certificate_number": "84202021",
+      "amount_available": 2294.32,
+      "previous_owner": "DARREN R GARDNER",
+      "property_id": "162626000000022080"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00331-2024",
+      "certificate_number": "84222021",
+      "amount_available": 635.18,
+      "previous_owner": "HAROLD C BATTEN/MARIE C BATTEN EST",
+      "property_id": "162626000000022250"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00332-2024",
+      "certificate_number": "84252021",
+      "amount_available": 1282.53,
+      "previous_owner": "JEFFREY L HARTDORN",
+      "property_id": "162626000000023200"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00333-2024",
+      "certificate_number": "84292021",
+      "amount_available": 635.18,
+      "previous_owner": "HAROLD C BATTEN/MARIE C BATTEN EST",
+      "property_id": "162626000000031230"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00334-2024",
+      "certificate_number": "84302021",
+      "amount_available": 466.44,
+      "previous_owner": "MARILYN CORTES",
+      "property_id": "162626000000031340"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00335-2024",
+      "certificate_number": "84332021",
+      "amount_available": 1353.45,
+      "previous_owner": "ESTHER CORREA",
+      "property_id": "162626000000041350"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00337-2024",
+      "certificate_number": "55812021",
+      "amount_available": 979.27,
+      "previous_owner": "VIVIAN P ALVAREZ/MARIA ROSA P LOPEZ MUNOZ",
+      "property_id": "222625000000041030"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00338-2024",
+      "certificate_number": "55842021",
+      "amount_available": 1175.53,
+      "previous_owner": "VIVIAN P ALVAREZ/MARIA ROSA P LOPEZ MUNOZ",
+      "property_id": "222625000000042040"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00339-2024",
+      "certificate_number": "55992021",
+      "amount_available": 782.1,
+      "previous_owner": "VIVIAN P ALVAREZ/MARIA ROSA P LOPEZ MUNOZ",
+      "property_id": "222625000000042190"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00340-2024",
+      "certificate_number": "56572021",
+      "amount_available": 1683.32,
+      "previous_owner": "VITH HOMSOMBATH",
+      "property_id": "282625000000014070"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00342-2024",
+      "certificate_number": "48552021",
+      "amount_available": 1168.54,
+      "previous_owner": "EDITH RAMSEY/SILVANA COOMER/JEFFREY D COOMER",
+      "property_id": "272525000000014170"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00374-2024",
+      "certificate_number": "912021",
+      "amount_available": 948.24,
+      "previous_owner": "ROLLIN REGAN/MANJEET NANDA",
+      "property_id": "152622000000041310"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00376-2024",
+      "certificate_number": "188752021",
+      "amount_available": 1671.84,
+      "previous_owner": "GARY SWENSON/BRETT SWENSON/DON W LAYTON/RAY K LAYTON/A C LOWERY/DAVID FARMER",
+      "property_id": "183131000000044140"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00377-2024",
+      "certificate_number": "191302021",
+      "amount_available": 2821.59,
+      "previous_owner": "WILLIAM R LETTS/EVELYN M LETTS",
+      "property_id": "283131000000022060"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00378-2024",
+      "certificate_number": "198262021",
+      "amount_available": 1802.64,
+      "previous_owner": "ROBERT M ALEKSICK",
+      "property_id": "243231000000024050"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00379-2024",
+      "certificate_number": "197582021",
+      "amount_available": 2561.05,
+      "previous_owner": "EST OF SHIRLEY S CHRISTENSEN/VERNON D CHRISTENSON",
+      "property_id": "133231000000042210"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00380-2024",
+      "certificate_number": "192182021",
+      "amount_available": 3615.31,
+      "previous_owner": "MARIE B THATCHER/THOMAS L NANCE",
+      "property_id": "303131000000021050"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00381-2024",
+      "certificate_number": "198472021",
+      "amount_available": 949.41,
+      "previous_owner": "VIOLET G CORNWELL/DAVID S CORNWELL",
+      "property_id": "243231000000042230"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00382-2024",
+      "certificate_number": "103202020",
+      "amount_available": 8738.35,
+      "previous_owner": "JOHANNE JEAN LOUIS",
+      "property_id": "192626000000041140"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00383-2024",
+      "certificate_number": "103232020",
+      "amount_available": 8178.43,
+      "previous_owner": "ALICE B ROGNESS",
+      "property_id": "192626000000041200"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00384-2024",
+      "certificate_number": "103242020",
+      "amount_available": 2866.12,
+      "previous_owner": "ROSE MARY STEIN REVOCABLE TRUST/ROSE MARY STEIN TR",
+      "property_id": "192626000000041230"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00385-2024",
+      "certificate_number": "103292020",
+      "amount_available": 204.16,
+      "previous_owner": "W B NORSWORTHY",
+      "property_id": "192626000000042010"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00387-2024",
+      "certificate_number": "171112021",
+      "amount_available": 10473.4,
+      "previous_owner": "INDIAN LAKE ESTATES LLC",
+      "property_id": "053130994000005613"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00388-2024",
+      "certificate_number": "85552021",
+      "amount_available": 1779.33,
+      "previous_owner": "MICHAEL L KEATING",
+      "property_id": "182626000000023150"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00433-2024",
+      "certificate_number": "192922020",
+      "amount_available": 66939.44,
+      "previous_owner": "JOHNNIE WETHERINGTON TR/MAGDALENA FLOCKHART LIVING TRUST",
+      "property_id": "013129994070026617"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00448-2024",
+      "certificate_number": "45432021",
+      "amount_available": 1498.76,
+      "previous_owner": "EDUARDO CRUZ CARDONA/NOEL COLON GONZALEZ EST",
+      "property_id": "322425000000042030"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00450-2024",
+      "certificate_number": "46822021",
+      "amount_available": 56.21,
+      "previous_owner": "HERIBERTO BOURDON MALDONADO",
+      "property_id": "062525000000031240"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00451-2024",
+      "certificate_number": "47702021",
+      "amount_available": 796.51,
+      "previous_owner": "ROBERT M FIGUEROA/MELVIN FIGUEROA/ERICK FIGUEROA/EDWARD A FIGUEROA/GREG P FIGUEROA",
+      "property_id": "072525000000033050"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00452-2024",
+      "certificate_number": "83472021",
+      "amount_available": 1265.26,
+      "previous_owner": "FEDERICO MUNIZ NUNEZ/ELIZABETH A MUNIZ",
+      "property_id": "122626488100216059"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00453-2024",
+      "certificate_number": "83492021",
+      "amount_available": 243.8,
+      "previous_owner": "RIGOBERTO CASTELLANOS/ARMANDA E CASTELLANOS",
+      "property_id": "122626488100216097"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00454-2024",
+      "certificate_number": "83502021",
+      "amount_available": 2101.77,
+      "previous_owner": "LILIAN COPELMAN/ROBERT COPELMAN",
+      "property_id": "122626488100216103"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00455-2024",
+      "certificate_number": "83532021",
+      "amount_available": 1904.77,
+      "previous_owner": "ROBERT COPELMAN/LILIAN COPELMAN",
+      "property_id": "122626488100216133"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00456-2024",
+      "certificate_number": "83542021",
+      "amount_available": 1553.68,
+      "previous_owner": "SHERIDAN ANN WADE",
+      "property_id": "122626488100216147"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00458-2024",
+      "certificate_number": "83642021",
+      "amount_available": 1227.57,
+      "previous_owner": "ESTATE OF STEPHEN J LIEBMAN/MARY L LIEBMAN",
+      "property_id": "122626488100217079"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00459-2024",
+      "certificate_number": "83672021",
+      "amount_available": 726.11,
+      "previous_owner": "BERNARD STEEN/AGNES STEEN",
+      "property_id": "122626488100217147"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00460-2024",
+      "certificate_number": "83732021",
+      "amount_available": 1902.84,
+      "previous_owner": "LEONARD W OWEN/JEAN OWEN",
+      "property_id": "122626488100217194"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00468-2024",
+      "certificate_number": "83752021",
+      "amount_available": 636.05,
+      "previous_owner": "GEORGE W THOMPSON/ROBERTA B THOMPSON",
+      "property_id": "122626488100217228"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00469-2024",
+      "certificate_number": "83802021",
+      "amount_available": 486.13,
+      "previous_owner": "ROY ANGLADA/ELLEN ANGLADA",
+      "property_id": "122626488100217339"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00470-2024",
+      "certificate_number": "83862021",
+      "amount_available": 4108.37,
+      "previous_owner": "ANDREW SIN/LIANG PEI WEN",
+      "property_id": "122626488100223053"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00472-2024",
+      "certificate_number": "84052021",
+      "amount_available": 1539.56,
+      "previous_owner": "EST OF LOIS M BROWN/ROBERT E BROWN",
+      "property_id": "122626488100224116"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00479-2024",
+      "certificate_number": "39002021",
+      "amount_available": 47548.3,
+      "previous_owner": "EST OF INEZ NICHOLS/EST OF ROBERT TONY NICHOLS/ROBERT J NICHOLS",
+      "property_id": "252824000000044070"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00483-2024",
+      "certificate_number": "85322021",
+      "amount_available": 568.2,
+      "previous_owner": "JACK M WILSON/RUTH S WILSON",
+      "property_id": "182626000000021120"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00488-2024",
+      "certificate_number": "45422021",
+      "amount_available": 853.64,
+      "previous_owner": "HILDA VELAZQUEZ COTO",
+      "property_id": "322425000000041310"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00489-2024",
+      "certificate_number": "45402021",
+      "amount_available": 877.12,
+      "previous_owner": "CANDIDO ROLON ALICEA",
+      "property_id": "322425000000041250"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00492-2024",
+      "certificate_number": "45152021",
+      "amount_available": 176.04,
+      "previous_owner": "GERARDO HERRERA ARROYO",
+      "property_id": "322425000000032120"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00494-2024",
+      "certificate_number": "45042021",
+      "amount_available": 2086.66,
+      "previous_owner": "LUIS MIGUEL BARRAGAN/LISSETTE MARIE BARRAGAN RANGEL",
+      "property_id": "322425000000024220"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00495-2024",
+      "certificate_number": "45022021",
+      "amount_available": 1271.12,
+      "previous_owner": "VICENTE ANDRES RODRIGUEZ CAINAS",
+      "property_id": "322425000000024180"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00507-2024",
+      "certificate_number": "217652018",
+      "amount_available": 1048.05,
+      "previous_owner": "EST OF DICK J CARROLL",
+      "property_id": "043131000000013130"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00513-2024",
+      "certificate_number": "231452020",
+      "amount_available": 1312.48,
+      "previous_owner": "ROBERT E KERNS",
+      "property_id": "333131000000031110"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00514-2024",
+      "certificate_number": "160272021",
+      "amount_available": 22622.56,
+      "previous_owner": "ANA RODRIGO SANTA",
+      "property_id": "293029992900015070"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00515-2024",
+      "certificate_number": "2212021",
+      "amount_available": 36902.82,
+      "previous_owner": "ROBERT SULLIVAN EST",
+      "property_id": "262623000600000640"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00516-2024",
+      "certificate_number": "2532021",
+      "amount_available": 18369.96,
+      "previous_owner": "ALEXANDER DUMAS/EST OF JESSIE MAE DUMAS/TAMMIE JAMES/WALTER HARRIS/CHRISTINE MURRAY",
+      "property_id": "272623000629000130"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00523-2024",
+      "certificate_number": "137412021",
+      "amount_available": 18976.23,
+      "previous_owner": "MARY P GALLINGER",
+      "property_id": "113227932553000540"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00524-2024",
+      "certificate_number": "137422021",
+      "amount_available": 11130.45,
+      "previous_owner": "MARY GALLINGER",
+      "property_id": "113227932553000550"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00526-2024",
+      "certificate_number": "144652021",
+      "amount_available": 31566.43,
+      "previous_owner": "IRENE K AKASE",
+      "property_id": "102828935240825110"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00527-2024",
+      "certificate_number": "144692021",
+      "amount_available": 43995.11,
+      "previous_owner": "DOUGLAS P K KIM/MARGARET M KIM",
+      "property_id": "102828935240830390"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00528-2024",
+      "certificate_number": "144742021",
+      "amount_available": 45847.98,
+      "previous_owner": "EST OF LAURENCE SHEEHAN/CHARLOTTE M SHEEHAN/L SHEEHAN",
+      "property_id": "102828935240834080"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00531-2024",
+      "certificate_number": "143262021",
+      "amount_available": 43802.24,
+      "previous_owner": "HUGO E VASQUEZ/CARMEN VASQUEZ",
+      "property_id": "022828934710089060"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00580-2024",
+      "certificate_number": "101082017",
+      "amount_available": 2751.71,
+      "previous_owner": "RENE E TOUSSAINT/EUGENIA V TOUSSAINT",
+      "property_id": "172626000000012060"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00587-2024",
+      "certificate_number": "48022021",
+      "amount_available": 4003.62,
+      "previous_owner": "WINIFRED A FIELDS",
+      "property_id": "192525000000014180"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00594-2024",
+      "certificate_number": "44922021",
+      "amount_available": 1456.35,
+      "previous_owner": "RAUL ALICEA RIVERA",
+      "property_id": "322425000000023230"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00595-2024",
+      "certificate_number": "214552020",
+      "amount_available": 1455.68,
+      "previous_owner": "RICHARD STEWART/CHRISTOPHER CARROLL/MATTHEW CARROLL",
+      "property_id": "123130000000043080"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00598-2024",
+      "certificate_number": "222442020",
+      "amount_available": 1144.76,
+      "previous_owner": "LOIS G PARKER TRUST/LOIS G PARKER TR",
+      "property_id": "293130000000043030"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00599-2024",
+      "certificate_number": "223882020",
+      "amount_available": 1158.64,
+      "previous_owner": "JOHN W FERGUSON",
+      "property_id": "053131000000032040"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00600-2024",
+      "certificate_number": "223722020",
+      "amount_available": 1030.47,
+      "previous_owner": "ALVIN RECORD/ESTATE OF EFFIE RECORD",
+      "property_id": "053131000000012230"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00601-2024",
+      "certificate_number": "223982020",
+      "amount_available": 754.52,
+      "previous_owner": "NANCY E SCHIINTZIUS",
+      "property_id": "053131000000034140"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00602-2024",
+      "certificate_number": "224102020",
+      "amount_available": 1080.45,
+      "previous_owner": "WILLIAM C FOLEY",
+      "property_id": "063131000000012160"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00603-2024",
+      "certificate_number": "227022020",
+      "amount_available": 1264.02,
+      "previous_owner": "ALICE SUE MOYER",
+      "property_id": "193131000000031060"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00606-2024",
+      "certificate_number": "189622021",
+      "amount_available": 3172.23,
+      "previous_owner": "ROBERT MOBLEY/VICTOR MOBLEY/B DEAN MOBLEY/LARRY MOBLEY/DEAN MOBLEY",
+      "property_id": "203131000000044160"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00607-2024",
+      "certificate_number": "144262020",
+      "amount_available": 17650.49,
+      "previous_owner": "BANK OF AMERICA NA/BARNETT BANK OF POLK COUNTY",
+      "property_id": "322727804501000280"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00608-2024",
+      "certificate_number": "14882019",
+      "amount_available": 12410.97,
+      "previous_owner": "GOOSBY & ASSOCIATES CONSTRUCTION CO",
+      "property_id": "122823050500011012"
+    },
+    {
+      "sale_date": "03/21/2024",
+      "tax_deed_number": "00609-2024",
+      "certificate_number": "87272021",
+      "amount_available": 5290.03,
+      "previous_owner": "WILLIAM TELL WOODCRAFTS/K EUGENE BORDERS",
+      "property_id": "192626000000034120"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00262-2024",
+      "certificate_number": "18172019",
+      "amount_available": 168.34,
+      "previous_owner": "JAMES F BUTLER/MARIETTA BUTLER",
+      "property_id": "152823000000013260"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00539-2024",
+      "certificate_number": "202021",
+      "amount_available": 4144.7,
+      "previous_owner": "DANIEL G BERRIOS APONTE",
+      "property_id": "022622000000033260"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00540-2024",
+      "certificate_number": "292021",
+      "amount_available": 9845.84,
+      "previous_owner": "JOSEPH ROQUE MOLINA/HILDA CAMARGO DE ROQUE",
+      "property_id": "022622000000044060"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00542-2024",
+      "certificate_number": "432021",
+      "amount_available": 552.72,
+      "previous_owner": "DARWIN THOMSON/ALEJANDRO CONTRERAS/JULIO CONTRERAS/ZACHARY LEE MORTON/DAVID W RITCHIE/DANIEL C WEDDINGTON/CODY S WILLIAMS/DANIEL JARED POST/GABRIELLE POST/DIANA THOMSON/GREG PILCHER/ADAM M ROBINSON/PEDRO MARTINEZ GAMA/JOSEPH GARRETT ASBURY/CHEMEKA DESHALA CHAMBERS/RYAN ALLEN CHAMBERS",
+      "property_id": "112622000000033160"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00543-2024",
+      "certificate_number": "502021",
+      "amount_available": 1120.15,
+      "previous_owner": "CARMEN MAGNA BERRIOS PEREZ",
+      "property_id": "152622000000011070"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00563-2024",
+      "certificate_number": "60902018",
+      "amount_available": 4390.1,
+      "previous_owner": "ARMANDO LOPEZ RIVERA",
+      "property_id": "092625000000034070"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00564-2024",
+      "certificate_number": "60932018",
+      "amount_available": 2033.27,
+      "previous_owner": "ANGEL LUIS CEPEDA",
+      "property_id": "092625000000041020"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00565-2024",
+      "certificate_number": "61102018",
+      "amount_available": 1321.92,
+      "previous_owner": "CASIMIRO ALVAREZ ROMAN/OFELIA BOYERO",
+      "property_id": "092625000000043190"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00566-2024",
+      "certificate_number": "61852018",
+      "amount_available": 1032.6,
+      "previous_owner": "EDUARDO SANTIAGO VEGA",
+      "property_id": "102625000000033070"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00570-2024",
+      "certificate_number": "104102016",
+      "amount_available": 234.89,
+      "previous_owner": "CORONACION A EVARISTO/NESTOR A EVARISTO/ERLINDO A EVARISTO",
+      "property_id": "202626000000033280"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00573-2024",
+      "certificate_number": "49882021",
+      "amount_available": 1144.07,
+      "previous_owner": "AIDA LUZ RIVERA",
+      "property_id": "012625000000011230"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00575-2024",
+      "certificate_number": "84942021",
+      "amount_available": 157.2,
+      "previous_owner": "JACQUELYN GRIMMETT EARLY/JOHN JAMES EARLY",
+      "property_id": "182626000000011260"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00576-2024",
+      "certificate_number": "1022021",
+      "amount_available": 2625.35,
+      "previous_owner": "JUAN B MANGUAL/LOURDES DELGADO",
+      "property_id": "222622000000031170"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00613-2024",
+      "certificate_number": "189642021",
+      "amount_available": 1724.55,
+      "previous_owner": "DANIEL R STENZ/DONNA J STENZ",
+      "property_id": "213131000000011180"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00615-2024",
+      "certificate_number": "189712021",
+      "amount_available": 982.34,
+      "previous_owner": "PAM J BLANCHARD/ALLEN D BLANCHARD",
+      "property_id": "213131000000023090"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00616-2024",
+      "certificate_number": "54602021",
+      "amount_available": 507.74,
+      "previous_owner": "RICHARD MADERA ROSADO",
+      "property_id": "102625000000021150"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00617-2024",
+      "certificate_number": "54612021",
+      "amount_available": 107.74,
+      "previous_owner": "RICHARD MADERA ROSADO",
+      "property_id": "102625000000021160"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00618-2024",
+      "certificate_number": "54622021",
+      "amount_available": 707.74,
+      "previous_owner": "RICHARD MADERA ROSADO",
+      "property_id": "102625000000021170"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00619-2024",
+      "certificate_number": "57662021",
+      "amount_available": 32.42,
+      "previous_owner": "BERTHA I SANCHEZ/JOSE GUILLERMO SANCHEZ",
+      "property_id": "352625000000034040"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00622-2024",
+      "certificate_number": "53512021",
+      "amount_available": 381.83,
+      "previous_owner": "JESUS MELENDEZ AYALA",
+      "property_id": "092625000000014110"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00624-2024",
+      "certificate_number": "48382021",
+      "amount_available": 1072.83,
+      "previous_owner": "BARBARA A ORR ESTATE OF/LINDA R MAVILLE ESTATE OF",
+      "property_id": "192525000000032240"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00642-2024",
+      "certificate_number": "51822021",
+      "amount_available": 985.06,
+      "previous_owner": "ADOLFO GONZALEZ/MIGUEL F BARRENECHE",
+      "property_id": "032625000000041080"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00643-2024",
+      "certificate_number": "47572021",
+      "amount_available": 848.18,
+      "previous_owner": "VICTOR R CABRERA ZAYAS",
+      "property_id": "072525000000011410"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00646-2024",
+      "certificate_number": "195492021",
+      "amount_available": 1057.49,
+      "previous_owner": "DELLY SILMENE",
+      "property_id": "033231000000042070"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00647-2024",
+      "certificate_number": "191292021",
+      "amount_available": 1267.99,
+      "previous_owner": "WILLIAM E BRUCE/MILDRED BRUCE",
+      "property_id": "283131000000022020"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00648-2024",
+      "certificate_number": "198532021",
+      "amount_available": 1065.83,
+      "previous_owner": "DIAN D REED TR/DIAN D REED TRUST",
+      "property_id": "073232000000044120"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00649-2024",
+      "certificate_number": "166812017",
+      "amount_available": 5512.52,
+      "previous_owner": "RONNIE T CARTER SR/SANDRA CARTER",
+      "property_id": "133227000000033010"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00650-2024",
+      "certificate_number": "124452017",
+      "amount_available": 6656.32,
+      "previous_owner": "ROBERT E PRINE",
+      "property_id": "332926692000000071"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00679-2024",
+      "certificate_number": "34492017",
+      "amount_available": 1824.33,
+      "previous_owner": "WILLIE HOWARD/MYRA HOWARD",
+      "property_id": "113123158500008091"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00680-2024",
+      "certificate_number": "46292021",
+      "amount_available": 1805.33,
+      "previous_owner": "GERMAN CHARLES SANTANA",
+      "property_id": "062525000000011030"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00681-2024",
+      "certificate_number": "46302021",
+      "amount_available": 1405.33,
+      "previous_owner": "EVELINE LATTOUF DE CHARLES",
+      "property_id": "062525000000011040"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00682-2024",
+      "certificate_number": "46502021",
+      "amount_available": 605.03,
+      "previous_owner": "ROBERTA MARLENY IZQUIERDO",
+      "property_id": "062525000000014160"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00684-2024",
+      "certificate_number": "46922021",
+      "amount_available": 1158.54,
+      "previous_owner": "ANDRES ROMERO LLUVERAS",
+      "property_id": "062525000000032160"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00685-2024",
+      "certificate_number": "180572019",
+      "amount_available": 8335.91,
+      "previous_owner": "GEDEON J SOUCY/YVONNE B SOUCY/RACHEL T POULIN/LORRAINE M GAGNON",
+      "property_id": "113029000000014070"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00686-2024",
+      "certificate_number": "180762019",
+      "amount_available": 3465.22,
+      "previous_owner": "JOHN F LOVE/DOLORES M LOVE",
+      "property_id": "113029000000032060"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00687-2024",
+      "certificate_number": "180792019",
+      "amount_available": 1643.59,
+      "previous_owner": "CLYDE F STEIN/ANDREA LEE MARTIN",
+      "property_id": "113029000000033110"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00688-2024",
+      "certificate_number": "180882019",
+      "amount_available": 7535.14,
+      "previous_owner": "SYLVIA RIDER",
+      "property_id": "113029000000041030"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00694-2024",
+      "certificate_number": "72162017",
+      "amount_available": 2196.69,
+      "previous_owner": "CAROLYN JOHNSON",
+      "property_id": "072825320300003390"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00697-2024",
+      "certificate_number": "101152017",
+      "amount_available": 959.69,
+      "previous_owner": "VICTOR SANCHEZ REYES",
+      "property_id": "172626000000013260"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00702-2024",
+      "certificate_number": "161872019",
+      "amount_available": 1273.76,
+      "previous_owner": "AMADO NAVARRO LOPEZ",
+      "property_id": "342728000000031020"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00706-2024",
+      "certificate_number": "98492018",
+      "amount_available": 80.29,
+      "previous_owner": "HARRY M BROWN/JOYCE L BROWN",
+      "property_id": "172626000000012030"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00709-2024",
+      "certificate_number": "101332017",
+      "amount_available": 199.67,
+      "previous_owner": "FELIX SALGADO OTERO",
+      "property_id": "172626000000032310"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00711-2024",
+      "certificate_number": "101292017",
+      "amount_available": 64.33,
+      "previous_owner": "HARRY M BROWN/JOYCE L BROWN",
+      "property_id": "172626000000032050"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00716-2024",
+      "certificate_number": "166962020",
+      "amount_available": 525.43,
+      "previous_owner": "GARY WARNOCK",
+      "property_id": "272728000000043180"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00746-2024",
+      "certificate_number": "102412017",
+      "amount_available": 297.52,
+      "previous_owner": "MARGIE TEEMS",
+      "property_id": "182626000000034140"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00763-2024",
+      "certificate_number": "80482018",
+      "amount_available": 19227.33,
+      "previous_owner": "ESTATE OF MATTIE ANDERSON",
+      "property_id": "232925000000033010"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00775-2024",
+      "certificate_number": "91722017",
+      "amount_available": 8496.52,
+      "previous_owner": "MARY MITCHELL",
+      "property_id": "343125477000032022"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00776-2024",
+      "certificate_number": "49032021",
+      "amount_available": 258.5,
+      "previous_owner": "EARL JONES/MARY JONES",
+      "property_id": "302525000000012230"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00778-2024",
+      "certificate_number": "49242021",
+      "amount_available": 591.39,
+      "previous_owner": "GALLAGHER'S INC/ROBERT JOHN GALLAHER JR",
+      "property_id": "302525000000032090"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00785-2024",
+      "certificate_number": "198292021",
+      "amount_available": 1153.44,
+      "previous_owner": "ROBERT H DAVIS TR/ELAINE B DAVIS TR/DAVIS FAMILY TRUST",
+      "property_id": "243231000000031220"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00791-2024",
+      "certificate_number": "65812020",
+      "amount_available": 517.16,
+      "previous_owner": "JC INVESTMENTS INC/AMADOR R HERNANDEZ",
+      "property_id": "102625000000041100"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00793-2024",
+      "certificate_number": "63712020",
+      "amount_available": 148.1,
+      "previous_owner": "ANTONIO VALCARCEL FERNANDEZ/MARIA L VALCARCEL FERNANDEZ",
+      "property_id": "082625000000024130"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00794-2024",
+      "certificate_number": "62002018",
+      "amount_available": 1333.18,
+      "previous_owner": "RAMON OLIVERAS MERCADO",
+      "property_id": "102625000000034150"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00798-2024",
+      "certificate_number": "932021",
+      "amount_available": 375.87,
+      "previous_owner": "ALBERTO SOLARES RODRIGUEZ",
+      "property_id": "152622000000043050"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00799-2024",
+      "certificate_number": "88572021",
+      "amount_available": 612.67,
+      "previous_owner": "RAYMOND J CASTELLON/VERA CASTELLON",
+      "property_id": "202626000000034280"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00800-2024",
+      "certificate_number": "87742021",
+      "amount_available": 1608.87,
+      "previous_owner": "JEFFREY HARTDORN",
+      "property_id": "202626000000012070"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00801-2024",
+      "certificate_number": "86062021",
+      "amount_available": 1241.14,
+      "previous_owner": "HAROLD S BOLSOVER/JEAN A BOLSOVER",
+      "property_id": "182626000000042250"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00803-2024",
+      "certificate_number": "75912021",
+      "amount_available": 41497.57,
+      "previous_owner": "ALANIE LANEAIR A/K/A ALONIE LANEAIR EST/BENNIE LANEAIR EST",
+      "property_id": "343125477000029042"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00810-2024",
+      "certificate_number": "88482016",
+      "amount_available": 23415.5,
+      "previous_owner": "CUPID J RADFORD JR EST",
+      "property_id": "093025425200001020"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00817-2024",
+      "certificate_number": "44862021",
+      "amount_available": 1431.41,
+      "previous_owner": "JOSEPHINE PALEY/DANIEL PALEY",
+      "property_id": "322425000000023130"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00877-2024",
+      "certificate_number": "169022018",
+      "amount_available": 1193.96,
+      "previous_owner": "FEDERICO COSTA COMA",
+      "property_id": "342728000000031040"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00878-2024",
+      "certificate_number": "46112021",
+      "amount_available": 1303.58,
+      "previous_owner": "ELISA GARCIA",
+      "property_id": "052525000000033220"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00882-2024",
+      "certificate_number": "27572021",
+      "amount_available": 2544.6,
+      "previous_owner": "GERALD B ITTENBACH EST",
+      "property_id": "132524000000024040"
+    },
+    {
+      "sale_date": "04/18/2024",
+      "tax_deed_number": "00885-2024",
+      "certificate_number": "50442021",
+      "amount_available": 5520.03,
+      "previous_owner": "J C INVESTMENTS INC/RAFAEL M DELVALLE",
+      "property_id": "022625000000022160"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00386-2024",
+      "certificate_number": "103302020",
+      "amount_available": 332.91,
+      "previous_owner": "ELIZABETH R B SMITH",
+      "property_id": "192626000000042020"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00546-2024",
+      "certificate_number": "792021",
+      "amount_available": 2269.71,
+      "previous_owner": "CARLOS J TROCHE SANTIAGO",
+      "property_id": "152622000000032250"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00561-2024",
+      "certificate_number": "14702021",
+      "amount_available": 186.87,
+      "previous_owner": "JUAN RAMIREZ",
+      "property_id": "152823085500001123"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00604-2024",
+      "certificate_number": "188582021",
+      "amount_available": 1285.5,
+      "previous_owner": "PAUL R SIMON/JOE C PARDO",
+      "property_id": "183131000000031200"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00628-2024",
+      "certificate_number": "216282017",
+      "amount_available": 14348.16,
+      "previous_owner": "EVELYN KIEWRA/LUCY R LEIDY EST",
+      "property_id": "093130994110033601"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00644-2024",
+      "certificate_number": "142222021",
+      "amount_available": 1932.53,
+      "previous_owner": "EFFRAIN VILLALI PLANAS TR/EFRAIN VILLALI PLANAS REVOCABLE TRUST",
+      "property_id": "342728000000014120"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00671-2024",
+      "certificate_number": "53192017",
+      "amount_available": 484.6,
+      "previous_owner": "SUN STATE DEVELOPMENT CORP",
+      "property_id": "133024293165000351"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00672-2024",
+      "certificate_number": "84072017",
+      "amount_available": 6100.38,
+      "previous_owner": "RUTH G RAWLS/CURTIS L RAWLS JR/ANDRICE PADILLA/TIAA MIAKODA AKA TIAA WELLS/ELIZABETH RAWLS/VONCHITA RAWLS/CARMEN RAWLS/GENEVEE FULLWOOD/KURTYS RAWLS/JEAYNA YOUNG",
+      "property_id": "232925362000001120"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00673-2024",
+      "certificate_number": "84282019",
+      "amount_available": 4505.98,
+      "previous_owner": "ALMARIE SIMMONS/RENAUD SIMMONS",
+      "property_id": "343125477000028024"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00703-2024",
+      "certificate_number": "98532018",
+      "amount_available": 2718.1,
+      "previous_owner": "VERNA RUTH A. OBERBROECKLING",
+      "property_id": "172626000000012150"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00727-2024",
+      "certificate_number": "88072017",
+      "amount_available": 8152.28,
+      "previous_owner": "THERESA COPELAND DICKERSON/THERESA C REDMOND",
+      "property_id": "083025414500052082"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00728-2024",
+      "certificate_number": "142302021",
+      "amount_available": 2576.11,
+      "previous_owner": "JOSE FLORES TORRES/GLENDA MAYMI FLORES",
+      "property_id": "342728000000033030"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00739-2024",
+      "certificate_number": "102002017",
+      "amount_available": 73.86,
+      "previous_owner": "FLORIDA PROPERTY WHOLESALERS CORPORATION",
+      "property_id": "182626000000023070"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00765-2024",
+      "certificate_number": "150302021",
+      "amount_available": 194.1,
+      "previous_owner": "IRENE MASON/JAMES MASON",
+      "property_id": "022928000000011050"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00766-2024",
+      "certificate_number": "166912020",
+      "amount_available": 502.88,
+      "previous_owner": "ELENA MENENDEZ",
+      "property_id": "272728000000034070"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00767-2024",
+      "certificate_number": "169812020",
+      "amount_available": 1107.26,
+      "previous_owner": "RUBEN BATISTA/JUSTINA BATISTA",
+      "property_id": "342728000000014070"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00768-2024",
+      "certificate_number": "169842020",
+      "amount_available": 2487.51,
+      "previous_owner": "VICTOR BOSS/BLANCA BOSS",
+      "property_id": "342728000000014110"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00769-2024",
+      "certificate_number": "229912020",
+      "amount_available": 870.53,
+      "previous_owner": "MARIE C LEFRANC/GERARD LEFRANC",
+      "property_id": "293131000000013130"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00771-2024",
+      "certificate_number": "166472020",
+      "amount_available": 42632.44,
+      "previous_owner": "JOHN F. RAMOS/MARGARITA RAMOS",
+      "property_id": "252728934060074406"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00772-2024",
+      "certificate_number": "171272020",
+      "amount_available": 36894.24,
+      "previous_owner": "AMERICAN ESTATE AND TRUST/AMY MONROE IRA",
+      "property_id": "022828934710036200"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00818-2024",
+      "certificate_number": "184512018",
+      "amount_available": 2603.64,
+      "previous_owner": "JOSLYN BURT",
+      "property_id": "073228000000011210"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00820-2024",
+      "certificate_number": "82922019",
+      "amount_available": 2067.45,
+      "previous_owner": "LYNCOUN LLC",
+      "property_id": "263125435500001070"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00821-2024",
+      "certificate_number": "45922021",
+      "amount_available": 2708.89,
+      "previous_owner": "CECILIO KUILAND MERCADO JR",
+      "property_id": "052525000000032140"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00823-2024",
+      "certificate_number": "46772021",
+      "amount_available": 97.65,
+      "previous_owner": "DIANA GOBEA/DAVID MELENDEZ/ANGEL M MELENDEZ JR/EDDIE MELENDEZ",
+      "property_id": "062525000000031090"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00825-2024",
+      "certificate_number": "232482020",
+      "amount_available": 1057.57,
+      "previous_owner": "FLORENCE CHAPMAN EST",
+      "property_id": "353131000000032010"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00833-2024",
+      "certificate_number": "46052021",
+      "amount_available": 450.86,
+      "previous_owner": "ELISA GARCIA",
+      "property_id": "052525000000033160"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00834-2024",
+      "certificate_number": "46062021",
+      "amount_available": 512.48,
+      "previous_owner": "ELISA GARCIA",
+      "property_id": "052525000000033170"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00835-2024",
+      "certificate_number": "46072021",
+      "amount_available": 512.48,
+      "previous_owner": "ELISA GARCIA",
+      "property_id": "052525000000033180"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00836-2024",
+      "certificate_number": "46102021",
+      "amount_available": 890.28,
+      "previous_owner": "ELISA GARCIA",
+      "property_id": "052525000000033210"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00837-2024",
+      "certificate_number": "46482021",
+      "amount_available": 362.13,
+      "previous_owner": "IRMA M FAINA",
+      "property_id": "062525000000014120"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00838-2024",
+      "certificate_number": "46092021",
+      "amount_available": 791.06,
+      "previous_owner": "ELISA GARCIA",
+      "property_id": "052525000000033200"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00839-2024",
+      "certificate_number": "47602021",
+      "amount_available": 528.02,
+      "previous_owner": "RAUL S RAMIREZ/EUGENIA SAN GERMAN",
+      "property_id": "072525000000013120"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00840-2024",
+      "certificate_number": "142702021",
+      "amount_available": 3334.17,
+      "previous_owner": "CHARLES J ROGERS EST",
+      "property_id": "352728000000044010"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00841-2024",
+      "certificate_number": "192952021",
+      "amount_available": 1065.31,
+      "previous_owner": "MAURICE O RHINEHARDT TR",
+      "property_id": "333131000000012100"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00843-2024",
+      "certificate_number": "130212017",
+      "amount_available": 2201.24,
+      "previous_owner": "FRANK J CALABRO/MARGARET D CALABRO",
+      "property_id": "082627000000024080"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00845-2024",
+      "certificate_number": "63782019",
+      "amount_available": 3351.82,
+      "previous_owner": "ROBERT F HARPER IV/JEFFERY K STOKES",
+      "property_id": "082725000000033100"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00846-2024",
+      "certificate_number": "63502017",
+      "amount_available": 6797.2,
+      "previous_owner": "RUBEN A HORTA MENDEZ",
+      "property_id": "092625000000043070"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00847-2024",
+      "certificate_number": "92492017",
+      "amount_available": 886.29,
+      "previous_owner": "JESUS ZAMARIPA",
+      "property_id": "333225488000003330"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00848-2024",
+      "certificate_number": "67072019",
+      "amount_available": 2555.44,
+      "previous_owner": "MARK SAMUEL CARLISLE",
+      "property_id": "072825320300003040"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00849-2024",
+      "certificate_number": "68922018",
+      "amount_available": 3128.15,
+      "previous_owner": "MARK SAMUEL CARLISLE",
+      "property_id": "072825320300003030"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00851-2024",
+      "certificate_number": "44702020",
+      "amount_available": 7792.92,
+      "previous_owner": "J H HODGE/ROBERT L DAVIS/ROSA M DAVIS",
+      "property_id": "182824203000024081"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00852-2024",
+      "certificate_number": "27082021",
+      "amount_available": 1478.14,
+      "previous_owner": "TIMOTHY A CRUMP/DIANE GATHERS CRUMP/DIANE SHARRECIA ANDERSON",
+      "property_id": "113123158501002060"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00856-2024",
+      "certificate_number": "174332021",
+      "amount_available": 9133.55,
+      "previous_owner": "GUILLERMO MUGNANO ESTARELLAS",
+      "property_id": "063130994020012705"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00857-2024",
+      "certificate_number": "198522021",
+      "amount_available": 993.5,
+      "previous_owner": "DIAN D REED TR/DIAN D REED TRUST",
+      "property_id": "073232000000044050"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00858-2024",
+      "certificate_number": "232502020",
+      "amount_available": 1047.84,
+      "previous_owner": "DELPHINE M SAENZ/MARY LEE HAYNES",
+      "property_id": "353131000000032110"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00859-2024",
+      "certificate_number": "233282020",
+      "amount_available": 952.99,
+      "previous_owner": "WALTER BARTLE/MINERVA BARTLE",
+      "property_id": "023231000000024100"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00860-2024",
+      "certificate_number": "233422020",
+      "amount_available": 362.18,
+      "previous_owner": "DARREN DEAN WEAVER/PAIGE NACOLE WALTERS/TIMOTHY JOHN HORNING/M JORIANE HORNING/CHARLES E LYON/CHARLES AIMARO/PEGGY AIMARO",
+      "property_id": "023231000000042040"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00861-2024",
+      "certificate_number": "233892020",
+      "amount_available": 953.92,
+      "previous_owner": "MONTY BRAND/KEVIN M GRIFFIN/CANDACE GRIFFIN/KIRK FLETCHER/JASON LARE",
+      "property_id": "033231000000034170"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00862-2024",
+      "certificate_number": "234222020",
+      "amount_available": 782.22,
+      "previous_owner": "ARNETT TOWNSLEY EST/RUSSELL TOWNSLEY",
+      "property_id": "043231000000032160"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00863-2024",
+      "certificate_number": "77392017",
+      "amount_available": 1661.97,
+      "previous_owner": "JOHN FAZEKAS/ROSEMARY FAZEKAS/JOHN DOE",
+      "property_id": "182825000000021250"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00864-2024",
+      "certificate_number": "105632020",
+      "amount_available": 5342.58,
+      "previous_owner": "WALTER GROTHANS/URSULA GROTHANS/VRONI LENI ARTMANN/EVI MAREI MIKULLA/BAERBEL HEIDI STAMPFER",
+      "property_id": "042726488900003040"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00866-2024",
+      "certificate_number": "84022017",
+      "amount_available": 11184.7,
+      "previous_owner": "GAIL L JOHNSON",
+      "property_id": "232925362000001020"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00869-2024",
+      "certificate_number": "84062017",
+      "amount_available": 3160.94,
+      "previous_owner": "RUTH G RAWLS/CURTIS L RAWLS JR/ANDRICE PADILLA/TIAA MIAKODA A/K/A TIAA WELLS/ELIZABETH RAWLS/VONCHITA RAWLS/CARMEN RAWLS/GENEVEE FULLWOOD/KURTYS RAWLS/JEAYNA YOUNG",
+      "property_id": "232925362000001110"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00871-2024",
+      "certificate_number": "152942017",
+      "amount_available": 7245.24,
+      "previous_owner": "RUBEN MAYES/UMBELINER JOSEPH",
+      "property_id": "092927857500000508"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00872-2024",
+      "certificate_number": "34302017",
+      "amount_available": 7702.01,
+      "previous_owner": "HERBERT JONES/CARRIE JONES/IRVING JONES",
+      "property_id": "113123158500004080"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00873-2024",
+      "certificate_number": "115132019",
+      "amount_available": 882.33,
+      "previous_owner": "OAK HILL ESTATES",
+      "property_id": "312926000000024510"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00874-2024",
+      "certificate_number": "72232017",
+      "amount_available": 14902.61,
+      "previous_owner": "BEN BROKENBROUGH",
+      "property_id": "072825320300007370"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00880-2024",
+      "certificate_number": "46082021",
+      "amount_available": 709.48,
+      "previous_owner": "ELISA GARCIA",
+      "property_id": "052525000000033190"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00888-2024",
+      "certificate_number": "15442020",
+      "amount_available": 19523.71,
+      "previous_owner": "JEAN C ANTHONY/JOHN H ANTHONY EST",
+      "property_id": "122823055500010040"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00890-2024",
+      "certificate_number": "14942019",
+      "amount_available": 12714.11,
+      "previous_owner": "EUGENE HAROLD JOHNSON/ELEANOR JARREST EST/JACQUELYN JOHNSON/JUDY HALL DAVIS SKLOMEIT/CHARLES HALL/DERRICK BUGGS",
+      "property_id": "122823050500012101"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00891-2024",
+      "certificate_number": "211612017",
+      "amount_available": 8391.49,
+      "previous_owner": "JAMES WILLIAM LAPORTE",
+      "property_id": "053130994000007212"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00892-2024",
+      "certificate_number": "211692017",
+      "amount_available": 8318.09,
+      "previous_owner": "DENNIS DAVID NISBETT",
+      "property_id": "053130994000007309"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00938-2024",
+      "certificate_number": "100252018",
+      "amount_available": 195.76,
+      "previous_owner": "BENNETT D MCCARTHY",
+      "property_id": "192626000000011030"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00939-2024",
+      "certificate_number": "100282018",
+      "amount_available": 391.85,
+      "previous_owner": "MARY SUE GOEPEL",
+      "property_id": "192626000000011140"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00940-2024",
+      "certificate_number": "100292018",
+      "amount_available": 280.88,
+      "previous_owner": "WILLIAM ETTINGER",
+      "property_id": "192626000000011160"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00941-2024",
+      "certificate_number": "100332018",
+      "amount_available": 545.06,
+      "previous_owner": "ROBERT L GORE/SALLY M GORE",
+      "property_id": "192626000000011330"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00942-2024",
+      "certificate_number": "100352018",
+      "amount_available": 587.11,
+      "previous_owner": "SIDNEY E JONES/THEOWNE K BILLINGSLEY/BARBARA F LAINE/TOMMY L JONES",
+      "property_id": "192626000000012020"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00943-2024",
+      "certificate_number": "100362018",
+      "amount_available": 446.93,
+      "previous_owner": "VICTOR E MARCH/STELLA M MARCH EST",
+      "property_id": "192626000000012140"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00944-2024",
+      "certificate_number": "100492018",
+      "amount_available": 437.33,
+      "previous_owner": "E RUSSELL STANLEY/DELORIS J STANLEY",
+      "property_id": "192626000000013120"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00945-2024",
+      "certificate_number": "100532018",
+      "amount_available": 63.3,
+      "previous_owner": "JEANNE S WARWICK/JEANNE S VANDIVIER",
+      "property_id": "192626000000014010"
+    },
+    {
+      "sale_date": "05/16/2024",
+      "tax_deed_number": "00958-2024",
+      "certificate_number": "101212018",
+      "amount_available": 1037.61,
+      "previous_owner": "GLENN K KRAHN/MARIAN B KRAHN",
+      "property_id": "192626000000034180"
+    },
+    {
+      "sale_date": "06/20/2024",
+      "tax_deed_number": "00551-2024",
+      "certificate_number": "19152021",
+      "amount_available": 15863.39,
+      "previous_owner": "LINDA MARIE NICOLL",
+      "property_id": "262823000000032310"
+    },
+    {
+      "sale_date": "06/20/2024",
+      "tax_deed_number": "00717-2024",
+      "certificate_number": "83612017",
+      "amount_available": 99.42,
+      "previous_owner": "OLD FLORIDA PLANTATION, LTD",
+      "property_id": "222925361000002401"
+    },
+    {
+      "sale_date": "06/20/2024",
+      "tax_deed_number": "00732-2024",
+      "certificate_number": "101502017",
+      "amount_available": 581.36,
+      "previous_owner": "JAMES L SINKOVITZ/JEAN L SINKOVITZ EST",
+      "property_id": "182626000000012040"
+    },
+    {
+      "sale_date": "06/20/2024",
+      "tax_deed_number": "00867-2024",
+      "certificate_number": "84242017",
+      "amount_available": 11435.35,
+      "previous_owner": "MATTIE PEARL YOUNG",
+      "property_id": "232925362000006020"
+    },
+    {
+      "sale_date": "06/20/2024",
+      "tax_deed_number": "00868-2024",
+      "certificate_number": "88552017",
+      "amount_available": 5179.23,
+      "previous_owner": "GREEN LEROY ESTATE OF",
+      "property_id": "093025000000031150"
+    },
+    {
+      "sale_date": "06/20/2024",
+      "tax_deed_number": "00962-2024",
+      "certificate_number": "101442018",
+      "amount_available": 3195.5,
+      "previous_owner": "EDELE LOUIS",
+      "property_id": "192626000000042230"
+    },
+    {
+      "sale_date": "06/20/2024",
+      "tax_deed_number": "00964-2024",
+      "certificate_number": "230722020",
+      "amount_available": 2136.75,
+      "previous_owner": "LARRY ZIMMER",
+      "property_id": "303131000000033110"
+    },
+    {
+      "sale_date": "06/20/2024",
+      "tax_deed_number": "00965-2024",
+      "certificate_number": "231902020",
+      "amount_available": 1127.48,
+      "previous_owner": "RONALD HEFFNER/LILLIAN HEFFNER",
+      "property_id": "343131000000023040"
+    },
+    {
+      "sale_date": "06/20/2024",
+      "tax_deed_number": "00966-2024",
+      "certificate_number": "232212020",
+      "amount_available": 938.27,
+      "previous_owner": "EDKER W LANE/LUCILLE A LANE",
+      "property_id": "353131000000013130"
+    },
+    {
+      "sale_date": "06/20/2024",
+      "tax_deed_number": "00969-2024",
+      "certificate_number": "230882020",
+      "amount_available": 1745.46,
+      "previous_owner": "ROBERT S BAKER/ESTHER S BAKER",
+      "property_id": "303131000000044020"
+    },
+    {
+      "sale_date": "06/20/2024",
+      "tax_deed_number": "00970-2024",
+      "certificate_number": "230912020",
+      "amount_available": 966.53,
+      "previous_owner": "WILLIAM KING/EDNA A KING",
+      "property_id": "323131000000011030"
+    },
+    {
+      "sale_date": "06/20/2024",
+      "tax_deed_number": "00971-2024",
+      "certificate_number": "230942020",
+      "amount_available": 894.77,
+      "previous_owner": "DAVID GENE YOUNG/MIKE JOSEPH LEONARDO/MICHAEL DAVID BEASLEY/CHRISTOPHER LEE DOHMANN/ELDON WYATT",
+      "property_id": "323131000000012060"
+    },
+    {
+      "sale_date": "06/20/2024",
+      "tax_deed_number": "00972-2024",
+      "certificate_number": "231012020",
+      "amount_available": 874.12,
+      "previous_owner": "NICOLA SCHIROSA/KELLY ZERVAS",
+      "property_id": "323131000000013150"
+    },
+    {
+      "sale_date": "06/20/2024",
+      "tax_deed_number": "00973-2024",
+      "certificate_number": "26892017",
+      "amount_available": 3312.49,
+      "previous_owner": "LAMAR H FLEMING/IRIS L FLEMING",
+      "property_id": "142923141520000170"
+    },
+    {
+      "sale_date": "06/20/2024",
+      "tax_deed_number": "00974-2024",
+      "certificate_number": "62962021",
+      "amount_available": 38486.83,
+      "previous_owner": "LOYD M CLIFTON EST/MILDRED H CLIFTON",
+      "property_id": "112825337800008072"
+    },
+    {
+      "sale_date": "06/20/2024",
+      "tax_deed_number": "00975-2024",
+      "certificate_number": "150012021",
+      "amount_available": 36847.34,
+      "previous_owner": "JOSEPH A ZACKOWSKI/STEVE P ZACKOWSKI",
+      "property_id": "312828000000013280"
+    },
+    {
+      "sale_date": "06/20/2024",
+      "tax_deed_number": "00979-2024",
+      "certificate_number": "46832021",
+      "amount_available": 1142.49,
+      "previous_owner": "HERIBERTO BOURDON MALDONADO",
+      "property_id": "062525000000031250"
+    },
+    {
+      "sale_date": "06/20/2024",
+      "tax_deed_number": "00981-2024",
+      "certificate_number": "50372021",
+      "amount_available": 2020.38,
+      "previous_owner": "SAMUEL MENDEZ CUESTA",
+      "property_id": "022625000000021200"
+    },
+    {
+      "sale_date": "06/20/2024",
+      "tax_deed_number": "00982-2024",
+      "certificate_number": "107332021",
+      "amount_available": 10972.06,
+      "previous_owner": "ISHMELA MOLIZONE/MARY N MOLIZONE",
+      "property_id": "013226000000033030"
+    },
+    {
+      "sale_date": "06/20/2024",
+      "tax_deed_number": "00983-2024",
+      "certificate_number": "142232021",
+      "amount_available": 3801.05,
+      "previous_owner": "JOSE A PEREZ LINARES",
+      "property_id": "342728000000014130"
+    },
+    {
+      "sale_date": "07/18/2024",
+      "tax_deed_number": "00645-2024",
+      "certificate_number": "195162021",
+      "amount_available": 882.41,
+      "previous_owner": "DARRYL CRAIG BRYANT/CRAIG COLABELLA/MICHAEL WAYNE BALL",
+      "property_id": "033231000000012180"
+    },
+    {
+      "sale_date": "07/18/2024",
+      "tax_deed_number": "00683-2024",
+      "certificate_number": "46732021",
+      "amount_available": 1250.08,
+      "previous_owner": "MONICA A GRAY",
+      "property_id": "062525000000023080"
+    },
+    {
+      "sale_date": "07/18/2024",
+      "tax_deed_number": "00786-2024",
+      "certificate_number": "2442021",
+      "amount_available": 30922.71,
+      "previous_owner": "LARRY D COOPER EST/IRMA C WALKER EST",
+      "property_id": "262623000624000140"
+    },
+    {
+      "sale_date": "07/18/2024",
+      "tax_deed_number": "00827-2024",
+      "certificate_number": "65532020",
+      "amount_available": 861.19,
+      "previous_owner": "J.C INVESTMENTS INC/JOAQUIN MARCANO COLON/ANGELELES MERCADO",
+      "property_id": "102625000000032170"
+    },
+    {
+      "sale_date": "07/18/2024",
+      "tax_deed_number": "00854-2024",
+      "certificate_number": "144172018",
+      "amount_available": 3179.59,
+      "previous_owner": "J M DENMARK/LOCA DENMARK",
+      "property_id": "212827000000041140"
+    },
+    {
+      "sale_date": "07/18/2024",
+      "tax_deed_number": "00870-2024",
+      "certificate_number": "152932017",
+      "amount_available": 2512.05,
+      "previous_owner": "PATSY MAYES/UMBELINER MAYES",
+      "property_id": "092927857500000506"
+    },
+    {
+      "sale_date": "07/18/2024",
+      "tax_deed_number": "00963-2024",
+      "certificate_number": "230632020",
+      "amount_available": 1220.41,
+      "previous_owner": "RUBY MOORE",
+      "property_id": "303131000000024070"
+    },
+    {
+      "sale_date": "07/18/2024",
+      "tax_deed_number": "00984-2024",
+      "certificate_number": "202482020",
+      "amount_available": 1400.43,
+      "previous_owner": "WILLIAM J HOOVER/B FAYE HOOVER",
+      "property_id": "013130000000022140"
+    },
+    {
+      "sale_date": "07/18/2024",
+      "tax_deed_number": "00985-2024",
+      "certificate_number": "229172020",
+      "amount_available": 1104.17,
+      "previous_owner": "JOSUE MADEUS",
+      "property_id": "273131000000032030"
+    },
+    {
+      "sale_date": "07/18/2024",
+      "tax_deed_number": "00988-2024",
+      "certificate_number": "107652017",
+      "amount_available": 2904.56,
+      "previous_owner": "CHARLES RYAN/FRANCES RYAN/ROSLYN HELD/HENRY KAPLAN/JERRY STRICKLAND/TED KAPLAN/JACK WAXMAN/BABETTE MILES/SOL WAX/LEONARD ROCHLIN/BEBE BLACK ROTHSEIDEN/BARNEY LANDERS/FRANCES LANDERS/KEN ROGERS/JOYCE ROGERS/KAREN CHARMACK",
+      "property_id": "262726000000043270"
+    },
+    {
+      "sale_date": "07/18/2024",
+      "tax_deed_number": "00989-2024",
+      "certificate_number": "107662017",
+      "amount_available": 2299.67,
+      "previous_owner": "CHARLES RYAN/FRANCES RYAN/ROSLYN HELD/HENRY KAPLAN/JERRY STRICKLAND/TED KAPLAN/JACK WAXMAN/BABETTE MILES/SOL WAX/LEONARD ROCHLIN/BEBE BLACK ROTHSEIDEN/BARNEY LANDERS/FRANCES LANDERS/KEN ROGERS/JOYCE ROGERS/KAREN CHARMACK",
+      "property_id": "262726000000043280"
+    },
+    {
+      "sale_date": "07/18/2024",
+      "tax_deed_number": "00990-2024",
+      "certificate_number": "105102018",
+      "amount_available": 1893.34,
+      "previous_owner": "CHARLES RYAN/FRANCES RYAN/ROSLYN HELD/HENRY KAPLAN/JERRY STRICKLAND/TED KAPLAN/JACK WAXMAN/BABETTE MILES/SOL WAX/LEONARD ROCHLIN/BEBE BLACK ROTHSEIDEN/BARNEY LANDERS/FRANCES LANDERS/KEN ROGERS/JOYCE ROGERS/KAREN CHARMACK",
+      "property_id": "262726000000041190"
+    },
+    {
+      "sale_date": "07/18/2024",
+      "tax_deed_number": "00991-2024",
+      "certificate_number": "105112018",
+      "amount_available": 3271.89,
+      "previous_owner": "CHARLES RYAN/FRANCES RYAN/ROSLYN HELD/HENRY KAPLAN/JERRY STRICKLAND/TED KAPLAN/JACK WAXMAN/BABETTE MILES/SOL WAX/LEONARD ROCHLIN/BEBE BLACK ROTHSEIDEN/BARNEY LANDERS/FRANCES LANDERS/KEN ROGERS/JOYCE ROGERS/KAREN CHARMACK",
+      "property_id": "262726000000041200"
+    },
+    {
+      "sale_date": "07/18/2024",
+      "tax_deed_number": "00992-2024",
+      "certificate_number": "52182021",
+      "amount_available": 161.57,
+      "previous_owner": "JORGE NIEVES CINTRON",
+      "property_id": "042625000000022050"
+    },
+    {
+      "sale_date": "07/18/2024",
+      "tax_deed_number": "00993-2024",
+      "certificate_number": "46122021",
+      "amount_available": 1516.6,
+      "previous_owner": "ELISA GARCIA",
+      "property_id": "052525000000033230"
+    },
+    {
+      "sale_date": "07/18/2024",
+      "tax_deed_number": "00995-2024",
+      "certificate_number": "49672021",
+      "amount_available": 1304.95,
+      "previous_owner": "GIUSEPPE MANNINO",
+      "property_id": "322525000000043020"
+    },
+    {
+      "sale_date": "07/18/2024",
+      "tax_deed_number": "00998-2024",
+      "certificate_number": "169332017",
+      "amount_available": 87.53,
+      "previous_owner": "ANN MILLER",
+      "property_id": "072728000000013110"
+    },
+    {
+      "sale_date": "07/18/2024",
+      "tax_deed_number": "00999-2024",
+      "certificate_number": "169342017",
+      "amount_available": 88.22,
+      "previous_owner": "DONALD C ERRICKSON ESTATE OF",
+      "property_id": "072728000000013130"
+    },
+    {
+      "sale_date": "07/18/2024",
+      "tax_deed_number": "01000-2024",
+      "certificate_number": "72142017",
+      "amount_available": 2239.74,
+      "previous_owner": "OSBOURNE SMITH",
+      "property_id": "072825320300003110"
+    },
+    {
+      "sale_date": "07/18/2024",
+      "tax_deed_number": "01001-2024",
+      "certificate_number": "44642021",
+      "amount_available": 1958.92,
+      "previous_owner": "ELDA IRIZARRY DALMAU",
+      "property_id": "322425000000011240"
+    },
+    {
+      "sale_date": "07/18/2024",
+      "tax_deed_number": "01013-2024",
+      "certificate_number": "140632021",
+      "amount_available": 23818.8,
+      "previous_owner": "MARILYN S TAYLOR",
+      "property_id": "332728934460381140"
+    },
+    {
+      "sale_date": "07/18/2024",
+      "tax_deed_number": "01015-2024",
+      "certificate_number": "164812020",
+      "amount_available": 37079.24,
+      "previous_owner": "JOAQUIN LOTTMANN/NUBIA M LOTTMANN",
+      "property_id": "132728933460010040"
+    },
+    {
+      "sale_date": "07/18/2024",
+      "tax_deed_number": "01016-2024",
+      "certificate_number": "169702020",
+      "amount_available": 37805.97,
+      "previous_owner": "CHI TSAN KE",
+      "property_id": "332728934460501060"
+    },
+    {
+      "sale_date": "07/18/2024",
+      "tax_deed_number": "01018-2024",
+      "certificate_number": "103702019",
+      "amount_available": 119.21,
+      "previous_owner": "LINDA D DRAYTON/LEON A DRAYTON ESTATE OF",
+      "property_id": "162826541000001082"
+    },
+    {
+      "sale_date": "07/18/2024",
+      "tax_deed_number": "01019-2024",
+      "certificate_number": "191272021",
+      "amount_available": 925.27,
+      "previous_owner": "JAMES BALLARD/BARBARA BALLARD/JEFFREY RICCI/JOANNE RICCI/MICHAEL SCHMID/NICOLE SCHMID/MICHAEL COLLINS/VIRGINIA COLLINS",
+      "property_id": "283131000000014070"
+    },
+    {
+      "sale_date": "07/18/2024",
+      "tax_deed_number": "01022-2024",
+      "certificate_number": "203142020",
+      "amount_available": 648.83,
+      "previous_owner": "DRAYDEN WILLIAMS/HAILEY WILLIAMS/JAKE WRIGHT/TAYLOR WRIGHT/CORY MARGISON/DYLAN HATHCOCK/LAUREN HATHCOCK",
+      "property_id": "023130000000012230"
+    },
+    {
+      "sale_date": "07/18/2024",
+      "tax_deed_number": "01023-2024",
+      "certificate_number": "203192020",
+      "amount_available": 1263.18,
+      "previous_owner": "PATSY R COX",
+      "property_id": "023130000000014010"
+    },
+    {
+      "sale_date": "07/18/2024",
+      "tax_deed_number": "01024-2024",
+      "certificate_number": "203292020",
+      "amount_available": 1516.52,
+      "previous_owner": "RICHARD O DE WEESE/SHERRILL S UNDERWOOD/SHERILL S DE WEESE",
+      "property_id": "023130000000021230"
+    },
+    {
+      "sale_date": "07/18/2024",
+      "tax_deed_number": "01027-2024",
+      "certificate_number": "21302021",
+      "amount_available": 19875.5,
+      "previous_owner": "MICHAEL J WHALEN/BRIAN C JEFFERIS/STEVEN J JEFFERIS/CAROLYN HERSCHER/LACEY D HAMILTON/ANTHONY B DEVINE",
+      "property_id": "142923141520000820"
+    },
+    {
+      "sale_date": "07/18/2024",
+      "tax_deed_number": "01031-2024",
+      "certificate_number": "63132019",
+      "amount_available": 433.49,
+      "previous_owner": "ELIZABETH S JOHNSON TR/ROGER L JOHNSON/DENNIS M HOBBS",
+      "property_id": "352625298000024032"
+    },
+    {
+      "sale_date": "07/18/2024",
+      "tax_deed_number": "01039-2024",
+      "certificate_number": "159212022",
+      "amount_available": 9920.39,
+      "previous_owner": "PENG WAH LEONG",
+      "property_id": "073130994050017706"
+    },
+    {
+      "sale_date": "07/18/2024",
+      "tax_deed_number": "01043-2024",
+      "certificate_number": "160612022",
+      "amount_available": 7529.11,
+      "previous_owner": "ESTRELLA DE JESUS YUSON",
+      "property_id": "083130994040016818"
+    },
+    {
+      "sale_date": "07/18/2024",
+      "tax_deed_number": "01044-2024",
+      "certificate_number": "161252022",
+      "amount_available": 5166.44,
+      "previous_owner": "YANILA THARIANI/MARTHA SPECE/CHARLENE R PRUITT/DIANNE P KACKERT",
+      "property_id": "093130994110034301"
+    },
+    {
+      "sale_date": "07/18/2024",
+      "tax_deed_number": "01047-2024",
+      "certificate_number": "154092022",
+      "amount_available": 1741.53,
+      "previous_owner": "AUBREY LYNWOOD LEWIS",
+      "property_id": "013130000000021100"
+    },
+    {
+      "sale_date": "07/18/2024",
+      "tax_deed_number": "01050-2024",
+      "certificate_number": "154762022",
+      "amount_available": 844.94,
+      "previous_owner": "MADSEN PAUL",
+      "property_id": "023130000000012220"
+    },
+    {
+      "sale_date": "07/18/2024",
+      "tax_deed_number": "01051-2024",
+      "certificate_number": "155212022",
+      "amount_available": 1055.69,
+      "previous_owner": "EDWARD A GATTUSO/OCCUPANT",
+      "property_id": "023130000000034240"
+    },
+    {
+      "sale_date": "07/18/2024",
+      "tax_deed_number": "01052-2024",
+      "certificate_number": "87412020",
+      "amount_available": 7205.62,
+      "previous_owner": "FRANK M TRUESDELL/JAMES ROSS",
+      "property_id": "083025414500042041"
+    },
+    {
+      "sale_date": "07/18/2024",
+      "tax_deed_number": "01056-2024",
+      "certificate_number": "131532021",
+      "amount_available": 27015.78,
+      "previous_owner": "SANDRA LEE SUMMERALL EST/DORIS EVELYN AYERS/KATHRYN SUE TAYLOR EST",
+      "property_id": "273004912000005011"
+    },
+    {
+      "sale_date": "07/18/2024",
+      "tax_deed_number": "01537-2023",
+      "certificate_number": "234592017",
+      "amount_available": 245.52,
+      "previous_owner": "ANNE G ANGELO/JEFFREY M ANGELO",
+      "property_id": "013231000000042190"
+    },
+    {
+      "sale_date": "08/15/2024",
+      "tax_deed_number": "00748-2024",
+      "certificate_number": "151522021",
+      "amount_available": 8180.17,
+      "previous_owner": "JOHN L REEVES EST/YVONNE I REEVES",
+      "property_id": "182928937102004020"
+    },
+    {
+      "sale_date": "08/15/2024",
+      "tax_deed_number": "01061-2024",
+      "certificate_number": "46512020",
+      "amount_available": 4900.93,
+      "previous_owner": "PEGGY J JOINER",
+      "property_id": "222824000000023037"
+    },
+    {
+      "sale_date": "08/15/2024",
+      "tax_deed_number": "01080-2024",
+      "certificate_number": "72192017",
+      "amount_available": 2629.3,
+      "previous_owner": "SHERRY ADDISON",
+      "property_id": "072825320300004462"
+    },
+    {
+      "sale_date": "08/15/2024",
+      "tax_deed_number": "01116-2024",
+      "certificate_number": "167782022",
+      "amount_available": 1671.46,
+      "previous_owner": "ROBERT L PARSONS/JANET PARSONS",
+      "property_id": "053131000000011160"
+    },
+    {
+      "sale_date": "08/15/2024",
+      "tax_deed_number": "01117-2024",
+      "certificate_number": "167822022",
+      "amount_available": 1284.92,
+      "previous_owner": "ROBERT D KENT JR",
+      "property_id": "053131000000012100"
+    },
+    {
+      "sale_date": "08/15/2024",
+      "tax_deed_number": "01118-2024",
+      "certificate_number": "167902022",
+      "amount_available": 1709.46,
+      "previous_owner": "MADONNA F MELOY/RICHARD F MELOY",
+      "property_id": "053131000000014170"
+    },
+    {
+      "sale_date": "08/15/2024",
+      "tax_deed_number": "01119-2024",
+      "certificate_number": "167942022",
+      "amount_available": 1852.9,
+      "previous_owner": "GLENN E ROHRER/ANNIS M ROHRER",
+      "property_id": "053131000000031100"
+    },
+    {
+      "sale_date": "08/15/2024",
+      "tax_deed_number": "01120-2024",
+      "certificate_number": "167952022",
+      "amount_available": 1754.42,
+      "previous_owner": "GLENN E ROHRER/ANNIS M ROHRER",
+      "property_id": "053131000000031140"
+    },
+    {
+      "sale_date": "09/19/2024",
+      "tax_deed_number": "01005-2024",
+      "certificate_number": "34452019",
+      "amount_available": 19127.03,
+      "previous_owner": "GLORIA OWENS/GAIL BLACKMAN",
+      "property_id": "342624160947000580"
+    },
+    {
+      "sale_date": "09/19/2024",
+      "tax_deed_number": "01008-2024",
+      "certificate_number": "171702017",
+      "amount_available": 34152.85,
+      "previous_owner": "AMERICAN ESTATE AND TRUST/KAREN IRA HANSEN",
+      "property_id": "332728934460341010"
+    },
+    {
+      "sale_date": "09/19/2024",
+      "tax_deed_number": "01009-2024",
+      "certificate_number": "12102017",
+      "amount_available": 29125.67,
+      "previous_owner": "TTLREO 2 LLC",
+      "property_id": "102823000000023030"
+    },
+    {
+      "sale_date": "09/19/2024",
+      "tax_deed_number": "01011-2024",
+      "certificate_number": "194132017",
+      "amount_available": 14514.38,
+      "previous_owner": "PEDRO GARCIA RODRIGUEZ/ZAIDA SOCORRO GARCIA SERRANO",
+      "property_id": "123228000000014120"
+    },
+    {
+      "sale_date": "09/19/2024",
+      "tax_deed_number": "01046-2024",
+      "certificate_number": "145412018",
+      "amount_available": 2078.77,
+      "previous_owner": "SHARON MEYER BUSS/DONALD MEYER",
+      "property_id": "282827844500003240"
+    },
+    {
+      "sale_date": "09/19/2024",
+      "tax_deed_number": "01060-2024",
+      "certificate_number": "83762017",
+      "amount_available": 2056.49,
+      "previous_owner": "PERMAN NANCE JR",
+      "property_id": "222925361000003306"
+    },
+    {
+      "sale_date": "09/19/2024",
+      "tax_deed_number": "01088-2024",
+      "certificate_number": "158942022",
+      "amount_available": 10440.36,
+      "previous_owner": "IRIS AYMAT SOTO",
+      "property_id": "063130994020012605"
+    },
+    {
+      "sale_date": "09/19/2024",
+      "tax_deed_number": "01089-2024",
+      "certificate_number": "159512022",
+      "amount_available": 10712.85,
+      "previous_owner": "SHARYN HUMPHREYS TR",
+      "property_id": "073130994050019101"
+    },
+    {
+      "sale_date": "09/19/2024",
+      "tax_deed_number": "01090-2024",
+      "certificate_number": "148722022",
+      "amount_available": 8827.16,
+      "previous_owner": "ALEX VOLLMER/A FRANCES VOLLMER",
+      "property_id": "013129994030013510"
+    },
+    {
+      "sale_date": "09/19/2024",
+      "tax_deed_number": "01091-2024",
+      "certificate_number": "148812022",
+      "amount_available": 10007.22,
+      "previous_owner": "DR ROBERT MULLER",
+      "property_id": "013129994030013803"
+    },
+    {
+      "sale_date": "09/19/2024",
+      "tax_deed_number": "01094-2024",
+      "certificate_number": "149672022",
+      "amount_available": 11008.35,
+      "previous_owner": "MILAGROS ROBLES",
+      "property_id": "123129994060021813"
+    },
+    {
+      "sale_date": "09/19/2024",
+      "tax_deed_number": "01095-2024",
+      "certificate_number": "149682022",
+      "amount_available": 10614.0,
+      "previous_owner": "MILAGROS ROBLES",
+      "property_id": "123129994060021814"
+    },
+    {
+      "sale_date": "09/19/2024",
+      "tax_deed_number": "01096-2024",
+      "certificate_number": "149882022",
+      "amount_available": 8742.5,
+      "previous_owner": "PIERRE LABORDES",
+      "property_id": "123129994060022905"
+    },
+    {
+      "sale_date": "09/19/2024",
+      "tax_deed_number": "01102-2024",
+      "certificate_number": "46402022",
+      "amount_available": 973.08,
+      "previous_owner": "INEZ J GATEWOOD",
+      "property_id": "192525000000014050"
+    },
+    {
+      "sale_date": "09/19/2024",
+      "tax_deed_number": "01103-2024",
+      "certificate_number": "46412022",
+      "amount_available": 1352.37,
+      "previous_owner": "BURTON S GREENLAW",
+      "property_id": "192525000000014090"
+    },
+    {
+      "sale_date": "09/19/2024",
+      "tax_deed_number": "01121-2024",
+      "certificate_number": "167962022",
+      "amount_available": 1479.0,
+      "previous_owner": "RONALD C CRAIG/SUSAN W CRAIG",
+      "property_id": "053131000000031270"
+    },
+    {
+      "sale_date": "09/19/2024",
+      "tax_deed_number": "01122-2024",
+      "certificate_number": "167972022",
+      "amount_available": 596.29,
+      "previous_owner": "ELWOOD P BENNETT/STEVEN C MCCARTY/RHONDA MCCARTY/JOSEPH E MANDRELLE/SHARON A MANDRELLE/DEBORAH L BERGANDI",
+      "property_id": "053131000000031280"
+    },
+    {
+      "sale_date": "09/19/2024",
+      "tax_deed_number": "01123-2024",
+      "certificate_number": "168102022",
+      "amount_available": 2153.32,
+      "previous_owner": "XEN K MOTSINGER",
+      "property_id": "063131000000011140"
+    },
+    {
+      "sale_date": "09/19/2024",
+      "tax_deed_number": "01124-2024",
+      "certificate_number": "168132022",
+      "amount_available": 4287.37,
+      "previous_owner": "MARIA C PLUMMER",
+      "property_id": "063131000000011170"
+    },
+    {
+      "sale_date": "09/19/2024",
+      "tax_deed_number": "01125-2024",
+      "certificate_number": "168262022",
+      "amount_available": 1407.23,
+      "previous_owner": "REUBEN RIVERA",
+      "property_id": "063131000000031190"
+    },
+    {
+      "sale_date": "09/19/2024",
+      "tax_deed_number": "01128-2024",
+      "certificate_number": "24082022",
+      "amount_available": 52440.99,
+      "previous_owner": "AARON MASON",
+      "property_id": "332923000000044160"
+    },
+    {
+      "sale_date": "09/19/2024",
+      "tax_deed_number": "01129-2024",
+      "certificate_number": "33212017",
+      "amount_available": 6747.31,
+      "previous_owner": "MULBERRY PHOSPHATES INC",
+      "property_id": "133023000000011020"
+    },
+    {
+      "sale_date": "09/19/2024",
+      "tax_deed_number": "01130-2024",
+      "certificate_number": "177972022",
+      "amount_available": 1749.41,
+      "previous_owner": "PAUL LEBLANC/JIMMY GENTZHORN",
+      "property_id": "183232000000031030"
+    },
+    {
+      "sale_date": "09/19/2024",
+      "tax_deed_number": "01131-2024",
+      "certificate_number": "177992022",
+      "amount_available": 1205.9,
+      "previous_owner": "GARY L BLANKENSHIP/DANIEL J GREENE/MICHAEL W WILLMON/TIMOTHY A HOGUE",
+      "property_id": "183232000000033010"
+    },
+    {
+      "sale_date": "09/19/2024",
+      "tax_deed_number": "01132-2024",
+      "certificate_number": "178002022",
+      "amount_available": 1454.94,
+      "previous_owner": "HENRY TURBAN/JANET TURBAN",
+      "property_id": "183232000000033120"
+    },
+    {
+      "sale_date": "09/19/2024",
+      "tax_deed_number": "01133-2024",
+      "certificate_number": "178012022",
+      "amount_available": 1257.98,
+      "previous_owner": "HENRY TURBAN/JANET TURBAN",
+      "property_id": "183232000000034100"
+    },
+    {
+      "sale_date": "09/19/2024",
+      "tax_deed_number": "01134-2024",
+      "certificate_number": "178022022",
+      "amount_available": 1390.76,
+      "previous_owner": "LOIS WICKERHAM",
+      "property_id": "183232000000041130"
+    },
+    {
+      "sale_date": "09/19/2024",
+      "tax_deed_number": "01135-2024",
+      "certificate_number": "178042022",
+      "amount_available": 1186.95,
+      "previous_owner": "RAYMOND E STEWART/PHYLLIS WATTERS",
+      "property_id": "193232000000011010"
+    },
+    {
+      "sale_date": "09/19/2024",
+      "tax_deed_number": "01138-2024",
+      "certificate_number": "178212022",
+      "amount_available": 1658.27,
+      "previous_owner": "NEAL PATE/GENEVA PATE",
+      "property_id": "193232000000023050"
+    },
+    {
+      "sale_date": "09/19/2024",
+      "tax_deed_number": "01140-2024",
+      "certificate_number": "54352017",
+      "amount_available": 4290.9,
+      "previous_owner": "RAYMUNDO RIVERA ESQUILIN",
+      "property_id": "332425000000034040"
+    },
+    {
+      "sale_date": "09/19/2024",
+      "tax_deed_number": "01141-2024",
+      "certificate_number": "165482020",
+      "amount_available": 42052.87,
+      "previous_owner": "NONA BELLE TEVES",
+      "property_id": "242728934010077160"
+    },
+    {
+      "sale_date": "09/19/2024",
+      "tax_deed_number": "01144-2024",
+      "certificate_number": "50022022",
+      "amount_available": 6968.4,
+      "previous_owner": "LETICIA WIECHERS",
+      "property_id": "022625000000034080"
+    },
+    {
+      "sale_date": "09/19/2024",
+      "tax_deed_number": "01145-2024",
+      "certificate_number": "50702022",
+      "amount_available": 7138.34,
+      "previous_owner": "EMILIO GUEDE",
+      "property_id": "032625000000023020"
+    },
+    {
+      "sale_date": "09/19/2024",
+      "tax_deed_number": "01148-2024",
+      "certificate_number": "105492022",
+      "amount_available": 7820.89,
+      "previous_owner": "DOROTHY D THURBERG/WILLIAM F THURBERG",
+      "property_id": "172627000000011200"
+    },
+    {
+      "sale_date": "09/19/2024",
+      "tax_deed_number": "01152-2024",
+      "certificate_number": "101552022",
+      "amount_available": 74936.8,
+      "previous_owner": "KAZIMER GRABOWSKI",
+      "property_id": "363126699252000320"
+    },
+    {
+      "sale_date": "09/19/2024",
+      "tax_deed_number": "01178-2024",
+      "certificate_number": "105462022",
+      "amount_available": 1657.43,
+      "previous_owner": "OLIVER C APPLETON/VALINA W APPLETON",
+      "property_id": "172627000000011070"
+    },
+    {
+      "sale_date": "09/19/2024",
+      "tax_deed_number": "01179-2024",
+      "certificate_number": "105502022",
+      "amount_available": 6643.21,
+      "previous_owner": "MAUREEN D. GATES ESTATE OF/PAULA F. LAMBERT ESTATE OF/RUTH ANN BEAUMONTH",
+      "property_id": "172627000000011210"
+    },
+    {
+      "sale_date": "09/19/2024",
+      "tax_deed_number": "01180-2024",
+      "certificate_number": "105482022",
+      "amount_available": 7974.48,
+      "previous_owner": "ARTHUR EL PADRON/DORIS EL PATTERSON",
+      "property_id": "172627000000011160"
+    },
+    {
+      "sale_date": "09/19/2024",
+      "tax_deed_number": "01181-2024",
+      "certificate_number": "105472022",
+      "amount_available": 1540.82,
+      "previous_owner": "ESTELLE F. ROTHSCHILD/NELSON D. KIRSNER",
+      "property_id": "172627000000011110"
+    },
+    {
+      "sale_date": "09/19/2024",
+      "tax_deed_number": "01234-2024",
+      "certificate_number": "48092016",
+      "amount_available": 48620.71,
+      "previous_owner": "ALBERT W BURNS",
+      "property_id": "272824243000004014"
+    },
+    {
+      "sale_date": "10/17/2024",
+      "tax_deed_number": "00811-2024",
+      "certificate_number": "187432016",
+      "amount_available": 7042.39,
+      "previous_owner": "CHARLES R MAYER/MARGARY G MAYER/LAKELAND WEST SIDE MOTORS INC",
+      "property_id": "052928000000013430"
+    },
+    {
+      "sale_date": "10/17/2024",
+      "tax_deed_number": "01104-2024",
+      "certificate_number": "47892022",
+      "amount_available": 237.45,
+      "previous_owner": "JAMES DANIELS JR/ETHEL M DANIELS",
+      "property_id": "302525000000024060"
+    },
+    {
+      "sale_date": "10/17/2024",
+      "tax_deed_number": "01105-2024",
+      "certificate_number": "47922022",
+      "amount_available": 1014.23,
+      "previous_owner": "HENRY C VAZQUEZ/BRUNA VAZQUEZ/RICK VAZQUEZ/ROBERT VAZQUEZ/LINDA KOLKOVICH/LISA STEVENS",
+      "property_id": "302525000000024230"
+    },
+    {
+      "sale_date": "10/17/2024",
+      "tax_deed_number": "01106-2024",
+      "certificate_number": "47942022",
+      "amount_available": 917.63,
+      "previous_owner": "LUIS E GUZMAN SANTIAGO",
+      "property_id": "302525000000024280"
+    },
+    {
+      "sale_date": "10/17/2024",
+      "tax_deed_number": "01108-2024",
+      "certificate_number": "83422022",
+      "amount_available": 3064.27,
+      "previous_owner": "MR MANUEL FRANCESCHI/MRS MANUEL FRANCESCHI",
+      "property_id": "062726000000042020"
+    },
+    {
+      "sale_date": "10/17/2024",
+      "tax_deed_number": "01158-2024",
+      "certificate_number": "57932022",
+      "amount_available": 30053.16,
+      "previous_owner": "JAMES A. CARROLL/DEBRA J. CARROLL/JAMES A. CARROLL ESTATE",
+      "property_id": "292725301200000030"
+    },
+    {
+      "sale_date": "10/17/2024",
+      "tax_deed_number": "01171-2024",
+      "certificate_number": "25422022",
+      "amount_available": 23759.64,
+      "previous_owner": "JOHN EDWARD SIMON/LULA MAE GILES/ROSE MARIE ROBINSON EST/DOREATHA DARDEN EST/ELESTER STEVENSON EST/JOHN E SIMON EST/WILLIE MAE JOHNSON",
+      "property_id": "033023000000013160"
+    },
+    {
+      "sale_date": "10/17/2024",
+      "tax_deed_number": "01191-2024",
+      "certificate_number": "144682021",
+      "amount_available": 32395.31,
+      "previous_owner": "BERKELEY BURKE TR CO LTD",
+      "property_id": "102828935240829020"
+    },
+    {
+      "sale_date": "10/17/2024",
+      "tax_deed_number": "01215-2024",
+      "certificate_number": "134382022",
+      "amount_available": 42985.83,
+      "previous_owner": "PONG SHUNG CHAO",
+      "property_id": "352728934560287190"
+    },
+    {
+      "sale_date": "10/17/2024",
+      "tax_deed_number": "01219-2024",
+      "certificate_number": "135982022",
+      "amount_available": 37865.73,
+      "previous_owner": "CHAO PONG SHUNG",
+      "property_id": "102828935240832010"
+    },
+    {
+      "sale_date": "10/17/2024",
+      "tax_deed_number": "01233-2024",
+      "certificate_number": "129832022",
+      "amount_available": 81150.31,
+      "previous_owner": "ALICE MAE MOORE ESTATE OF",
+      "property_id": "062628000000043200"
+    },
+    {
+      "sale_date": "10/17/2024",
+      "tax_deed_number": "01239-2024",
+      "certificate_number": "25402022",
+      "amount_available": 28589.54,
+      "previous_owner": "ESTATE OF ROBERT L HOLMES",
+      "property_id": "033023000000013030"
+    },
+    {
+      "sale_date": "10/17/2024",
+      "tax_deed_number": "01247-2024",
+      "certificate_number": "143092021",
+      "amount_available": 44383.51,
+      "previous_owner": "EVA G MENDEZ/DR NESTOR MENDEZ",
+      "property_id": "022828934710056200"
+    },
+    {
+      "sale_date": "10/17/2024",
+      "tax_deed_number": "01261-2024",
+      "certificate_number": "46352022",
+      "amount_available": 8965.11,
+      "previous_owner": "PETER P STANCIKAS/HELEN C STANCIKAS",
+      "property_id": "192525000000013020"
+    },
+    {
+      "sale_date": "10/17/2024",
+      "tax_deed_number": "01264-2024",
+      "certificate_number": "41562022",
+      "amount_available": 18421.86,
+      "previous_owner": "CONSTANCE N HARRIS/DANNY J HARRIS EST",
+      "property_id": "122924000000043100"
+    },
+    {
+      "sale_date": "10/17/2024",
+      "tax_deed_number": "01267-2024",
+      "certificate_number": "70392022",
+      "amount_available": 10983.48,
+      "previous_owner": "RIEDLINGER PROPERTIES INC",
+      "property_id": "053025384500002050"
+    },
+    {
+      "sale_date": "10/17/2024",
+      "tax_deed_number": "01271-2024",
+      "certificate_number": "92502022",
+      "amount_available": 13406.83,
+      "previous_owner": "JOHN T WALDEN/CARRIE KIRTLEY",
+      "property_id": "302826639000000170"
+    },
+    {
+      "sale_date": "10/17/2024",
+      "tax_deed_number": "01272-2024",
+      "certificate_number": "84302022",
+      "amount_available": 4061.24,
+      "previous_owner": "TIMOTHY KELVIN GASKINS EST/DARLENE NANETTE GASKINS",
+      "property_id": "152726000000043070"
+    },
+    {
+      "sale_date": "11/21/2024",
+      "tax_deed_number": "01083-2024",
+      "certificate_number": "94382022",
+      "amount_available": 25850.75,
+      "previous_owner": "JOHNNY WAYNE WILSON",
+      "property_id": "052926665500003120"
+    },
+    {
+      "sale_date": "11/21/2024",
+      "tax_deed_number": "01110-2024",
+      "certificate_number": "158782022",
+      "amount_available": 9033.49,
+      "previous_owner": "PIERRE J LABORDES",
+      "property_id": "063130994020011906"
+    },
+    {
+      "sale_date": "11/21/2024",
+      "tax_deed_number": "01193-2024",
+      "certificate_number": "148842021",
+      "amount_available": 11169.89,
+      "previous_owner": "HAMEED ALI",
+      "property_id": "152828935362003650"
+    },
+    {
+      "sale_date": "11/21/2024",
+      "tax_deed_number": "01262-2024",
+      "certificate_number": "62942022",
+      "amount_available": 6567.11,
+      "previous_owner": "CHATEAU PROPERTIES LLC",
+      "property_id": "132825343500000120"
+    },
+    {
+      "sale_date": "11/21/2024",
+      "tax_deed_number": "01285-2024",
+      "certificate_number": "115402022",
+      "amount_available": 7037.55,
+      "previous_owner": "XIAOHUI GUO/FENG ZHOU/FAN ZHOU/JUN WANG/ZHONGWEN LIU/YIFAN LIU",
+      "property_id": "292727783000086020"
+    },
+    {
+      "sale_date": "11/21/2024",
+      "tax_deed_number": "01341-2024",
+      "certificate_number": "50912022",
+      "amount_available": 5404.35,
+      "previous_owner": "CELSO GARCIA/ANGEL L SANTIAGO",
+      "property_id": "032625000000033070"
+    },
+    {
+      "sale_date": "11/21/2024",
+      "tax_deed_number": "01343-2024",
+      "certificate_number": "51072022",
+      "amount_available": 12644.69,
+      "previous_owner": "NORMAN DE REQUESENS/ZOILINA S QUINONES",
+      "property_id": "042625000000011130"
+    },
+    {
+      "sale_date": "11/21/2024",
+      "tax_deed_number": "01344-2024",
+      "certificate_number": "51292022",
+      "amount_available": 447.12,
+      "previous_owner": "MICHAEL JOSEPH SCALISE JR/MICHAEL SCALISE/JAMIE STOREY/MIKE KURUS/JASON HOWELL/MITCHELL CRIBBS/KRISTOPHER MOATS",
+      "property_id": "042625000000021150"
+    },
+    {
+      "sale_date": "11/21/2024",
+      "tax_deed_number": "01345-2024",
+      "certificate_number": "52772022",
+      "amount_available": 1786.04,
+      "previous_owner": "ALFREDO PAGAN PAGAN",
+      "property_id": "092625000000031130"
+    },
+    {
+      "sale_date": "11/21/2024",
+      "tax_deed_number": "01346-2024",
+      "certificate_number": "52862022",
+      "amount_available": 2530.42,
+      "previous_owner": "ESTELA PENA/FLORENCIO PENA",
+      "property_id": "092625000000032140"
+    },
+    {
+      "sale_date": "11/21/2024",
+      "tax_deed_number": "01347-2024",
+      "certificate_number": "53302022",
+      "amount_available": 1435.36,
+      "previous_owner": "MARIA LOPEZ TORRES",
+      "property_id": "102625000000012060"
+    },
+    {
+      "sale_date": "11/21/2024",
+      "tax_deed_number": "01348-2024",
+      "certificate_number": "53312022",
+      "amount_available": 997.95,
+      "previous_owner": "EFRAIN VELEZ MARRERO",
+      "property_id": "102625000000012090"
+    },
+    {
+      "sale_date": "11/21/2024",
+      "tax_deed_number": "01349-2024",
+      "certificate_number": "53402022",
+      "amount_available": 450.91,
+      "previous_owner": "JUAN A CORTINAS JUSTIZ",
+      "property_id": "102625000000013050"
+    },
+    {
+      "sale_date": "11/21/2024",
+      "tax_deed_number": "01350-2024",
+      "certificate_number": "53492022",
+      "amount_available": 1159.99,
+      "previous_owner": "ENRIQUE COIRA LAMOSO",
+      "property_id": "102625000000014010"
+    },
+    {
+      "sale_date": "11/21/2024",
+      "tax_deed_number": "01351-2024",
+      "certificate_number": "53562022",
+      "amount_available": 353.91,
+      "previous_owner": "ENRIQUE MORALES",
+      "property_id": "102625000000021070"
+    },
+    {
+      "sale_date": "11/21/2024",
+      "tax_deed_number": "01352-2024",
+      "certificate_number": "53822022",
+      "amount_available": 1435.49,
+      "previous_owner": "HECTOR L GUTIERREZ MACHADO",
+      "property_id": "102625000000031280"
+    },
+    {
+      "sale_date": "11/21/2024",
+      "tax_deed_number": "01354-2024",
+      "certificate_number": "54552022",
+      "amount_available": 844.83,
+      "previous_owner": "DIVINA PASTORA VEGA/DIVINA PASTORA KROTINSKY ESTATE OF",
+      "property_id": "212625000000022180"
+    },
+    {
+      "sale_date": "11/21/2024",
+      "tax_deed_number": "01357-2024",
+      "certificate_number": "84612022",
+      "amount_available": 1691.51,
+      "previous_owner": "YANET ARCINIEGA PELAEZ",
+      "property_id": "262726000000041010"
+    },
+    {
+      "sale_date": "11/21/2024",
+      "tax_deed_number": "01358-2024",
+      "certificate_number": "84712022",
+      "amount_available": 2177.36,
+      "previous_owner": "ANNIE BANKAUSKAS",
+      "property_id": "262726000000043110"
+    },
+    {
+      "sale_date": "11/21/2024",
+      "tax_deed_number": "01359-2024",
+      "certificate_number": "81982019",
+      "amount_available": 1410.29,
+      "previous_owner": "THOMAS MARTINO TR/LAND TRUST NUMBERED 2055",
+      "property_id": "093025426000005040"
+    },
+    {
+      "sale_date": "11/21/2024",
+      "tax_deed_number": "01377-2024",
+      "certificate_number": "148872021",
+      "amount_available": 7755.78,
+      "previous_owner": "HAMEED ALI",
+      "property_id": "152828935362003680"
+    },
+    {
+      "sale_date": "11/21/2024",
+      "tax_deed_number": "01401-2024",
+      "certificate_number": "31962019",
+      "amount_available": 1134.86,
+      "previous_owner": "DR PHILLIPS INC/WARREN E HYGEMA/GUY E HYGEMA/ERNEST P EURES",
+      "property_id": "113123158500005081"
+    },
+    {
+      "sale_date": "11/21/2024",
+      "tax_deed_number": "01421-2024",
+      "certificate_number": "152872022",
+      "amount_available": 1897.9,
+      "previous_owner": "FLORIAN L DESAUTELS TRUSTEE/MARY F DESAUTELS TRUSTEE/FLORIAN L DESAUTELS TRUST/MARY F DESAUTELS TRUST",
+      "property_id": "293129000000021200"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01287-2024",
+      "certificate_number": "36032017",
+      "amount_available": 1166.89,
+      "previous_owner": "INTERNATIONAL PRODUCE INC/JOHN PETRY/RUTH P MORGAN/MARY E PETRY/JOAN P RAMBO/DOROTHY P ZOSKY/PAUL FRANCIS PETRY/THOMAS JAMES PETRY/VIRGINIA P FILLMAN/ROBERT EDWARD PETRY/DREW PARKS/JOHN JOSEPH PETRY JR",
+      "property_id": "262524000000011020"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01388-2024",
+      "certificate_number": "130642022",
+      "amount_available": 94609.43,
+      "previous_owner": "HELENE H CATSIAPIS",
+      "property_id": "132728933511130020"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01390-2024",
+      "certificate_number": "70672022",
+      "amount_available": 3854.1,
+      "previous_owner": "SARAH BAUER",
+      "property_id": "063025385800016040"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01398-2024",
+      "certificate_number": "79182019",
+      "amount_available": 11211.57,
+      "previous_owner": "MARGGARETT CARR/EDWARD CARR ESTATE OF",
+      "property_id": "053025383000001090"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01427-2024",
+      "certificate_number": "38742022",
+      "amount_available": 61327.35,
+      "previous_owner": "HECTOR MORALES/AHNORAE FRIDELL/MIGUEL MORALES ESTATE OF",
+      "property_id": "272824243543000190"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01441-2024",
+      "certificate_number": "152882022",
+      "amount_available": 1342.65,
+      "previous_owner": "EVELYN MCLAREN/DON MCLAREN",
+      "property_id": "293129000000022030"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01442-2024",
+      "certificate_number": "152892022",
+      "amount_available": 2001.44,
+      "previous_owner": "TIMOTHY H MCDONALD/KATHLEEN R MCDONALD",
+      "property_id": "293129000000023040"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01443-2024",
+      "certificate_number": "152912022",
+      "amount_available": 1607.44,
+      "previous_owner": "TIMOTHY H MCDONALD/KATHLEEN R MCDONALD",
+      "property_id": "293129000000024070"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01444-2024",
+      "certificate_number": "154022022",
+      "amount_available": 1442.66,
+      "previous_owner": "BERNARD PAGLIUCA/ALICE A PAGLIUCA",
+      "property_id": "013130000000012180"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01445-2024",
+      "certificate_number": "154142022",
+      "amount_available": 1293.83,
+      "previous_owner": "GEORGE S NEPKO/MARTHA E NEPKO/MARTEL E NEPKO",
+      "property_id": "013130000000021220"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01446-2024",
+      "certificate_number": "154212022",
+      "amount_available": 1048.17,
+      "previous_owner": "MICHAEL W SEGINA/TYLER H LINDEMAN/PAUL S ALLEN/TOM R ALLEN",
+      "property_id": "013130000000023110"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01447-2024",
+      "certificate_number": "154272022",
+      "amount_available": 1309.39,
+      "previous_owner": "GERALD R BROSHAR/JOEL B TAN/MARILYN V MORANA",
+      "property_id": "013130000000023270"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01449-2024",
+      "certificate_number": "154352022",
+      "amount_available": 1306.76,
+      "previous_owner": "JOHN MUCHICKO/GENEVIEVE MUCHICKO",
+      "property_id": "013130000000031180"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01450-2024",
+      "certificate_number": "154452022",
+      "amount_available": 1121.27,
+      "previous_owner": "ROBERT E PARRISH/THOMAS D PARRISH",
+      "property_id": "013130000000033200"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01451-2024",
+      "certificate_number": "154502022",
+      "amount_available": 1127.44,
+      "previous_owner": "FRANK N SIPES/GORDON L SIPES/BARBARA S YOUNG/FRANK N SIPES/GORDON L SIPES/BARBARA S YOUNG",
+      "property_id": "013130000000034070"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01453-2024",
+      "certificate_number": "154782022",
+      "amount_available": 846.52,
+      "previous_owner": "LAWRENCE M DALCONZO/DAWN M MILLER/DOMINICK VITO DALCONZO",
+      "property_id": "023130000000013040"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01454-2024",
+      "certificate_number": "154802022",
+      "amount_available": 1049.83,
+      "previous_owner": "JOHN SLOYER/ANNA M SLOYER",
+      "property_id": "023130000000013180"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01455-2024",
+      "certificate_number": "154812022",
+      "amount_available": 1140.29,
+      "previous_owner": "LUCILLE P CARROLL",
+      "property_id": "023130000000013230"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01456-2024",
+      "certificate_number": "154912022",
+      "amount_available": 394.65,
+      "previous_owner": "CLAYTON C GEIGER/JOAN MCGOWAN/MICHAEL MCDONALD/DYLAN TREVARTHEN/TIMOTHY MCKENZIE",
+      "property_id": "023130000000021160"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01457-2024",
+      "certificate_number": "155062022",
+      "amount_available": 1090.05,
+      "previous_owner": "C ROBERT LINCOLN",
+      "property_id": "023130000000024150"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01458-2024",
+      "certificate_number": "154372022",
+      "amount_available": 256.44,
+      "previous_owner": "MALDIEL GARCIA/MIGUEL ANGEL CASTILLO",
+      "property_id": "013130000000031420"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01470-2024",
+      "certificate_number": "154202022",
+      "amount_available": 1419.99,
+      "previous_owner": "AUBREY LYNWOOD LEWIS",
+      "property_id": "013130000000022210"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01471-2024",
+      "certificate_number": "167622022",
+      "amount_available": 808.8,
+      "previous_owner": "JUDY A WEYMER/BEVERLY A PLANTZ/ROGER O HECKMAN",
+      "property_id": "043131000000012080"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01479-2024",
+      "certificate_number": "92022",
+      "amount_available": 3294.6,
+      "previous_owner": "ANGEL PAGAN/DORA AMENEIRO",
+      "property_id": "022622000000031160"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01482-2024",
+      "certificate_number": "101542022",
+      "amount_available": 77897.59,
+      "previous_owner": "KAZIMER GRABOWSKI",
+      "property_id": "363126699252000310"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01494-2024",
+      "certificate_number": "682022",
+      "amount_available": 1203.8,
+      "previous_owner": "ANTONIO SANCHEZ COTAY/JULIA M KORTRICHT",
+      "property_id": "152622000000011050"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01496-2024",
+      "certificate_number": "902022",
+      "amount_available": 170.24,
+      "previous_owner": "CARMEN A DE GITANY/JOSE GITANY MOJICA",
+      "property_id": "152622000000022140"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01497-2024",
+      "certificate_number": "1062022",
+      "amount_available": 4142.81,
+      "previous_owner": "WILLIAM COBB BETANCOURT",
+      "property_id": "152622000000032100"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01498-2024",
+      "certificate_number": "1212022",
+      "amount_available": 3938.84,
+      "previous_owner": "EARLY IRIZARRY BULLS/CARMEN VARGAS",
+      "property_id": "152622000000043030"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01501-2024",
+      "certificate_number": "156092022",
+      "amount_available": 596.25,
+      "previous_owner": "LEAH P JONES/MARY M WESTERLUND",
+      "property_id": "043130000000012230"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01503-2024",
+      "certificate_number": "155122022",
+      "amount_available": 853.57,
+      "previous_owner": "BLANCHE V FLORY/MYRON E FLORY",
+      "property_id": "023130000000033050"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01504-2024",
+      "certificate_number": "155192022",
+      "amount_available": 204.29,
+      "previous_owner": "THELMA BOETTICHER/EDWIN E BOETTICHER/JOAN B MAGILL/MYRON P BOETTICHER/E CLEARY BOETTICHER",
+      "property_id": "023130000000034040"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01506-2024",
+      "certificate_number": "155302022",
+      "amount_available": 518.05,
+      "previous_owner": "RICHARD LEE PETTYS SR/TEREASA VAUGHAN PETTYS/RICHARD LEE PETTYS JR",
+      "property_id": "023130000000043050"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01507-2024",
+      "certificate_number": "155312022",
+      "amount_available": 698.94,
+      "previous_owner": "BRANDI K HAYS",
+      "property_id": "023130000000043080"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01508-2024",
+      "certificate_number": "155412022",
+      "amount_available": 411.31,
+      "previous_owner": "CHRISTOPHER STAMAS/HEATHER STAMAS/ANTHONY HOULLIS/ASHLEY HOULLIS/MATTHEW HOUSH/MARY ROSE HOUSH/CHIP RHOME/JOELLEN RHOME",
+      "property_id": "033130000000011190"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01509-2024",
+      "certificate_number": "155422022",
+      "amount_available": 1058.43,
+      "previous_owner": "PEARL BURNAP",
+      "property_id": "033130000000012010"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01510-2024",
+      "certificate_number": "155442022",
+      "amount_available": 929.49,
+      "previous_owner": "JERRY F BANGLE/PENELOPE C BANGLE",
+      "property_id": "033130000000012110"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01511-2024",
+      "certificate_number": "155502022",
+      "amount_available": 628.36,
+      "previous_owner": "JAMES W IRELAND SR/BARKER JOINT REVOCABLE TRUST/SHARON R BARKER TR/JACKIE L BARKER TR",
+      "property_id": "033130000000013200"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01512-2024",
+      "certificate_number": "155532022",
+      "amount_available": 851.69,
+      "previous_owner": "CLARENCE GREENWOOD",
+      "property_id": "033130000000014170"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01513-2024",
+      "certificate_number": "155552022",
+      "amount_available": 626.55,
+      "previous_owner": "WILLIAM VOGLER WHITE",
+      "property_id": "033130000000021020"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01514-2024",
+      "certificate_number": "155722022",
+      "amount_available": 849.05,
+      "previous_owner": "HAZEL B PONDER ESTATE OF",
+      "property_id": "033130000000031070"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01515-2024",
+      "certificate_number": "155782022",
+      "amount_available": 854.92,
+      "previous_owner": "CHARLES O BATES",
+      "property_id": "033130000000032060"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01516-2024",
+      "certificate_number": "155812022",
+      "amount_available": 652.64,
+      "previous_owner": "CAROL ALBRITTON/LARRY E ALBRITTON",
+      "property_id": "033130000000032250"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01517-2024",
+      "certificate_number": "155862022",
+      "amount_available": 762.46,
+      "previous_owner": "CARLOS A OCAMPO",
+      "property_id": "033130000000033220"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01518-2024",
+      "certificate_number": "156012022",
+      "amount_available": 854.92,
+      "previous_owner": "JOHN F NEVARES",
+      "property_id": "033130000000043170"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01519-2024",
+      "certificate_number": "156032022",
+      "amount_available": 819.04,
+      "previous_owner": "BURNETT A HINES/JASON A HINES",
+      "property_id": "043130000000011030"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01520-2024",
+      "certificate_number": "156072022",
+      "amount_available": 768.04,
+      "previous_owner": "ELIZABETH ROWE/LEROY M ROWE",
+      "property_id": "043130000000012160"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01537-2024",
+      "certificate_number": "131092022",
+      "amount_available": 22031.76,
+      "previous_owner": "R REDDY CHAVALI/KRISHNAVENI R CHAVALI",
+      "property_id": "242728934010117100"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01545-2024",
+      "certificate_number": "127502022",
+      "amount_available": 4309.36,
+      "previous_owner": "ROBERT W JOSLIN ESTATE OF",
+      "property_id": "283127000000033130"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01546-2024",
+      "certificate_number": "128982022",
+      "amount_available": 4574.8,
+      "previous_owner": "THERESA POMERLEAU/JOSEPH A POMERLEAU",
+      "property_id": "073227000000044090"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01547-2024",
+      "certificate_number": "137852022",
+      "amount_available": 3902.06,
+      "previous_owner": "NORA C ALGARIN/JC INVESTMENTS INC",
+      "property_id": "302828000000032040"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01548-2024",
+      "certificate_number": "137862022",
+      "amount_available": 6129.53,
+      "previous_owner": "MARIA M ORTIZ/ANGEL L RESTO CRUZ",
+      "property_id": "302828000000032050"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01549-2024",
+      "certificate_number": "146442022",
+      "amount_available": 5137.89,
+      "previous_owner": "LINDA DIANE SMITH INDIV RETIREMENT ACCT",
+      "property_id": "182929000000042040"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01550-2024",
+      "certificate_number": "147032022",
+      "amount_available": 4450.26,
+      "previous_owner": "GEORGE THOMAS BURRIS",
+      "property_id": "013029000000044120"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01553-2024",
+      "certificate_number": "147222022",
+      "amount_available": 5858.01,
+      "previous_owner": "CHRISTOPHER ALDEN COMBS",
+      "property_id": "023029000000043020"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01555-2024",
+      "certificate_number": "147242022",
+      "amount_available": 1435.13,
+      "previous_owner": "RALPH F BEHNER/LOIS H BEHNER AKA LOIS F BEHNER",
+      "property_id": "023029000000043060"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01556-2024",
+      "certificate_number": "147252022",
+      "amount_available": 1336.62,
+      "previous_owner": "RALPH F BEHNER/LOIS F BEHNER",
+      "property_id": "023029000000043100"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01557-2024",
+      "certificate_number": "169642022",
+      "amount_available": 639.86,
+      "previous_owner": "FRANK N SIPES/GORDON L SIPES/BARBARA S YOUNG/FRANK N SIPES/GORDON L SIPES/BARBARA S YOUNG",
+      "property_id": "173131000000024090"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01559-2024",
+      "certificate_number": "169802022",
+      "amount_available": 2655.98,
+      "previous_owner": "SANDRA K LEWELLEN/EDWARD L LEWELLEN",
+      "property_id": "173131000000042120"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01560-2024",
+      "certificate_number": "169832022",
+      "amount_available": 519.18,
+      "previous_owner": "ABDULAZIZ M A M A ALRAMDHAN/HASAN M H A Z ALQALLAF/MOHAMMED M H G H ASERI/CASSIDY AMBER KLIER",
+      "property_id": "173131000000043120"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01562-2024",
+      "certificate_number": "170122022",
+      "amount_available": 2596.02,
+      "previous_owner": "WESLEY J WEIR/ANNE E WEIR/JOHN O ELLIS JR/ELIZABETH A ELLIS",
+      "property_id": "193131000000012130"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01563-2024",
+      "certificate_number": "170162022",
+      "amount_available": 692.31,
+      "previous_owner": "HARRY R ROUSH",
+      "property_id": "193131000000014060"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01564-2024",
+      "certificate_number": "170212022",
+      "amount_available": 739.92,
+      "previous_owner": "EVELYN M SCHRADER",
+      "property_id": "193131000000022040"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01565-2024",
+      "certificate_number": "170362022",
+      "amount_available": 547.65,
+      "previous_owner": "ANTHONY P BRIDWELL/RONALD WILLIAMS/J B WILLIAMS/HAL BRIDWELL/C H QUAM",
+      "property_id": "193131000000034180"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01566-2024",
+      "certificate_number": "170402022",
+      "amount_available": 582.78,
+      "previous_owner": "DANIEL MITCHELL/JARED THOMPSON/DUSTIN T WEBER/RALPH LEIGHTON",
+      "property_id": "193131000000042230"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01568-2024",
+      "certificate_number": "170452022",
+      "amount_available": 2572.4,
+      "previous_owner": "BRUCE T AUSTIN/MARGARET AUSTIN",
+      "property_id": "203131000000021110"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01569-2024",
+      "certificate_number": "170712022",
+      "amount_available": 2981.58,
+      "previous_owner": "BILLY SWINDLE",
+      "property_id": "213131000000011160"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01570-2024",
+      "certificate_number": "170772022",
+      "amount_available": 308.1,
+      "previous_owner": "MATTHEW SILVERBERG/SARAH SILVERBERG/EDDIE STROUD/TIMOTHY J HOFER/WALTER M GRANT",
+      "property_id": "213131000000013130"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01571-2024",
+      "certificate_number": "170922022",
+      "amount_available": 833.6,
+      "previous_owner": "JOSEPH P LEGENDRE/ANNETTE R LEGENDRE",
+      "property_id": "213131000000034010"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01572-2024",
+      "certificate_number": "171052022",
+      "amount_available": 2656.39,
+      "previous_owner": "JOHN KINNEY/BERNADETTE KINNEY",
+      "property_id": "213131000000043130"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01574-2024",
+      "certificate_number": "171562022",
+      "amount_available": 1002.14,
+      "previous_owner": "PATRICIA A COLSTON/ROBERT MAE MONROE/BETTY L TURNBULL",
+      "property_id": "263131000000033120"
+    },
+    {
+      "sale_date": "12/19/2024",
+      "tax_deed_number": "01575-2024",
+      "certificate_number": "171582022",
+      "amount_available": 1002.14,
+      "previous_owner": "FRANK A CAMMARATA/ANN M CAMMARATA/MARIA P CAMMARATA",
+      "property_id": "263131000000033230"
+    },
+    {
+      "sale_date": "01/09/2025",
+      "tax_deed_number": "01499-2024",
+      "certificate_number": "1272022",
+      "amount_available": 889.29,
+      "previous_owner": "IVETTE PACHECO CINTRON",
+      "property_id": "152622000000044130"
+    },
+    {
+      "sale_date": "01/09/2025",
+      "tax_deed_number": "01521-2024",
+      "certificate_number": "69852022",
+      "amount_available": 21511.31,
+      "previous_owner": "JAMES BESTER",
+      "property_id": "053025367000002120"
+    },
+    {
+      "sale_date": "01/09/2025",
+      "tax_deed_number": "01544-2024",
+      "certificate_number": "127492022",
+      "amount_available": 1905.23,
+      "previous_owner": "WILLIE J MILEY",
+      "property_id": "283127000000033120"
+    },
+    {
+      "sale_date": "",
+      "tax_deed_number": "",
+      "certificate_number": "",
+      "amount_available": 0.0,
+      "previous_owner": "",
+      "property_id": ""
+    }
+  ]
+}

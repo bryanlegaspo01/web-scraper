@@ -1,0 +1,21 @@
+site:
+  name: True People Search (Decodo Test)
+  url: https://www.truepeoplesearch.com/results?name=Smith&citystatezip=Miami%2C+FL
+  
+browser:
+  engine: playwright
+  browser: chromium
+  headless: false
+  slow_mo: 1000  # Slow down to see what's happening
+  timeout: 30
+
+proxy:
+  provider: decodo
+  host: us.decodo.com
+  port: 10001
+  username: ${DECODO_USERNAME}
+  password: ${DECODO_PASSWORD}
+
+output:
+  data_dir: data/enrichment/decodo_test
+  log_dir: logs/enrichment/decodo_test

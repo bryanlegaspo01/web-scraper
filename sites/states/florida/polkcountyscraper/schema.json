@@ -1,0 +1,48 @@
+{
+    "type": "object",
+    "properties": {
+        "items": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "sale_date": {
+                        "type": "string",
+                        "description": "Date of the tax deed sale"
+                    },
+                    "tax_deed_number": {
+                        "type": "string",
+                        "description": "Unique identifier for the tax deed"
+                    },
+                    "certificate_number": {
+                        "type": "string",
+                        "description": "Tax certificate number"
+                    },
+                    "amount_available": {
+                        "type": "number",
+                        "description": "Surplus funds amount"
+                    },
+                    "previous_owner": {
+                        "type": "string",
+                        "description": "Name of the former property owner"
+                    },
+                    "property_id": {
+                        "type": "string",
+                        "description": "Parcel identification number"
+                    }
+                },
+                "required": [
+                    "sale_date",
+                    "tax_deed_number",
+                    "certificate_number",
+                    "amount_available",
+                    "previous_owner",
+                    "property_id"
+                ]
+            }
+        }
+    },
+    "required": [
+        "items"
+    ]
+}

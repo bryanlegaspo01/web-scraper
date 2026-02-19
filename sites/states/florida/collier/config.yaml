@@ -1,0 +1,10 @@
+site:
+  name: Collier County
+  state: florida
+  county: collier
+  url: https://app.collierclerk.com/LFOfficialRecords/edoc/6476/Tax%20Deed%20Sales%20Excess%20Proceeds%20List.pdf?dbid=0&repo=OFFICIALRECORDSPROD
+  enabled: true
+
+output:
+  data_dir: data/florida/collier
+  log_dir: logs/florida/collier
