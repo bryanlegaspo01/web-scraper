@@ -39,7 +39,7 @@ async def create_scrape_job(
     job = job_store.create_job(
         state=state,
         county=county,
-        webhook_url=request.webhook_url
+        webhook_url=str(request.webhook_url) if request.webhook_url else None
     )
     
     logger.info(f"Job {job.id} created and queued")
