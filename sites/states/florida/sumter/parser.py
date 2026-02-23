@@ -56,33 +56,29 @@ class SumterParser:
 
                             # Full record with parcel
                             if parcel_cell:
-                                current_record = {
-                                    "property_owner_and_address": first_cell,
-                                    "parcel_number": parcel_cell,
-                                    "application_number": row[1] if len(row) > 1 else None,
-                                    "sale_date": row[2] if len(row) > 2 else None,
-                                    "amount_of_surplus": row[3] if len(row) > 3 else None,
-                                    "application_date": row[5] if len(row) > 5 else None,
-                                    "claims": row[6] if len(row) > 6 else "",
-                                    "source_url": source_url,
-                                    "scraped_at": datetime.utcnow().isoformat()
-                                }
-                                rows.append(current_record)
-
-                            # New owner line (no parcel yet)
-                            elif first_cell and self.is_new_owner_line(first_cell):
-                                current_record = {
-                                    "property_owner_and_address": first_cell,
-                                    "parcel_number": None,
-                                    "application_number": None,
-                                    "sale_date": None,
-                                    "amount_of_surplus": None,
-                                    "application_date": None,
-                                    "claims": "",
-                                    "source_url": source_url,
-                                    "scraped_at": datetime.utcnow().isoformat()
-                                }
-                                rows.append(current_record)
+                                # If we already started a record but it doesn't yet have a parcel,
+                                # update that existing record instead of creating a new one
+                                if current_record and not current_record.get("parcel_number"):
+                                    current_record["parcel_number"] = parcel_cell
+                                    current_record["application_number"] = row[1] if len(row) > 1 else None
+                                    current_record["sale_date"] = row[2] if len(row) > 2 else None
+                                    current_record["amount_of_surplus"] = row[3] if len(row) > 3 else None
+                                    current_record["application_date"] = row[5] if len(row) > 5 else None
+                                    current_record["claims"] = row[6] if len(row) > 6 else ""
+                                else:
+                                    # No usable current_record — create a fresh one
+                                    current_record = {
+                                        "property_owner_and_address": first_cell,
+                                        "parcel_number": parcel_cell,
+                                        "application_number": row[1] if len(row) > 1 else None,
+                                        "sale_date": row[2] if len(row) > 2 else None,
+                                        "amount_of_surplus": row[3] if len(row) > 3 else None,
+                                        "application_date": row[5] if len(row) > 5 else None,
+                                        "claims": row[6] if len(row) > 6 else "",
+                                        "source_url": source_url,
+                                        "scraped_at": datetime.utcnow().isoformat()
+                                    }
+                                    rows.append(current_record)
 
                             # Care-of line → append to owner info
                             elif current_record and self.is_care_of_line(first_cell):

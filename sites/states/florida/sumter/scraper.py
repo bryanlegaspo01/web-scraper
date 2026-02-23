@@ -6,7 +6,7 @@ from core.logger import get_logger
 from bs4 import BeautifulSoup
 import urllib.parse
 from pathlib import Path
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import sync_playwright, TimeoutError as PlaywrightTimeoutError
 from datetime import datetime
 import re
 import os
@@ -153,6 +153,7 @@ class SumterScraper:
                     surplus = float(str(surplus_raw).replace("$", "").replace(",", "").strip())
                 except (ValueError, AttributeError):
                     surplus = 0.0
+
                 try:
                     # Step 1: Go to homepage
                     page.goto("https://www.sumterpa.com/", wait_until="networkidle")
@@ -184,20 +185,38 @@ class SumterScraper:
                     try:
                         page.wait_for_selector("#ctlBodyPane_ctl07_ctl01_grdSales tbody tr", timeout=10000)
                         sale_price = self._match_sale_date(page, sale_date_pdf)
-                    except:
-                        sale_price = None
 
-                    if sale_price is not None:
+                        if sale_price is not None:
+                            record.update({
+                                "sale_price": sale_price,
+                                "amount_owed": sale_price - surplus,
+                                "status": "done"
+                            })
+                        else:
+                            record.update({
+                                "sale_price": None,
+                                "amount_owed": None,
+                                "status": "no_data"
+                            })
+
+                    except PlaywrightTimeoutError:
+                        logger.warning(f"Timeout loading sales table for parcel {parcel}")
                         record.update({
-                            "sale_price": sale_price,
-                            "amount_owed": sale_price - surplus,
-                            "status": "done"
+                            "sale_price": None,
+                            "amount_owed": None,
+                            "status": "failed"
                         })
-                    else:
-                        record.update({"sale_price": None, "amount_owed": None, "status": "no_data"})
+
+                    except Exception:
+                        logger.exception(f"Unexpected error parsing sales table for parcel {parcel}")
+                        record.update({
+                            "sale_price": None,
+                            "amount_owed": None,
+                            "status": "failed"
+                        })
 
                 except Exception:
-                    logger.exception(f"Failed parcel {parcel}")
+                    logger.exception(f"Failed parcel {parcel} at main scraping step")
                     record.update({"sale_price": None, "amount_owed": None, "status": "failed"})
 
                 saved_data.append(record)
