@@ -51,7 +51,11 @@ async def run_scraper(job_id: str, state: str, county: str):
             if job.webhook_url:
                 await send_webhook(job.webhook_url, job_id, "completed", result, None)
         else:
-            error = stderr.decode()
+            error = stderr.decode().strip()
+            # If stderr is empty, we grab the return code to see what happened
+            if not error:
+                error = f"Subprocess exited with code {process.returncode} but no stderr message."
+            
             job_store.fail_job(job_id, error)
             logger.error(f"Job {job_id} failed: {error}")
 

@@ -7,9 +7,10 @@ def run_site(site_path):
     """Run a specific site scraper
 
     Args:
-        site_path: e.g., 'california/los_angeles'
+        site_path: e.g., 'nevada/clark'
     """
-    module_path = f"sites.states.{site_path.replace('/', '.')}.run"
+    # Fix: Point directly to sites.{state}.{county}.run
+    module_path = f"sites.{site_path.replace('/', '.')}.run"
     try:
         module = importlib.import_module(module_path)
         module.main()
@@ -20,15 +21,16 @@ def run_site(site_path):
 
 def list_sites():
     """List all available sites"""
-    # Use absolute path relative to this file to allow running from any CWD
-    base_path = Path(__file__).resolve().parent.parent / "sites" / "states"
+    # Fix: Path is now projects_root/sites/
+    base_path = Path(__file__).resolve().parent.parent / "sites"
     if not base_path.exists():
         print("No sites found.")
         return
 
     print("Available sites:")
     for state in sorted(base_path.iterdir()):
-        if state.is_dir() and not state.name.startswith('__'):
+        # Ignore the core folder and hidden files
+        if state.is_dir() and not state.name.startswith('__') and state.name != "core":
             for county in sorted(state.iterdir()):
                 if county.is_dir() and not county.name.startswith('__'):
                     print(f"  {state.name}/{county.name}")
