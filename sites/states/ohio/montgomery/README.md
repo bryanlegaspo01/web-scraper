@@ -2,9 +2,6 @@
 
 Scrapes excess funds (surplus) case data from Montgomery County's court and parcel portals, then saves results as **JSON** and **CSV**.
 
-> **WARNING: All sites being used in this scraping tool have aggressive bot detection and IP blocking.**
-> Failing to follow these instructions carefully may result in your IP address being blocked from accessing the sites entirely.
-
 ---
 
 ## Requirements
@@ -24,54 +21,48 @@ pip install patchright
 patchright install msedge
 ```
 
+### VPN extension
+
+Make sure you have a VPN extension installed in your normal Edge browser. The scraper will launch Edge with your real profile so all your extensions are available.
+
 ---
 
 ## How to Run
 
-### Step 1 — Launch Edge with remote debugging
+### Step 1 — Close Edge and run the scraper
 
-Open a powershell terminal and run:
-
-```powershell
-& "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --remote-debugging-port=9222
-```
-
-This starts a persistent Edge session the scraper can attach to via CDP on `http://localhost:9222`.
-
-Make sure all other Edge browser are closed (you can double check in Task Manager)
-
----
-
-### Step 2 — Manually open both portals in that Edge window
-
-**Before opening the URLs**, make sure you have one of the following active in the Edge session:
-
-- **Decodo proxy extension** — install and enable it in Edge, then confirm it is connected before proceeding
-
-or
-
-- **VPN** — connect to a VPN at the system level before launching Edge in Step 1
-
-This is required because both portals detect and block automated traffic. Having a proxy or VPN active masks your real IP, and opening the pages avoids the initial bot-detection fingerprinting that would otherwise trigger a block.
-
-Once your proxy or VPN is active, navigate to both URLs manually in the Edge window — **one URL per tab**:
-
-| Portal        | URL                                                              |
-| ------------- | ---------------------------------------------------------------- |
-| Court Search  | https://pro.mcohio.org/                                          |
-| Parcel Search | https://www.mcrealestate.org/search/commonsearch.aspx?mode=parid |
-
-> The scraper will reuse whichever tabs are already open on these domains.
-
----
-
-### Step 3 — Run the scraper
+Make sure to close any open Edge windows first (the script will also force-kill Edge to release the profile lock).
 
 From the repo root, run:
 
 ```bash
 python sites/states/ohio/montgomery/run.py
 ```
+
+The script will automatically:
+
+1. Kill any running Edge instances
+2. Launch Edge with your real user profile and CDP remote debugging enabled
+3. Open both portal websites in separate tabs:
+   - **Court Search:** `https://pro.mcohio.org/`
+   - **Parcel Search:** `https://www.mcrealestate.org/search/commonsearch.aspx?mode=parid`
+
+### Step 2 — Enable your VPN
+
+After Edge opens, the script will pause with this message:
+
+```
+============================================================
+  Edge is open with your extensions (including VPN).
+  Please enable your VPN extension now.
+
+  When your VPN is connected, press ENTER to continue ...
+============================================================
+```
+
+Click your VPN extension in Edge, connect it, then go back to the terminal and press **Enter**.
+
+### Step 3 — Scraping runs automatically
 
 The scraper will:
 
@@ -85,9 +76,23 @@ The scraper will:
 
 ---
 
-## Output
+## Configuration
 
-Case Num | Parcel Id | Address | Old owner | Surplus funds | Sale amount |
+All settings are in `config.yaml`:
+
+| Setting                 | Description                                                                              |
+| ----------------------- | ---------------------------------------------------------------------------------------- |
+| `browser.cdp_url`       | CDP endpoint (default: `http://localhost:9222`)                                          |
+| `browser.edge_path`     | Path to `msedge.exe` (auto-detected for most installs)                                   |
+| `browser.user_data_dir` | Path to your Edge profile directory (default: `%LOCALAPPDATA%\Microsoft\Edge\User Data`) |
+| `browser.timeout`       | Page load timeout in seconds                                                             |
+| `pdf_url`               | URL of the Excess Funds PDF                                                              |
+| `court_search_url`      | Court portal URL                                                                         |
+| `parcel_search_url`     | Parcel search portal URL                                                                 |
+
+---
+
+## Output
 
 Results are saved to:
 
@@ -106,4 +111,4 @@ Output directories are created automatically if they don't exist.
 - The scraper uses randomized mouse movement and typing delays to behave like a human browser.
 - If you press `Ctrl+C`, any records collected so far are saved before exiting.
 - Already-completed cases (present in the output file) are skipped automatically on subsequent runs.
-- The `config.yaml` file controls the CDP endpoint, output paths, and timeout settings.
+- Edge is launched with your real profile, so all your extensions, cookies, and browsing history are available.

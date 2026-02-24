@@ -14,4 +14,6 @@ output:
 browser:
   timeout: 30
   wait_until: networkidle
-  cdp_url: "http://localhost:9222" # CDP endpoint of your running Edge
+  cdp_url: "http://localhost:9222"
+  edge_path: "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe"
+  user_data_dir: "C:\\Users\\jesso\\AppData\\Local\\Microsoft\\Edge\\User Data"

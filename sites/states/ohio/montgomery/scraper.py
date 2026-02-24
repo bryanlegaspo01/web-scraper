@@ -72,6 +72,26 @@ def _wait_for_content(page, selector: str, timeout: int = 30_000) -> bool:
         return False
 
 
+def _click_agree_button(page) -> bool:
+    """Try to click an 'I Agree' or 'Accept' button if present (cookie consent/disclaimer).
+    
+    Returns True if a button was found and clicked, False if no button was found.
+    """
+    from sites.states.ohio.montgomery.selectors import AGREE_BUTTON_SELECTORS
+    
+    for selector in AGREE_BUTTON_SELECTORS:
+        try:
+            locator = page.locator(selector)
+            if locator.count() > 0 and locator.first.is_visible():
+                print(f"[scraper]   -> Clicking agree button: {selector}")
+                _human_click(page, selector)
+                _jitter(0.5, 1.0)
+                return True
+        except Exception:
+            continue
+    return False
+
+
 def _normalize_parcel_number(parcel: str) -> str:
     # Ensure parcel number has correct spacing
     stripped = parcel.replace(" ", "")
@@ -216,6 +236,9 @@ class MontgomeryScraper(BaseScraper):
             page.goto(self.config["court_search_url"], wait_until="networkidle")
         _jitter(1.5, 3.0)
         _random_mouse_wander(page)
+
+        # 1b. Click "I Agree" button if disclaimer/cookie consent appears
+        _click_agree_button(page)
 
         # 2. Type case number
         print(f"[scraper]   -> Typing case number ...")

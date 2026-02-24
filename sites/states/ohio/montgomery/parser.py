@@ -9,7 +9,7 @@ from sites.states.ohio.montgomery.selectors import (
     COL_PLAINTIFF,
     COL_STATUS,
     RESULTS_ROWS,
-)
+)   
 
 _SALE_DATE_RE = re.compile(r"^\d{2}-[A-Z]{3}-\d{2,4}$", re.IGNORECASE)
 

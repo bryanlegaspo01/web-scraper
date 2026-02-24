@@ -41,17 +41,6 @@
     "latest_sale_date": "23-DEC-19",
     "latest_sale_price": "",
     "parcel_number": "M58003040004",
-    "scraped_at": "2026-02-20T12:18:13.764905+00:00"
-  },
-  {
-    "case_number": "2015 CV 00781",
-    "owner_name": "MARK M RUSSELL",
-    "address": "12023 HOLLY DRIVE, LAKEVIEW, OH 43331",
-    "mailing_address": "2240 RICHARD ST",
-    "surplus_fund_amount": "$6,792.97",
-    "latest_sale_date": "12-OCT-22",
-    "latest_sale_price": "",
-    "parcel_number": "R72141060031",
-    "scraped_at": "2026-02-20T12:18:13.764905+00:00"
+    "scraped_at": "2026-02-24T15:10:45.879502+00:00"
   }
 ]

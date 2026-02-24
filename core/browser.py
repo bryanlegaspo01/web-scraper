@@ -46,7 +46,7 @@ class PlaywrightElement:
 
     @property
     def text(self) -> str:
-        text = self._locator.inner_text() if self._locator else ""
+        text = self._locator.inner_text(timeout=0) if self._locator else ""
         return text.strip() if text else ""
 
     def get_attribute(self, name: str) -> str | None:
@@ -136,17 +136,14 @@ class PlaywrightDriver:
         return [PlaywrightElement(locator.nth(i)) for i in range(count)]
 
     def quit(self) -> None:
-        try:
-            if self._page:
-                self._page.close()
-            if self._context:
-                self._context.close()
-            if self._browser:
-                self._browser.close()
-        finally:
-            if self._pw:
-                self._pw.stop()
-            
+        if self._page:
+            self._page.close()
+        if self._context:
+            self._context.close()
+        if self._browser:
+            self._browser.close()
+        if self._pw:
+            self._pw.stop()
 
 
 def _to_playwright_selector(by: str, value: str) -> str:
