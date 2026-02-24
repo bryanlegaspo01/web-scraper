@@ -1,5 +1,6 @@
 import argparse
 import csv
+import os
 import random
 import sys
 import time
@@ -9,7 +10,7 @@ from typing import Dict, List, Optional, Set, Tuple
 from playwright.sync_api import sync_playwright
 
 try:
-    from config import BASE_URL, DEFAULT_TIMEOUT, EMAIL, LOGIN_URL, PASSWORD, SLOW_MO
+    from config import BASE_URL, DEFAULT_TIMEOUT, EMAIL, LOGIN_URL, OUTPUT_DIR, PASSWORD, SLOW_MO
 except ModuleNotFoundError:
     project_dir = Path(__file__).resolve().parent.parent
     if str(project_dir) not in sys.path:
@@ -19,11 +20,13 @@ except ModuleNotFoundError:
         DEFAULT_TIMEOUT,
         EMAIL,
         LOGIN_URL,
+        OUTPUT_DIR,
         PASSWORD,
         SLOW_MO,
     )
 
 OUTPUT_FILE = "mortgage_leads.csv"
+OUTPUT_PATH = os.path.join(OUTPUT_DIR, OUTPUT_FILE)
 
 CUSTOM_USER_AGENT = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
@@ -176,8 +179,9 @@ def save_to_csv(data: List[Dict]) -> None:
         print("[-] No matching mortgage counties found")
         return
 
+    os.makedirs(OUTPUT_DIR, exist_ok=True)
     fieldnames = ["State", "County", "Lead Count", "Lead Link"]
-    with open(OUTPUT_FILE, "w", newline="", encoding="utf-8") as csv_file:
+    with open(OUTPUT_PATH, "w", newline="", encoding="utf-8") as csv_file:
         writer = csv.DictWriter(csv_file, fieldnames=fieldnames)
         writer.writeheader()
         for item in data:
@@ -189,7 +193,7 @@ def save_to_csv(data: List[Dict]) -> None:
                     "Lead Link": item.get("lead_link", ""),
                 }
             )
-    print(f"[+] Saved: {OUTPUT_FILE}")
+    print(f"[+] Saved: {OUTPUT_PATH}")
 
 
 def main():

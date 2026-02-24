@@ -41,8 +41,8 @@ Useful options:
 - `--state ohio georgia` optional state filter
 - `--dry-run` build outputs only (skip dispatch)
 - `--headless` or `--no-headless`
-- `--output-dir output/custom`
-- `--storage-state output/excesselite_storage_state.json`
+- `--output-dir <repo-root>/output/custom`
+- `--storage-state <repo-root>/output/excesselite_storage_state.json`
 
 Example dry-run for one state:
 
@@ -52,13 +52,15 @@ python run.py --state ohio --dry-run --no-headless
 
 ## Middleware outputs
 
-By default, files are written under `output/`:
+By default, files are written under the repository root `output/` directory:
 
 - `excesselite_intersection_targets.csv` (final target list)
 - `excesselite_audit.csv` (flat audit by bucket)
 - `excesselite_audit.json` (full structured audit)
 - `excesselite_leads.csv` (lead-level rows with property and contact details)
 - `excesselite_storage_state.json` (session state cache, if enabled)
+
+Logs are written under the repository root `logs/` directory.
 
 `excesselite_leads.csv` includes:
 

@@ -16,16 +16,16 @@ from urllib.parse import unquote, urljoin
 from playwright.sync_api import sync_playwright
 
 try:
-    from config import BASE_URL, DEFAULT_TIMEOUT, EMAIL, LOGIN_URL, PASSWORD, SLOW_MO
+    from config import BASE_URL, DEFAULT_TIMEOUT, EMAIL, LOGIN_URL, LOGS_DIR, OUTPUT_DIR, PASSWORD, SLOW_MO
 except ModuleNotFoundError:
     project_dir = Path(__file__).resolve().parent.parent
     if str(project_dir) not in sys.path:
         sys.path.append(str(project_dir))
-    from config import BASE_URL, DEFAULT_TIMEOUT, EMAIL, LOGIN_URL, PASSWORD, SLOW_MO
+    from config import BASE_URL, DEFAULT_TIMEOUT, EMAIL, LOGIN_URL, LOGS_DIR, OUTPUT_DIR, PASSWORD, SLOW_MO
 from scrapers.mortgageLeadScraper import collect_mortgage_records
 from scrapers.taxdatascraper import collect_tax_records
 
-DEFAULT_OUTPUT_DIR = "output"
+DEFAULT_OUTPUT_DIR = OUTPUT_DIR
 DEFAULT_STORAGE_STATE = os.path.join(DEFAULT_OUTPUT_DIR, "excesselite_storage_state.json")
 TARGETS_CSV = "excesselite_intersection_targets.csv"
 AUDIT_JSON = "excesselite_audit.json"
@@ -558,9 +558,9 @@ class ExcessEliteMiddlewareScraper:
         self.output_dir = output_dir
         self.storage_state_path = storage_state_path
         self.save_storage_state = save_storage_state
-        os.makedirs("logs", exist_ok=True)
+        os.makedirs(LOGS_DIR, exist_ok=True)
         logging.basicConfig(
-            filename="logs/excesselite_middleware.log",
+            filename=os.path.join(LOGS_DIR, "excesselite_middleware.log"),
             level=logging.INFO,
             format="%(asctime)s | %(levelname)s | %(message)s",
         )

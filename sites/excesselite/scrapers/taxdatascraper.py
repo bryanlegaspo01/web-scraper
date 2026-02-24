@@ -15,6 +15,7 @@ try:
         DEFAULT_TIMEOUT,
         EMAIL,
         LOGIN_URL,
+        LOGS_DIR,
         NATION_REPORTS_URL,
         OUTPUT_DIR,
         OUTPUT_FILE,
@@ -30,6 +31,7 @@ except ModuleNotFoundError:
         DEFAULT_TIMEOUT,
         EMAIL,
         LOGIN_URL,
+        LOGS_DIR,
         NATION_REPORTS_URL,
         OUTPUT_DIR,
         OUTPUT_FILE,
@@ -163,9 +165,9 @@ class ExcessEliteScraper:
         self.load_existing_results()
 
     def setup_logging(self) -> None:
-        os.makedirs("logs", exist_ok=True)
+        os.makedirs(LOGS_DIR, exist_ok=True)
         logging.basicConfig(
-            filename="logs/scraper.log",
+            filename=os.path.join(LOGS_DIR, "scraper.log"),
             level=logging.INFO,
             format="%(asctime)s | %(levelname)s | %(message)s",
         )

@@ -1,6 +1,7 @@
 # config.py
 
 import os
+from pathlib import Path
 from dotenv import load_dotenv
 
 load_dotenv()
@@ -13,7 +14,9 @@ NATION_REPORTS_URL = f"{BASE_URL}/nation-listing"
 EMAIL = os.getenv("SCRAPER_EMAIL")
 PASSWORD = os.getenv("SCRAPER_PASSWORD")
 
-OUTPUT_DIR = "output"
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+OUTPUT_DIR = str(PROJECT_ROOT / "output")
+LOGS_DIR = str(PROJECT_ROOT / "logs")
 OUTPUT_FILE = "nation_reports.csv"
 
 # Longer timeout for heavy pages (60 seconds)
