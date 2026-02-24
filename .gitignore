@@ -17,6 +17,7 @@ output/*
 # Legacy scraper artifacts (old folder layout)
 sites/excesselite/logs/*
 sites/excesselite/output/*
+sites/excesselite/session_profile/*
 
 # IDE
 .vscode/
