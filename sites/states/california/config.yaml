@@ -1,6 +1,0 @@
-# California state-level defaults
-state: california
-timezone: America/Los_Angeles
-defaults:
-  retry_attempts: 3
-  timeout: 30
