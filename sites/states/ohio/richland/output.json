@@ -1,0 +1,4677 @@
+{
+  "county": "richland",
+  "state": "ohio",
+  "source": "qPublic - Richland County",
+  "scraped_at": "2026-02-11T00:48:17.414644",
+  "record_count": 666,
+  "items": [
+    {
+      "parcel_id": "0589320901001",
+      "address": "BRUSHWOOD DR, MANSFIELD 44907",
+      "sale_date": "1/30/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0589320901000",
+      "address": "221 BRUSHWOOD DR, MANSFIELD 44907",
+      "sale_date": "1/30/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007409000",
+      "address": "SIXTH AVE, MANSFIELD 44905",
+      "sale_date": "1/30/2026",
+      "sale_price": "$204,000",
+      "parcel_class": "COMMERCIAL"
+    },
+    {
+      "parcel_id": "0270717211000",
+      "address": "650 BRAE BURN RD, MANSFIELD 44907",
+      "sale_date": "1/30/2026",
+      "sale_price": "$245,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270303812000",
+      "address": "W FOURTH ST, MANSFIELD 44903",
+      "sale_date": "1/30/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270301307000",
+      "address": "N BENTON ST, MANSFIELD 44903",
+      "sale_date": "1/30/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270106701000",
+      "address": "35 BALDWIN AVE, MANSFIELD 44906",
+      "sale_date": "1/30/2026",
+      "sale_price": "$0",
+      "parcel_class": "COMMERCIAL"
+    },
+    {
+      "parcel_id": "0270103303000",
+      "address": "211 GLESSNER AVE, MANSFIELD 44903",
+      "sale_date": "1/30/2026",
+      "sale_price": "$0",
+      "parcel_class": "COMMERCIAL"
+    },
+    {
+      "parcel_id": "0211703111063",
+      "address": "686 CEDAR RIDGE PL, MANSFIELD 44903",
+      "sale_date": "1/30/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0153511006024",
+      "address": "319 W DURBIN CIR, BELLVILLE 44813",
+      "sale_date": "1/30/2026",
+      "sale_price": "$259,900",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0114013417000",
+      "address": "487 STATE ROUTE 96, SHILOH 44878",
+      "sale_date": "1/30/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0052123309000",
+      "address": "REYNOLDS RD, GREENWICH 44837",
+      "sale_date": "1/30/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0052123308000",
+      "address": "809 REYNOLDS RD",
+      "sale_date": "1/30/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0501309401000",
+      "address": "26 E MORGAN ST, BUTLER 44822",
+      "sale_date": "1/29/2026",
+      "sale_price": "$35,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007408000",
+      "address": "419 SIXTH AVE, MANSFIELD 44905",
+      "sale_date": "1/29/2026",
+      "sale_price": "$204,000",
+      "parcel_class": "COMMERCIAL"
+    },
+    {
+      "parcel_id": "0270707017000",
+      "address": "1195 BURKWOOD RD",
+      "sale_date": "1/29/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270411301000",
+      "address": "1247 CALDWELL AVE, MANSFIELD 44905",
+      "sale_date": "1/29/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270411218000",
+      "address": "1251 CALDWELL ST, MANSFIELD 44906",
+      "sale_date": "1/29/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270405203000",
+      "address": "594 WARREN RD, MANSFIELD 44906",
+      "sale_date": "1/29/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270403905000",
+      "address": "107 HARKER ST, MANSFIELD 44903",
+      "sale_date": "1/29/20261/29/2026",
+      "sale_price": "$0$0",
+      "parcel_class": "RESIDENTIALRESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270400805000",
+      "address": "522 SPRINGMILL ST, MANSFIELD 44903",
+      "sale_date": "1/29/2026",
+      "sale_price": "$5,000",
+      "parcel_class": "COMMERCIAL"
+    },
+    {
+      "parcel_id": "0250921416000",
+      "address": "PARRY AVE",
+      "sale_date": "1/29/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0250921414000",
+      "address": "1035 CITY VIEW DR",
+      "sale_date": "1/29/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0211714917000",
+      "address": "2049 FLEMING FALLS RD, MANSFIELD 44903",
+      "sale_date": "1/29/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0211708812000",
+      "address": "1978 OUTER DR, MANSFIELD 44905",
+      "sale_date": "1/29/2026",
+      "sale_price": "$65,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0181414815000",
+      "address": "3194 RIDER RD, LUCAS 44843",
+      "sale_date": "1/29/2026",
+      "sale_price": "$0",
+      "parcel_class": "AGRICULTURAL"
+    },
+    {
+      "parcel_id": "0181411105000",
+      "address": "4620 GLADDEN RD, LUCAS 44843",
+      "sale_date": "1/29/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0181411103001",
+      "address": "RIDER RD, LUCAS 44843",
+      "sale_date": "1/29/2026",
+      "sale_price": "$0",
+      "parcel_class": "AGRICULTURAL"
+    },
+    {
+      "parcel_id": "0181410801000",
+      "address": "4749 STATE ROUTE 39, PERRYSVILLE 44864",
+      "sale_date": "1/29/2026",
+      "sale_price": "$0",
+      "parcel_class": "AGRICULTURAL"
+    },
+    {
+      "parcel_id": "0014215906000",
+      "address": "5740 REYNOLDS RD, SHILOH 44878",
+      "sale_date": "1/29/2026",
+      "sale_price": "$240,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0014215905002",
+      "address": "REYNOLDS RD, SHILOH 44878",
+      "sale_date": "1/29/2026",
+      "sale_price": "$240,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0579423106000",
+      "address": "1233 SPRINGBROOK DR, MANSFIELD 44906",
+      "sale_date": "1/28/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0472606101000",
+      "address": "3265 TEXTER RD, MANSFIELD 44904",
+      "sale_date": "1/28/2026",
+      "sale_price": "$383,500",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0444700210000",
+      "address": "5312 CHAMPION RD, SHELBY 44875",
+      "sale_date": "1/28/2026",
+      "sale_price": "$128,750",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0372810711000",
+      "address": "401 MARCUS ST, MANSFIELD 44903",
+      "sale_date": "1/28/2026",
+      "sale_price": "$215,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0325311411003",
+      "address": "HAZEL BRUSH RD",
+      "sale_date": "1/28/2026",
+      "sale_price": "$0",
+      "parcel_class": "AGRICULTURAL"
+    },
+    {
+      "parcel_id": "0325311411002",
+      "address": "HAZEL BRUSH RD",
+      "sale_date": "1/28/2026",
+      "sale_price": "$0",
+      "parcel_class": "AGRICULTURAL"
+    },
+    {
+      "parcel_id": "0325311411001",
+      "address": "HAZEL BRUSH RD",
+      "sale_date": "1/28/2026",
+      "sale_price": "$0",
+      "parcel_class": "AGRICULTURAL"
+    },
+    {
+      "parcel_id": "0325311411000",
+      "address": "4625 HAZELBRUSH RD, SHELBY 44875",
+      "sale_date": "1/28/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0325311410000",
+      "address": "4646 HAZEL BRUSH RD",
+      "sale_date": "1/28/2026",
+      "sale_price": "$0",
+      "parcel_class": "AGRICULTURAL"
+    },
+    {
+      "parcel_id": "0270705013000",
+      "address": "485 E TOWNVIEW CIR, MANSFIELD 44907",
+      "sale_date": "1/28/2026",
+      "sale_price": "$90,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270502505000",
+      "address": "311 AUBURN ST",
+      "sale_date": "1/28/2026",
+      "sale_price": "$85,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270202504000",
+      "address": "175 BENNET ST, MANSFIELD 44903",
+      "sale_date": "1/28/2026",
+      "sale_price": "$119,900",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0250915318000",
+      "address": "1097 DELWOOD RD",
+      "sale_date": "1/28/2026",
+      "sale_price": "$235,900",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0211715610000",
+      "address": "1907 WINDSOR RD, MANSFIELD 44905",
+      "sale_date": "1/28/2026",
+      "sale_price": "$175,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0153510716000",
+      "address": "47 CHURCH ST, BELLVILLE 44813",
+      "sale_date": "1/28/20261/28/2026",
+      "sale_price": "$0$0",
+      "parcel_class": "RESIDENTIALRESIDENTIAL"
+    },
+    {
+      "parcel_id": "0533713416000",
+      "address": "775 WALNUT DR S, MANSFIELD 44907",
+      "sale_date": "1/27/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0472607711000",
+      "address": "1514 WITTMER RD, MANSFIELD 44903",
+      "sale_date": "1/27/2026",
+      "sale_price": "$240,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0460815705000",
+      "address": "325 MARTIN DR, SHELBY 44875",
+      "sale_date": "1/27/2026",
+      "sale_price": "$450,000",
+      "parcel_class": "COMMERCIAL"
+    },
+    {
+      "parcel_id": "0460812314000",
+      "address": "25 SECOND ST, SHELBY 44875",
+      "sale_date": "1/27/2026",
+      "sale_price": "$79,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0460803117000",
+      "address": "59 1/2 GAMBLE ST S, SHELBY 44875",
+      "sale_date": "1/27/2026",
+      "sale_price": "$70,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0460802509001",
+      "address": "MARTIN DR, SHELBY 44875",
+      "sale_date": "1/27/2026",
+      "sale_price": "$450,000",
+      "parcel_class": "COMMERCIAL"
+    },
+    {
+      "parcel_id": "0386022815000",
+      "address": "HILLTOP RD, ONTARIO 44906",
+      "sale_date": "1/27/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0386022814000",
+      "address": "HILLTOP RD, ONTARIO 44906",
+      "sale_date": "1/27/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0386017210047",
+      "address": "BROOKSTONE CT, ONTARIO 44903",
+      "sale_date": "1/27/2026",
+      "sale_price": "$710,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0386017210025",
+      "address": "3436 RIDGESTONE CT, ONTARIO 44906",
+      "sale_date": "1/27/2026",
+      "sale_price": "$710,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0372803908006",
+      "address": "SHERMAN RD, MANSFIELD 44903",
+      "sale_date": "1/27/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0372803908003",
+      "address": "SHERMAN RD, MANSFIELD 44903",
+      "sale_date": "1/27/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0372803908002",
+      "address": "3380 SHERMAN RD, MANSFIELD 44903",
+      "sale_date": "1/27/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270716309000",
+      "address": "463 CRESCENT RD, MANSFIELD 44907",
+      "sale_date": "1/27/20261/27/2026",
+      "sale_price": "$0$126,000",
+      "parcel_class": "RESIDENTIALRESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270610404000",
+      "address": "451 HAMMOND AVE, MANSFIELD 44906",
+      "sale_date": "1/27/2026",
+      "sale_price": "$60,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270602407000",
+      "address": "260 DALE AVE, MANSFIELD 44902",
+      "sale_date": "1/27/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "02704Q2509",
+      "address": "1279 WINNERS CIR S, MANSFIELD 44906",
+      "sale_date": "1/27/2026",
+      "sale_price": "$9,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270426216000",
+      "address": "DOROTHY DR, MANSFIELD 44903",
+      "sale_date": "1/27/2026",
+      "sale_price": "$9,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270300710000",
+      "address": "W THIRD ST, MANSFIELD 44903",
+      "sale_date": "1/27/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270206603000",
+      "address": "1428 HARDING AVE, MANSFIELD 44906",
+      "sale_date": "1/27/2026",
+      "sale_price": "$165,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0250902106000",
+      "address": "814 N STEWART RD, MANSFIELD 44907",
+      "sale_date": "1/27/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0211717324006",
+      "address": "590 INWOOD DR, MANSFIELD 44903",
+      "sale_date": "1/27/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0114013713000",
+      "address": "155 BRICKER RD",
+      "sale_date": "1/27/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0114012606000",
+      "address": "3355 ERNSBERGER RD, MANSFIELD 44903",
+      "sale_date": "1/27/2026",
+      "sale_price": "$202,950",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270417902000",
+      "address": "ARMSTRONG ST, MANSFIELD 44906",
+      "sale_date": "1/26/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270417901000",
+      "address": "721 ARMSTRONG ST, MANSFIELD 44906",
+      "sale_date": "1/26/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0569219011016",
+      "address": "893 GREENFIELD DR, MANSFIELD 44904",
+      "sale_date": "1/23/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0569217101000",
+      "address": "1914 SANDY CT, MANSFIELD 44904",
+      "sale_date": "1/23/2026",
+      "sale_price": "$265,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0569214512000",
+      "address": "1643 HELENA DR",
+      "sale_date": "1/23/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0533702818000",
+      "address": "1166 W HANLEY RD, MANSFIELD 44904",
+      "sale_date": "1/23/2026",
+      "sale_price": "$75,700",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0523601009000",
+      "address": "3467 POSSUM RUN RD, MANSFIELD 44903",
+      "sale_date": "1/23/2026",
+      "sale_price": "$161,900",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0512018901000",
+      "address": "STATE ROUTE 603, CRESTLINE 44827",
+      "sale_date": "1/23/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0512017304010",
+      "address": "STATE ROUTE 545",
+      "sale_date": "1/23/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0512017304007",
+      "address": "4244 STATE ROUTE 545",
+      "sale_date": "1/23/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0491203314002",
+      "address": "3300 BROKAW RD, BUTLER 44822",
+      "sale_date": "1/23/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0491201709000",
+      "address": "OAK RD",
+      "sale_date": "1/23/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0482715102000",
+      "address": "129 E MAIN ST, LEXINGTON 44904",
+      "sale_date": "1/23/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0482712405000",
+      "address": "135 E MAIN ST, LEXINGTON 44904",
+      "sale_date": "1/23/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0460811806000",
+      "address": "42 MARVIN AVE, SHELBY 44875",
+      "sale_date": "1/23/2026",
+      "sale_price": "$1",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0460803511000",
+      "address": "12 JENNINGS CT, SHELBY 44875",
+      "sale_date": "1/23/2026",
+      "sale_price": "$35,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0386019102000",
+      "address": "2221 VIVIAN DR, ONTARIO 44906",
+      "sale_date": "1/23/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289012301000",
+      "address": "560 PARK AVE EAST, MANSFIELD 44905",
+      "sale_date": "1/23/2026",
+      "sale_price": "$25,000",
+      "parcel_class": "COMMERCIAL"
+    },
+    {
+      "parcel_id": "0270611309000",
+      "address": "209 E SECOND ST, MANSFIELD 44902",
+      "sale_date": "1/23/2026",
+      "sale_price": "$60,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270409204000",
+      "address": "305 BULKLEY AVE, MANSFIELD 44903",
+      "sale_date": "1/23/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0250926413000",
+      "address": "1005 MARIANNA DR, MANSFIELD 44903",
+      "sale_date": "1/23/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0201616315000",
+      "address": "162 W MAIN ST, LUCAS 44843",
+      "sale_date": "1/23/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0181413818004",
+      "address": "LUCAS RD N, LUCAS 44843",
+      "sale_date": "1/23/2026",
+      "sale_price": "$0",
+      "parcel_class": "AGRICULTURAL"
+    },
+    {
+      "parcel_id": "0181413402000",
+      "address": "1643 LUCAS RD N, LUCAS 44843",
+      "sale_date": "1/23/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0181413401000",
+      "address": "LUCAS RD N., LUCAS 44843",
+      "sale_date": "1/23/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0163226612002",
+      "address": "2994 SPRINGMILL RD N, SHELBY 44875",
+      "sale_date": "1/23/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0153508515001",
+      "address": "41 CHURCH ST, BELLVILLE 44813",
+      "sale_date": "1/23/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0153506302004",
+      "address": "MILLS ST, BELLVILLE 44813",
+      "sale_date": "1/23/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0153506301006",
+      "address": "MAIN ST N, BELLVILLE 44813",
+      "sale_date": "1/23/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0153506215000",
+      "address": "55 CHURCH ST",
+      "sale_date": "1/23/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0143401505000",
+      "address": "BANGORVILLE EAST RD, BELLVILLE 44813",
+      "sale_date": "1/23/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0044619912000",
+      "address": "STATE ROUTE 603, SHILOH 44878",
+      "sale_date": "1/23/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0044619911000",
+      "address": "443 STATE ROUTE 603, SHILOH 44878",
+      "sale_date": "1/23/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0044619910000",
+      "address": "STATE ROUTE 603, SHILOH 44878",
+      "sale_date": "1/23/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0044619909000",
+      "address": "STATE ROUTE 603, SHILOH 44878",
+      "sale_date": "1/23/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0044619908000",
+      "address": "STATE ROUTE 603, SHILOH 44878",
+      "sale_date": "1/23/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0044619907000",
+      "address": "STATE ROUTE 603, SHILOH 44878",
+      "sale_date": "1/23/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0044619906000",
+      "address": "STATE ROUTE 603, SHILOH 44878",
+      "sale_date": "1/23/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0569215916000",
+      "address": "1993 RED OAK DR, MANSFIELD 44904",
+      "sale_date": "1/22/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0543819829000",
+      "address": "2700 TOUBY RD, MANSFIELD 44903",
+      "sale_date": "1/22/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0482710306000",
+      "address": "141 ESSEX RD, LEXINGTON 44904",
+      "sale_date": "1/22/2026",
+      "sale_price": "$219,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0472605311003",
+      "address": "2875 KINGS CORNERS RD E, LEXINGTON 44904",
+      "sale_date": "1/22/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0460818914000",
+      "address": "32 GROVE AVE",
+      "sale_date": "1/22/2026",
+      "sale_price": "$73,333",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0460813216001",
+      "address": "5 GROVE AVE, SHELBY 44875",
+      "sale_date": "1/22/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0372804312002",
+      "address": "3585 MILLSBORO RD W, MANSFIELD 44903",
+      "sale_date": "1/22/2026",
+      "sale_price": "$175,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0372802713000",
+      "address": "FLOWERS RD, MANSFIELD 44906",
+      "sale_date": "1/22/2026",
+      "sale_price": "$54,720",
+      "parcel_class": "AGRICULTURAL"
+    },
+    {
+      "parcel_id": "0345514104000",
+      "address": "7265 KUHN RD, SHELBY 44875",
+      "sale_date": "1/22/2026",
+      "sale_price": "$230,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0345513617000",
+      "address": "4473 DINNINGER RD, SHELBY 44875",
+      "sale_date": "1/22/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270209401000",
+      "address": "257 HARVARD AVE",
+      "sale_date": "1/22/2026",
+      "sale_price": "$190,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0261104104000",
+      "address": "928 SPRINGMILL RD, MANSFIELD 44905",
+      "sale_date": "1/22/2026",
+      "sale_price": "$160,000",
+      "parcel_class": "COMMERCIAL"
+    },
+    {
+      "parcel_id": "0261102403000",
+      "address": "630 FLEMING FALLS RD, MANSFIELD 44905",
+      "sale_date": "1/22/2026",
+      "sale_price": "$85,050",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0250917017000",
+      "address": "357 MELODY LN, MANSFIELD 44905",
+      "sale_date": "1/22/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0250907101000",
+      "address": "MELODY LN, MANSFIELD 44905",
+      "sale_date": "1/22/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0250905515001",
+      "address": "CAIRNS RD, MANSFIELD 44903",
+      "sale_date": "1/22/2026",
+      "sale_price": "$0",
+      "parcel_class": "COMMERCIAL"
+    },
+    {
+      "parcel_id": "0250900218000",
+      "address": "501 CAIRNS RD, MANSFIELD 44903",
+      "sale_date": "1/22/2026",
+      "sale_price": "$0",
+      "parcel_class": "COMMERCIAL"
+    },
+    {
+      "parcel_id": "0211701014000",
+      "address": "2139 STATE ROUTE 430, MANSFIELD 44903",
+      "sale_date": "1/22/2026",
+      "sale_price": "$140,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0143403015001",
+      "address": "978 POORMAN RD, BELLVILLE 44813",
+      "sale_date": "1/22/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0114014007005",
+      "address": "ROUSH RD, SHELBY 44875",
+      "sale_date": "1/22/2026",
+      "sale_price": "$200,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0114014007002",
+      "address": "1387 ROUSH RD, SHELBY 44875",
+      "sale_date": "1/22/2026",
+      "sale_price": "$200,000",
+      "parcel_class": "AGRICULTURAL"
+    },
+    {
+      "parcel_id": "0074906509003",
+      "address": "GUTHRIE RD",
+      "sale_date": "1/22/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0074906110000",
+      "address": "7304 GUTHRIE RD, SHILOH 44878",
+      "sale_date": "1/22/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0044619905000",
+      "address": "STATE ROUTE 603, SHILOH 44878",
+      "sale_date": "1/22/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0569218005000",
+      "address": "1740 EMERSON DR",
+      "sale_date": "1/21/2026",
+      "sale_price": "$165,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0533712706000",
+      "address": "561 CLIFFSIDE DR, MANSFIELD 44904",
+      "sale_date": "1/21/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0501308309000",
+      "address": "THIRD AVE, BUTLER 44822",
+      "sale_date": "1/21/2026",
+      "sale_price": "$140,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0501308308000",
+      "address": "29 THIRD AVE, BUTLER 44822",
+      "sale_date": "1/21/2026",
+      "sale_price": "$140,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0482712518262",
+      "address": "VALLEY HIGH RD, LEXINGTON 44904",
+      "sale_date": "1/21/2026",
+      "sale_price": "$479,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0472602809011",
+      "address": "3045 LAKEVIEW DR, LEXINGTON 44904",
+      "sale_date": "1/21/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0460822327003",
+      "address": "ELM ST, SHELBY 44875",
+      "sale_date": "1/21/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0386015505000",
+      "address": "1085 LEWIS RD, MANSFIELD 44903",
+      "sale_date": "1/21/2026",
+      "sale_price": "$299,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0345514502002",
+      "address": "7340 FENNER RD, SHELBY 44875",
+      "sale_date": "1/21/2026",
+      "sale_price": "$75,750",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0345514502000",
+      "address": "7320 FENNER RD, SHELBY 44875",
+      "sale_date": "1/21/2026",
+      "sale_price": "$75,750",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289005907000",
+      "address": "355 GREENLEE RD, MANSFIELD 44907",
+      "sale_date": "1/21/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289002018000",
+      "address": "350 DAVIDSON ST, MANSFIELD 44907",
+      "sale_date": "1/21/2026",
+      "sale_price": "$235,900",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270701217000",
+      "address": "400 LEXINGTON AVE, MANSFIELD 44907",
+      "sale_date": "1/21/2026",
+      "sale_price": "$0",
+      "parcel_class": "COMMERCIAL"
+    },
+    {
+      "parcel_id": "0270603015000",
+      "address": "352 REMY AVE, MANSFIELD 44902",
+      "sale_date": "1/21/2026",
+      "sale_price": "$7,500",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270500801000",
+      "address": "406 NEWMAN ST, MANSFIELD 44902",
+      "sale_date": "1/21/20261/21/2026",
+      "sale_price": "$0$0",
+      "parcel_class": "RESIDENTIALRESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270304102000",
+      "address": "646 PARK AVE WEST, MANSFIELD 44903",
+      "sale_date": "1/21/2026",
+      "sale_price": "$92,500",
+      "parcel_class": "COMMERCIAL"
+    },
+    {
+      "parcel_id": "0270207108000",
+      "address": "635 MANCHESTER RD, MANSFIELD 44903",
+      "sale_date": "1/21/2026",
+      "sale_price": "$207,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270207107000",
+      "address": "MANCHESTER RD, MANSFIELD 44903",
+      "sale_date": "1/21/2026",
+      "sale_price": "$207,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270203303002",
+      "address": "994 MILLSBORO RD, MANSFIELD 44906",
+      "sale_date": "1/21/20261/21/2026",
+      "sale_price": "$325,000$0",
+      "parcel_class": "RESIDENTIALRESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270203303001",
+      "address": "992 MILLSBORO RD",
+      "sale_date": "1/21/20261/21/2026",
+      "sale_price": "$0$0",
+      "parcel_class": "RESIDENTIALRESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270110111000",
+      "address": "186 S MULBERRY ST, MANSFIELD 44903",
+      "sale_date": "1/21/2026",
+      "sale_price": "$92,500",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270104511000",
+      "address": "297 VENNUM AVE, MANSFIELD 44903",
+      "sale_date": "1/21/2026",
+      "sale_price": "$50,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0261100407000",
+      "address": "1225 POTH RD, MANSFIELD 44906",
+      "sale_date": "1/21/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0250926606000",
+      "address": "1303 WOLFORD RD, MANSFIELD 44903",
+      "sale_date": "1/21/2026",
+      "sale_price": "$190,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0211701309000",
+      "address": "FLEMING FALLS RD, MANSFIELD 44903",
+      "sale_date": "1/21/2026",
+      "sale_price": "$175,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0211701115000",
+      "address": "2331 FLEMING FALLS RD, MANSFIELD 44903",
+      "sale_date": "1/21/2026",
+      "sale_price": "$175,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0181410904000",
+      "address": "2905 TUCKER RD, LUCAS 44843",
+      "sale_date": "1/21/2026",
+      "sale_price": "$450,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0163222617000",
+      "address": "STIVING RD, MANSFIELD 44903",
+      "sale_date": "1/21/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0143401617005",
+      "address": "4581 POSSUM RUN RD, BELLVILLE 44813",
+      "sale_date": "1/21/2026",
+      "sale_price": "$301,500",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0143400805002",
+      "address": "HONEYCREEK RD, BELLVILLE 44813",
+      "sale_date": "1/21/2026",
+      "sale_price": "$0",
+      "parcel_class": "EXEMPT"
+    },
+    {
+      "parcel_id": "0543816806000",
+      "address": "1569 WOODVILLE RD, MANSFIELD 44903",
+      "sale_date": "1/20/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0533713206000",
+      "address": "702 VICKSBURG DR, MANSFIELD 44904",
+      "sale_date": "1/20/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0482714018000",
+      "address": "183 HANOVER RD, LEXINGTON 44904",
+      "sale_date": "1/20/2026",
+      "sale_price": "$187,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0472603613000",
+      "address": "MAXWELL RD, LEXINGTON 44904",
+      "sale_date": "1/20/2026",
+      "sale_price": "$50,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0386031849122",
+      "address": "WOODLAND PARK DR, ONTARIO 44903",
+      "sale_date": "1/20/2026",
+      "sale_price": "$470,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0386031849100",
+      "address": "295 MEADOWLARK DR, ONTARIO 44903",
+      "sale_date": "1/20/2026",
+      "sale_price": "$470,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0386016610000",
+      "address": "W FOURTH ST, MANSFIELD 44906",
+      "sale_date": "1/20/20261/20/2026",
+      "sale_price": "$0$0",
+      "parcel_class": "COMMERCIALCOMMERCIAL"
+    },
+    {
+      "parcel_id": "0386016609000",
+      "address": "1699 W FOURTH ST, MANSFIELD 44906",
+      "sale_date": "1/20/20261/20/2026",
+      "sale_price": "$0$0",
+      "parcel_class": "COMMERCIALCOMMERCIAL"
+    },
+    {
+      "parcel_id": "0289001613000",
+      "address": "564 ORANGE ST, MANSFIELD 44905",
+      "sale_date": "1/20/2026",
+      "sale_price": "$42,180",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270718417000",
+      "address": "BERLIN CT, MANSFIELD 44907",
+      "sale_date": "1/20/2026",
+      "sale_price": "$599,000",
+      "parcel_class": "COMMERCIAL"
+    },
+    {
+      "parcel_id": "0270718416000",
+      "address": "BERLIN CT, MANSFIELD 44907",
+      "sale_date": "1/20/2026",
+      "sale_price": "$599,000",
+      "parcel_class": "COMMERCIAL"
+    },
+    {
+      "parcel_id": "0270718414000",
+      "address": "625 CLINE AVE, MANSFIELD 44903",
+      "sale_date": "1/20/2026",
+      "sale_price": "$599,000",
+      "parcel_class": "COMMERCIAL"
+    },
+    {
+      "parcel_id": "0270709712000",
+      "address": "441 OVERLOOK RD, MANSFIELD 44907",
+      "sale_date": "1/20/2026",
+      "sale_price": "$235,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0250926802000",
+      "address": "1535 ANGLEWOOD DR, MANSFIELD 44903",
+      "sale_date": "1/20/2026",
+      "sale_price": "$145,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0163224401000",
+      "address": "2709 SPRINGMILL RD, MANSFIELD 44903",
+      "sale_date": "1/20/2026",
+      "sale_price": "$379,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0143402709003",
+      "address": "RENIE RD, BELLVILLE 44813",
+      "sale_date": "1/20/2026",
+      "sale_price": "$50,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0014216706000",
+      "address": "18 STATE ROUTE 603, MANSFIELD 44903",
+      "sale_date": "1/20/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0543815602000",
+      "address": "GARVER RD, MANSFIELD 44903",
+      "sale_date": "1/16/2026",
+      "sale_price": "$945,000",
+      "parcel_class": "AGRICULTURAL"
+    },
+    {
+      "parcel_id": "0460820715000",
+      "address": "134 E MAIN ST, SHELBY 44875",
+      "sale_date": "1/16/2026",
+      "sale_price": "$75,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0460819307001",
+      "address": "E MAIN ST, SHELBY 44875",
+      "sale_date": "1/16/2026",
+      "sale_price": "$75,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0460811407000",
+      "address": "42 JEFFREY AVE, SHELBY 44875",
+      "sale_date": "1/16/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0386018416000",
+      "address": "SPRING VILLAGE LN, MANSFIELD 44906",
+      "sale_date": "1/16/2026",
+      "sale_price": "$47,500",
+      "parcel_class": "AGRICULTURAL"
+    },
+    {
+      "parcel_id": "0372806802000",
+      "address": "1750 STATE ROUTE 314 N, CRESTLINE 44827",
+      "sale_date": "1/16/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270411406000",
+      "address": "339 BUCKEYE AVE, MANSFIELD 44906",
+      "sale_date": "1/16/2026",
+      "sale_price": "$65,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0250923613000",
+      "address": "409 INDIANA AVE, MANSFIELD 44905",
+      "sale_date": "1/16/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0074907603000",
+      "address": "1953 STATE ROUTE 603, SHILOH 44878",
+      "sale_date": "1/16/2026",
+      "sale_price": "$320,000",
+      "parcel_class": "COMMERCIAL"
+    },
+    {
+      "parcel_id": "0074906607000",
+      "address": "1953 STATE ROUTE 603, SHILOH 44878",
+      "sale_date": "1/16/2026",
+      "sale_price": "$320,000",
+      "parcel_class": "COMMERCIAL"
+    },
+    {
+      "parcel_id": "0074906601002",
+      "address": "STATE ROUTE 603, SHILOH 44878",
+      "sale_date": "1/16/2026",
+      "sale_price": "$320,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0074906601001",
+      "address": "STATE ROUTE 603, SHILOH 44878",
+      "sale_date": "1/16/2026",
+      "sale_price": "$320,000",
+      "parcel_class": "COMMERCIAL"
+    },
+    {
+      "parcel_id": "0074906518001",
+      "address": "STATE ROUTE 603, SHILOH 44878",
+      "sale_date": "1/16/2026",
+      "sale_price": "$320,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0569223894053",
+      "address": "ROYAL OAK TR, MANSFIELD 44906",
+      "sale_date": "1/15/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0569223894041",
+      "address": "1480 ROYAL OAK TR, MANSFIELD 44906",
+      "sale_date": "1/15/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0543817807000",
+      "address": "YOHA DR, MANSFIELD 44905",
+      "sale_date": "1/15/2026",
+      "sale_price": "$18,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0533706205003",
+      "address": "W HANLEY RD, MANSFIELD 44904",
+      "sale_date": "1/15/2026",
+      "sale_price": "$0",
+      "parcel_class": "AGRICULTURAL"
+    },
+    {
+      "parcel_id": "0533706205002",
+      "address": "HANLEY RD W, MANSFIELD 44904",
+      "sale_date": "1/15/2026",
+      "sale_price": "$0",
+      "parcel_class": "AGRICULTURAL"
+    },
+    {
+      "parcel_id": "0533705115005",
+      "address": "W HANLEY RD, MANSFIELD 44904",
+      "sale_date": "1/15/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0533705115002",
+      "address": "HANLEY RD W, MANSFIELD 44904",
+      "sale_date": "1/15/2026",
+      "sale_price": "$0",
+      "parcel_class": "AGRICULTURAL"
+    },
+    {
+      "parcel_id": "0533705115001",
+      "address": "1141 W HANLEY RD, MANSFIELD 44904",
+      "sale_date": "1/15/2026",
+      "sale_price": "$0",
+      "parcel_class": "AGRICULTURAL"
+    },
+    {
+      "parcel_id": "0533703707000",
+      "address": "2990 POSSUM RUN RD, MANSFIELD 44903",
+      "sale_date": "1/15/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0533703012000",
+      "address": "1285 W HANLEY RD, LEXINGTON 44904",
+      "sale_date": "1/15/2026",
+      "sale_price": "$0",
+      "parcel_class": "AGRICULTURAL"
+    },
+    {
+      "parcel_id": "0472605512010",
+      "address": "GRAHAM RD, LEXINGTON 44904",
+      "sale_date": "1/15/2026",
+      "sale_price": "$0",
+      "parcel_class": "AGRICULTURAL"
+    },
+    {
+      "parcel_id": "0372804801003",
+      "address": "2715 MILLSBORO RD, MANSFIELD 44903",
+      "sale_date": "1/15/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0302402008002",
+      "address": "ALGIRE RD, BELLVILLE 44813",
+      "sale_date": "1/15/2026",
+      "sale_price": "$112,000",
+      "parcel_class": "AGRICULTURAL"
+    },
+    {
+      "parcel_id": "0289004006000",
+      "address": "1251 WOODVILLE RD, MANSFIELD 44907",
+      "sale_date": "1/15/2026",
+      "sale_price": "$55,100",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270511412000",
+      "address": "E FOURTH ST, MANSFIELD 44902",
+      "sale_date": "1/15/2026",
+      "sale_price": "$0",
+      "parcel_class": "COMMERCIAL"
+    },
+    {
+      "parcel_id": "0270511411000",
+      "address": "39 43 FOURTH ST E, MANSFIELD 44902",
+      "sale_date": "1/15/2026",
+      "sale_price": "$0",
+      "parcel_class": "COMMERCIAL"
+    },
+    {
+      "parcel_id": "0270420408000",
+      "address": "557 WOODLAND AVE, MANSFIELD 44903",
+      "sale_date": "1/15/2026",
+      "sale_price": "$101,031",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0143403518001",
+      "address": "644 ROSS RD, BELLVILLE 44813",
+      "sale_date": "1/15/2026",
+      "sale_price": "$562,200",
+      "parcel_class": "AGRICULTURAL"
+    },
+    {
+      "parcel_id": "0569216304077",
+      "address": "570 BENNINGTON DR, MANSFIELD 44904",
+      "sale_date": "1/14/2026",
+      "sale_price": "$490,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0569215417009",
+      "address": "TRIMBLE RD S, MANSFIELD 44906",
+      "sale_date": "1/14/2026",
+      "sale_price": "$100,900",
+      "parcel_class": "COMMERCIAL"
+    },
+    {
+      "parcel_id": "0533703003000",
+      "address": "2733 STAFFORD DR, MANSFIELD 44904",
+      "sale_date": "1/14/2026",
+      "sale_price": "$258,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0491203803000",
+      "address": "3225 STATE ROUTE 97, BUTLER 44822",
+      "sale_date": "1/14/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0491203802000",
+      "address": "STATE ROUTE 97, BUTLER 44822",
+      "sale_date": "1/14/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0491202911012",
+      "address": "BUNKER HILL RD",
+      "sale_date": "1/14/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0491202911008",
+      "address": "BUNKER HILL RD",
+      "sale_date": "1/14/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0491202513003",
+      "address": "6850 ARMSTRONG RD, BUTLER 44822",
+      "sale_date": "1/14/2026",
+      "sale_price": "$0",
+      "parcel_class": "AGRICULTURAL"
+    },
+    {
+      "parcel_id": "0482719047035",
+      "address": "28 ELMWOOD PL, LEXINGTON 44904",
+      "sale_date": "1/14/2026",
+      "sale_price": "$479,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0482710509000",
+      "address": "54 PEMBROKE BLVD, LEXINGTON 44904",
+      "sale_date": "1/14/2026",
+      "sale_price": "$260,950",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0472604811003",
+      "address": "3079 FOX RD, LEXINGTON 44904",
+      "sale_date": "1/14/2026",
+      "sale_price": "$424,900",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0460805515000",
+      "address": "14 WILSON AVE, SHELBY 44875",
+      "sale_date": "1/14/2026",
+      "sale_price": "$135,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0460801302000",
+      "address": "48 SMILEY AVE E, SHELBY 44875",
+      "sale_date": "1/14/2026",
+      "sale_price": "$155,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0386018004000",
+      "address": "PARK AVE WEST, ONTARIO 44906",
+      "sale_date": "1/14/2026",
+      "sale_price": "$232,500",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0386013902000",
+      "address": "2281 PARK AVE WEST, ONTARIO 44906",
+      "sale_date": "1/14/2026",
+      "sale_price": "$232,500",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0372808011000",
+      "address": "950 ECKSTEIN RD, CRESTLINE 44827",
+      "sale_date": "1/14/2026",
+      "sale_price": "$0",
+      "parcel_class": "AGRICULTURAL"
+    },
+    {
+      "parcel_id": "0372805010000",
+      "address": "652 MARION AVENUE RD, MANSFIELD 44903",
+      "sale_date": "1/14/2026",
+      "sale_price": "$110,495",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0372803014000",
+      "address": "2765 SPRINGMILL RD W, MANSFIELD 44903",
+      "sale_date": "1/14/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270420017000",
+      "address": "461 TRACY ST, MANSFIELD 44903",
+      "sale_date": "1/14/2026",
+      "sale_price": "$80,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270412908000",
+      "address": "HARMON AVE, MANSFIELD 44903",
+      "sale_date": "1/14/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270406212000",
+      "address": "272 W FIFTH ST, MANSFIELD 44903",
+      "sale_date": "1/14/2026",
+      "sale_price": "$135,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270400407000",
+      "address": "HARMON AVE, MANSFIELD 44903",
+      "sale_date": "1/14/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270400406000",
+      "address": "HARMON AVE, MANSFIELD 44907",
+      "sale_date": "1/14/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0250922805000",
+      "address": "PARRY AVE, MANSFIELD 44905",
+      "sale_date": "1/14/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0250921014000",
+      "address": "392 PARRY AVE, MANSFIELD 44905",
+      "sale_date": "1/14/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0250921013000",
+      "address": "PARRY AVE, MANSFIELD 44906",
+      "sale_date": "1/14/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0250915804000",
+      "address": "362 VERNON RD, MANSFIELD 44905",
+      "sale_date": "1/14/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0250903818000",
+      "address": "1298 ASHLAND RD, MANSFIELD 44905",
+      "sale_date": "1/14/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0250903608000",
+      "address": "912 N STEWART RD, MANSFIELD 44905",
+      "sale_date": "1/14/2026",
+      "sale_price": "$140,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0250903207000",
+      "address": "1304 ASHLAND RD, MANSFIELD 44905",
+      "sale_date": "1/14/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0211705409000",
+      "address": "3290 SHAD DR W, MANSFIELD 44905",
+      "sale_date": "1/14/2026",
+      "sale_price": "$420,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0211703811000",
+      "address": "448 WOODCREST DR, MANSFIELD 44905",
+      "sale_date": "1/14/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0181411313000",
+      "address": "STOUT RD, LUCAS 44843",
+      "sale_date": "1/14/2026",
+      "sale_price": "$0",
+      "parcel_class": "AGRICULTURAL"
+    },
+    {
+      "parcel_id": "0181411312000",
+      "address": "3392 STOUT RD, LUCAS 44843",
+      "sale_date": "1/14/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0163223512000",
+      "address": "3148 ROCK RD, SHELBY 44875",
+      "sale_date": "1/14/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0589320518171",
+      "address": "1687 NANTUCKET DR, LEXINGTON 44904",
+      "sale_date": "1/13/2026",
+      "sale_price": "$273,500",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0569219710000",
+      "address": "506 LOGAN RD",
+      "sale_date": "1/13/2026",
+      "sale_price": "$333,078",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0569216814000",
+      "address": "1947 1949 RICHWOOD DR, MANSFIELD 44904",
+      "sale_date": "1/13/2026",
+      "sale_price": "$234,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0543815518000",
+      "address": "1744 S MAIN ST, MANSFIELD 44907",
+      "sale_date": "1/13/2026",
+      "sale_price": "$93,000",
+      "parcel_class": "COMMERCIAL"
+    },
+    {
+      "parcel_id": "0501308113000",
+      "address": "137 UNION ST, BUTLER 44822",
+      "sale_date": "1/13/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0482712518231",
+      "address": "139 WOODSIDE CT, LEXINGTON 44904",
+      "sale_date": "1/13/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0460822194045",
+      "address": "23 RIVER BEND DR, SHELBY 44875",
+      "sale_date": "1/13/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0460803109000",
+      "address": "33 W GAYLORD AVE, SHELBY 44875",
+      "sale_date": "1/13/2026",
+      "sale_price": "$175,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0460800502000",
+      "address": "12 FRANKLIN AVE, SHELBY 44875",
+      "sale_date": "1/13/20261/13/2026",
+      "sale_price": "$0$154,500",
+      "parcel_class": "RESIDENTIALRESIDENTIAL"
+    },
+    {
+      "parcel_id": "0386022109000",
+      "address": "20 SUNSET RD, ONTARIO 44906",
+      "sale_date": "1/13/20261/6/2026",
+      "sale_price": "$0$219,000",
+      "parcel_class": "RESIDENTIALRESIDENTIAL"
+    },
+    {
+      "parcel_id": "0386021002000",
+      "address": "526 TANGLEWOOD DR N, MANSFIELD 44906",
+      "sale_date": "1/13/20261/13/2026",
+      "sale_price": "$0$172,000",
+      "parcel_class": "RESIDENTIALRESIDENTIAL"
+    },
+    {
+      "parcel_id": "0386019216000",
+      "address": "3646 MARY LOU LN, ONTARIO 44906",
+      "sale_date": "1/13/2026",
+      "sale_price": "$215,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0386017005154",
+      "address": "666 SCOTT DR, MANSFIELD 44906",
+      "sale_date": "1/13/2026",
+      "sale_price": "$188,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270717717000",
+      "address": "1009 WOODHILL RD, MANSFIELD 44907",
+      "sale_date": "1/13/2026",
+      "sale_price": "$227,500",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270704218000",
+      "address": "1021 BURKWOOD RD, MANSFIELD 44907",
+      "sale_date": "1/13/2026",
+      "sale_price": "$220,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270701010000",
+      "address": "1116 DEVONWOOD RD",
+      "sale_date": "1/13/2026",
+      "sale_price": "$150,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270425509000",
+      "address": "1075 NATIONAL PKWY, MANSFIELD 44906",
+      "sale_date": "1/13/2026",
+      "sale_price": "$600,000",
+      "parcel_class": "INDUSTRIAL"
+    },
+    {
+      "parcel_id": "0270208914000",
+      "address": "21 GLENWOOD BLVD, MANSFIELD 44906",
+      "sale_date": "1/13/2026",
+      "sale_price": "$102,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270208913000",
+      "address": "GLENWOOD BLVD, MANSFIELD 44906",
+      "sale_date": "1/13/2026",
+      "sale_price": "$102,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0250903907000",
+      "address": "NORTH ST, MANSFIELD 44905",
+      "sale_date": "1/13/2026",
+      "sale_price": "$10,500",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0178024033000",
+      "address": "3389 WAREHAM RD, SHELBY 44875",
+      "sale_date": "1/13/2026",
+      "sale_price": "$190,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0163228804000",
+      "address": "3484 STATE ROUTE 39, SHELBY 44875",
+      "sale_date": "1/13/2026",
+      "sale_price": "$25,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0153507217000",
+      "address": "MILL RD, BELLVILLE 44813",
+      "sale_date": "1/13/2026",
+      "sale_price": "$10,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0114011104004",
+      "address": "RICHLAND SHALE RD",
+      "sale_date": "1/13/2026",
+      "sale_price": "$150,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0114011104001",
+      "address": "RICHLAND SHALE RD",
+      "sale_date": "1/13/2026",
+      "sale_price": "$150,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0596221001032",
+      "address": "180 REAR LEXINGTON INDUSTRIAL RD, LEXINGTON 44904",
+      "sale_date": "1/12/2026",
+      "sale_price": "$1,135,000",
+      "parcel_class": "INDUSTRIAL"
+    },
+    {
+      "parcel_id": "0596221001030",
+      "address": "180 LEXINGTON INDUSTRIAL RD, LEXINGTON 44904",
+      "sale_date": "1/12/2026",
+      "sale_price": "$1,135,000",
+      "parcel_class": "INDUSTRIAL"
+    },
+    {
+      "parcel_id": "0512019611002",
+      "address": "STATE ROUTE 96, SHILOH 44878",
+      "sale_date": "1/12/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0512019504002",
+      "address": "1345 STATE ROUTE 96 E, SHILOH 44878",
+      "sale_date": "1/12/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0491203717000",
+      "address": "3061 BROKAW RD, BUTLER 44822",
+      "sale_date": "1/12/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0460822158000",
+      "address": "159 SECOND ST",
+      "sale_date": "1/12/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0460822149000",
+      "address": "SECOND ST, SHELBY 44875",
+      "sale_date": "1/12/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0460822147000",
+      "address": "SECOND ST, SHELBY 44875",
+      "sale_date": "1/12/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0460822146000",
+      "address": "161 SECOND ST",
+      "sale_date": "1/12/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0460822133000",
+      "address": "SECOND ST",
+      "sale_date": "1/12/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0460806313000",
+      "address": "32 SHARON ST, SHELBY 44875",
+      "sale_date": "1/12/2026",
+      "sale_price": "$123,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0386020506000",
+      "address": "PARK AVE WEST, ONTARIO 44906",
+      "sale_date": "1/12/2026",
+      "sale_price": "$0",
+      "parcel_class": "COMMERCIAL"
+    },
+    {
+      "parcel_id": "0386020505000",
+      "address": "LOCUST ST, ONTARIO 44906",
+      "sale_date": "1/12/2026",
+      "sale_price": "$0",
+      "parcel_class": "COMMERCIAL"
+    },
+    {
+      "parcel_id": "0386020504000",
+      "address": "3713 PARK AVE WEST, MANSFIELD 44903",
+      "sale_date": "1/12/2026",
+      "sale_price": "$0",
+      "parcel_class": "COMMERCIAL"
+    },
+    {
+      "parcel_id": "0386020503000",
+      "address": "3713 PARK AVE WEST, MANSFIELD 44903",
+      "sale_date": "1/12/2026",
+      "sale_price": "$0",
+      "parcel_class": "COMMERCIAL"
+    },
+    {
+      "parcel_id": "0372808615000",
+      "address": "LOY LYNN LN",
+      "sale_date": "1/12/2026",
+      "sale_price": "$245,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0372808614000",
+      "address": "436 JOY LYNN LN, MANSFIELD 44903",
+      "sale_date": "1/12/2026",
+      "sale_price": "$245,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270424305000",
+      "address": "543 BOWMAN ST, MANSFIELD 44906",
+      "sale_date": "1/12/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270424304000",
+      "address": "BOWMAN ST",
+      "sale_date": "1/12/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270419512000",
+      "address": "987 SPRINGMILL RD, MANSFIELD 44906",
+      "sale_date": "1/12/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270419511000",
+      "address": "SPRINGMILL RD, MANSFIELD 44906",
+      "sale_date": "1/12/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270408915000",
+      "address": "380 RHODES AVE, MANSFIELD 44905",
+      "sale_date": "1/12/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270402410000",
+      "address": "RHODES AVE, MANSFIELD 44906",
+      "sale_date": "1/12/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270107207000",
+      "address": "103 MARION AVE, MANSFIELD 44903",
+      "sale_date": "1/12/2026",
+      "sale_price": "$40,000",
+      "parcel_class": "COMMERCIAL"
+    },
+    {
+      "parcel_id": "0250924207000",
+      "address": "469 KENTUCKY AVE, MANSFIELD 44905",
+      "sale_date": "1/12/2026",
+      "sale_price": "$167,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0250912301000",
+      "address": "911 BEAL RD",
+      "sale_date": "1/12/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0143402208002",
+      "address": "STATE ROUTE 97, BELLVILLE 44813",
+      "sale_date": "1/12/2026",
+      "sale_price": "$100,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0569219112000",
+      "address": "BAILEY DR, LEXINGTON 44904",
+      "sale_date": "1/9/2026",
+      "sale_price": "$0",
+      "parcel_class": "COMMERCIAL"
+    },
+    {
+      "parcel_id": "0569219111000",
+      "address": "643 659 BAILEY DR, LEXINGTON 44904",
+      "sale_date": "1/9/2026",
+      "sale_price": "$0",
+      "parcel_class": "COMMERCIAL"
+    },
+    {
+      "parcel_id": "0569219110000",
+      "address": "BAILEY DR, LEXINGTON 44904",
+      "sale_date": "1/9/2026",
+      "sale_price": "$0",
+      "parcel_class": "COMMERCIAL"
+    },
+    {
+      "parcel_id": "0482715903000",
+      "address": "278 W MAIN ST, LEXINGTON 44904",
+      "sale_date": "1/9/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0482712517029",
+      "address": "131 OTTERBEIN DR, LEXINGTON 44904",
+      "sale_date": "1/9/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0460816005000",
+      "address": "21 E MAIN ST, SHELBY 44875",
+      "sale_date": "1/9/2026",
+      "sale_price": "$0",
+      "parcel_class": "EXEMPT"
+    },
+    {
+      "parcel_id": "0386024817000",
+      "address": "119 121 CHAMBERS RD, ONTARIO 44906",
+      "sale_date": "1/9/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270719103000",
+      "address": "1183 LEXINGTON AVE, MANSFIELD 44907",
+      "sale_date": "1/9/2026",
+      "sale_price": "$0",
+      "parcel_class": "COMMERCIAL"
+    },
+    {
+      "parcel_id": "0270409908000",
+      "address": "1081 LONGVIEW AVE, MANSFIELD 44906",
+      "sale_date": "1/9/2026",
+      "sale_price": "$0",
+      "parcel_class": "COMMERCIAL"
+    },
+    {
+      "parcel_id": "0270408115000",
+      "address": "688 MCPHERSON ST, MANSFIELD 44906",
+      "sale_date": "1/9/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270403108000",
+      "address": "282 W FIFTH ST, MANSFIELD 44903",
+      "sale_date": "1/9/2026",
+      "sale_price": "$85,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270400312000",
+      "address": "W FIFTH ST, MANSFIELD 44903",
+      "sale_date": "1/9/2026",
+      "sale_price": "$85,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270206717000",
+      "address": "27 HARVARD AVE, MANSFIELD 44906",
+      "sale_date": "1/9/2026",
+      "sale_price": "$132,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270204210000",
+      "address": "MARLOW RD, MANSFIELD 44903",
+      "sale_date": "1/9/2026",
+      "sale_price": "$0",
+      "parcel_class": "COMMERCIAL"
+    },
+    {
+      "parcel_id": "0270204209000",
+      "address": "122 MARLOW RD, MANSFIELD 44903",
+      "sale_date": "1/9/2026",
+      "sale_price": "$0",
+      "parcel_class": "COMMERCIAL"
+    },
+    {
+      "parcel_id": "0270204208000",
+      "address": "134 MARLOW RD, MANSFIELD 44903",
+      "sale_date": "1/9/2026",
+      "sale_price": "$0",
+      "parcel_class": "COMMERCIAL"
+    },
+    {
+      "parcel_id": "0250902906000",
+      "address": "1791 BEAL RD, MANSFIELD 44903",
+      "sale_date": "1/9/2026",
+      "sale_price": "$500,000",
+      "parcel_class": "AGRICULTURAL"
+    },
+    {
+      "parcel_id": "0589320518287",
+      "address": "1224 KITTERY CT, MANSFIELD 44904",
+      "sale_date": "1/8/2026",
+      "sale_price": "$418,294",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0543815603000",
+      "address": "GARVER RD, MANSFIELD 44903",
+      "sale_date": "1/8/2026",
+      "sale_price": "$490,000",
+      "parcel_class": "AGRICULTURAL"
+    },
+    {
+      "parcel_id": "0533707804000",
+      "address": "515 W HANLEY RD, MANSFIELD 44904",
+      "sale_date": "1/8/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0423120802001",
+      "address": "STATE ROUTE 181, CRESTLINE 44827",
+      "sale_date": "1/8/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0423120605000",
+      "address": "1053 STATE ROUTE 181, CRESTLINE 44827",
+      "sale_date": "1/8/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270712805000",
+      "address": "644 ANDOVER RD, MANSFIELD 44907",
+      "sale_date": "1/8/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270311809000",
+      "address": "458 W DICKSON AVE, MANSFIELD 44903",
+      "sale_date": "1/8/2026",
+      "sale_price": "$55,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0163226218000",
+      "address": "3578 ROCK RD, SHELBY 44875",
+      "sale_date": "1/8/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0163225404000",
+      "address": "3551 STATE ROUTE 39, SHELBY 44875",
+      "sale_date": "1/8/2026",
+      "sale_price": "$249,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0163222407000",
+      "address": "2225 AMOY WEST RD W, SHELBY 44875",
+      "sale_date": "1/8/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0569219804075",
+      "address": "673 WELLER AVE, LEXINGTON 44904",
+      "sale_date": "1/7/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0569216010000",
+      "address": "959 LEXDALE LN",
+      "sale_date": "1/7/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0372805004000",
+      "address": "4340 MILLSBORO RD W, MANSFIELD 44903",
+      "sale_date": "1/7/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270606517000",
+      "address": "305 HOME AVE, MANSFIELD 44902",
+      "sale_date": "1/7/2026",
+      "sale_price": "$100,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0250929317000",
+      "address": "1214 BECHTEL AVE, MANSFIELD 44905",
+      "sale_date": "1/7/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0211702403021",
+      "address": "2735 PETERSON RD, MANSFIELD 44903",
+      "sale_date": "1/7/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0181415005007",
+      "address": "SWIGART RD, LUCAS 44843",
+      "sale_date": "1/7/2026",
+      "sale_price": "$0",
+      "parcel_class": "EXEMPT"
+    },
+    {
+      "parcel_id": "0181415005006",
+      "address": "SWIGART RD, BELLVILLE 44813",
+      "sale_date": "1/7/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0181415005004",
+      "address": "SWIGART RD, BELLVILLE 44813",
+      "sale_date": "1/7/2026",
+      "sale_price": "$0",
+      "parcel_class": "AGRICULTURAL"
+    },
+    {
+      "parcel_id": "0181415005002",
+      "address": "SWIGART RD, BELLVILLE 44813",
+      "sale_date": "1/7/2026",
+      "sale_price": "$0",
+      "parcel_class": "AGRICULTURAL"
+    },
+    {
+      "parcel_id": "0181415004001",
+      "address": "SWIGART RD, BELLVILLE 44813",
+      "sale_date": "1/7/20261/7/2026",
+      "sale_price": "$0$0",
+      "parcel_class": "RESIDENTIALRESIDENTIAL"
+    },
+    {
+      "parcel_id": "0569219107008",
+      "address": "623 BAILEY DR 2, MANSFIELD 44904",
+      "sale_date": "1/6/2026",
+      "sale_price": "$74,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0569216304048",
+      "address": "2123 RANDOM DR, LEXINGTON 44904",
+      "sale_date": "1/6/2026",
+      "sale_price": "$385,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0512018105000",
+      "address": "MCNAUL RD, MANSFIELD 44903",
+      "sale_date": "1/6/2026",
+      "sale_price": "$0",
+      "parcel_class": "AGRICULTURAL"
+    },
+    {
+      "parcel_id": "0512018104000",
+      "address": "PAVONIA RD N, MANSFIELD 44903",
+      "sale_date": "1/6/2026",
+      "sale_price": "$0",
+      "parcel_class": "AGRICULTURAL"
+    },
+    {
+      "parcel_id": "0512018103000",
+      "address": "PAVONIA RD N, MANSFIELD 44903",
+      "sale_date": "1/6/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0512018102000",
+      "address": "PAVONIA RD N, MANSFIELD 44903",
+      "sale_date": "1/6/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0460814803000",
+      "address": "67 MARVIN AVE, SHELBY 44875",
+      "sale_date": "1/6/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0460806510000",
+      "address": "116 SECOND ST, MANSFIELD 44902",
+      "sale_date": "1/6/2026",
+      "sale_price": "$20,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0460803806000",
+      "address": "16 MARVIN AVE",
+      "sale_date": "1/6/2026",
+      "sale_price": "$169,900",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0386022404000",
+      "address": "2425 MERCER AVE, ONTARIO 44906",
+      "sale_date": "1/6/2026",
+      "sale_price": "$129,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0386017903003",
+      "address": "519 HOME RD, MANSFIELD 44906",
+      "sale_date": "1/6/2026",
+      "sale_price": "$1,000,000",
+      "parcel_class": "EXEMPT"
+    },
+    {
+      "parcel_id": "0386017903000",
+      "address": "519 HOME RD, MANSFIELD 44906",
+      "sale_date": "1/6/2026",
+      "sale_price": "$1,000,000",
+      "parcel_class": "COMMERCIAL"
+    },
+    {
+      "parcel_id": "0386017617000",
+      "address": "PARK AVE WEST, MANSFIELD 44903",
+      "sale_date": "1/6/2026",
+      "sale_price": "$500,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0372806902005",
+      "address": "RUDY RD, MANSFIELD 44903",
+      "sale_date": "1/6/2026",
+      "sale_price": "$105,000",
+      "parcel_class": "AGRICULTURAL"
+    },
+    {
+      "parcel_id": "0289007707000",
+      "address": "338 SIXTH AVE, MANSFIELD 44905",
+      "sale_date": "1/6/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007706000",
+      "address": "328 SIXTH AVE, MANSFIELD 44905",
+      "sale_date": "1/6/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007705000",
+      "address": "322 SIXTH AVE, MANSFIELD 44903",
+      "sale_date": "1/6/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007704000",
+      "address": "322 SIXTH AVE, MANSFIELD 44905",
+      "sale_date": "1/6/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289004415000",
+      "address": "332 SIXTH, MANSFIELD 44905",
+      "sale_date": "1/6/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270712513000",
+      "address": "648 GLENDALE BLVD, MANSFIELD 44907",
+      "sale_date": "1/6/2026",
+      "sale_price": "$160,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270404113000",
+      "address": "1209 WYANDOTTE AVE, MANSFIELD 44906",
+      "sale_date": "1/6/20261/6/2026",
+      "sale_price": "$85,000$0",
+      "parcel_class": "RESIDENTIALRESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270305503000",
+      "address": "152 156 THIRD ST, MANSFIELD 44902",
+      "sale_date": "1/6/2026",
+      "sale_price": "$10,000",
+      "parcel_class": "COMMERCIAL"
+    },
+    {
+      "parcel_id": "0261105217000",
+      "address": "AVERILL AVE, MANSFIELD 44906",
+      "sale_date": "1/6/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0261105216000",
+      "address": "AVERILL AVE, MANSFIELD 44906",
+      "sale_date": "1/6/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0250919309000",
+      "address": "DUKE AVE",
+      "sale_date": "1/6/2026",
+      "sale_price": "$65,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0569219001000",
+      "address": "1504 MIDDLE BELLVILLE RD, MANSFIELD 44904",
+      "sale_date": "1/5/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0569218404000",
+      "address": "MIDDLE BELLVILLE RD, MANSFIELD 44904",
+      "sale_date": "1/5/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0472607604000",
+      "address": "2354 MARION AVENUE RD, MANSFIELD 44903",
+      "sale_date": "1/5/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0211706307001",
+      "address": "CRIDER RD, MANSFIELD 44903",
+      "sale_date": "1/5/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0211705617000",
+      "address": "CRIDER RD, MANSFIELD 44903",
+      "sale_date": "1/5/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0211705616000",
+      "address": "2164 CRIDER RD, MANSFIELD 44903",
+      "sale_date": "1/5/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270407414000",
+      "address": "319 BUCKLEY AVE, MANSFIELD 44903",
+      "sale_date": "1/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0533711405000",
+      "address": "1895 BANYON LN, MANSFIELD 44907",
+      "sale_date": "1/2/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0472603614003",
+      "address": "2670 KINGS CORNERS RD, LEXINGTON 44904",
+      "sale_date": "1/2/2026",
+      "sale_price": "$372,500",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0460805512000",
+      "address": "FLINT ST, SHELBY 44875",
+      "sale_date": "1/2/2026",
+      "sale_price": "$20,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0460804409000",
+      "address": "64 MARVIN AVE, SHELBY 44875",
+      "sale_date": "1/2/2026",
+      "sale_price": "$100,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0460802103000",
+      "address": "8 OAK ST, SHELBY 44875",
+      "sale_date": "1/2/2026",
+      "sale_price": "$167,500",
+      "parcel_class": "COMMERCIAL"
+    },
+    {
+      "parcel_id": "0460800901000",
+      "address": "34 FLINT ST, SHELBY 44875",
+      "sale_date": "1/2/2026",
+      "sale_price": "$20,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270414611000",
+      "address": "PAWNEE AVE, MANSFIELD 44906",
+      "sale_date": "1/2/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270414610000",
+      "address": "1212 PAWNEE AVE, MANSFIELD 44906",
+      "sale_date": "1/2/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270414609000",
+      "address": "ROSEMONT AVE, MANSFIELD 44906",
+      "sale_date": "1/2/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270414608000",
+      "address": "ROSEMONT AVE, MANSFIELD 44906",
+      "sale_date": "1/2/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270411211000",
+      "address": "823 DELPH AVE, MANSFIELD 44906",
+      "sale_date": "1/2/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270410917000",
+      "address": "827 DELPH AVE, MANSFIELD 44906",
+      "sale_date": "1/2/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270410417000",
+      "address": "PAWNEE AVE, MANSFIELD 44906",
+      "sale_date": "1/2/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0211708013000",
+      "address": "1997 HOUT RD, MANSFIELD 44905",
+      "sale_date": "1/2/2026",
+      "sale_price": "$155,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0472604608000",
+      "address": "1259 LOHR RD, MANSFIELD 44904",
+      "sale_date": "2/6/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0460814406000",
+      "address": "18 MAXWELL DR, SHELBY 44875",
+      "sale_date": "2/6/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0460802212000",
+      "address": "55 SHELBY AVE",
+      "sale_date": "2/6/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0444700307000",
+      "address": "4242 S STATE ROUTE 61, SHELBY 44875",
+      "sale_date": "2/6/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0386031849117",
+      "address": "2359 FOREST HILL CR, MANSFIELD 44903",
+      "sale_date": "2/6/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007204000",
+      "address": "288 SIXTH AVE, MANSFIELD 44905",
+      "sale_date": "2/6/2026",
+      "sale_price": "$5,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289002009000",
+      "address": "SMITH AVE, MANSFIELD 44905",
+      "sale_date": "2/6/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289002008000",
+      "address": "19 SMITH AVE, MANSFIELD 44905",
+      "sale_date": "2/6/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270609210000",
+      "address": "316 ALTAMONT AVE, MANSFIELD 44902",
+      "sale_date": "2/6/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270418201000",
+      "address": "181 N MULBERRY ST, MANSFIELD 44902",
+      "sale_date": "2/6/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270415215000",
+      "address": "BOWMAN ST, MANSFIELD 44905",
+      "sale_date": "2/6/2026",
+      "sale_price": "$5,000,000",
+      "parcel_class": "COMMERCIAL"
+    },
+    {
+      "parcel_id": "0270311111000",
+      "address": "44 W FOURTH ST, MANSFIELD 44902",
+      "sale_date": "2/6/2026",
+      "sale_price": "$0",
+      "parcel_class": "COMMERCIAL"
+    },
+    {
+      "parcel_id": "0270207705000",
+      "address": "73 ALPINE AVE, MANSFIELD 44906",
+      "sale_date": "2/6/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270109416000",
+      "address": "151 OHIO ST, MANSFIELD 44903",
+      "sale_date": "2/6/2026",
+      "sale_price": "$68,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270109117000",
+      "address": "161 ARTHUR AVE, MANSFIELD 44906",
+      "sale_date": "2/6/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0261105914000",
+      "address": "HERRING AVE, MANSFIELD 44906",
+      "sale_date": "2/6/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0250900801000",
+      "address": "325 CAIRNS RD, MANSFIELD 44903",
+      "sale_date": "2/6/2026",
+      "sale_price": "$120,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0105209606000",
+      "address": "25 CHURCH ST, SHILOH 44878",
+      "sale_date": "2/6/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0569223894061",
+      "address": "1624 HIDDEN OAK TR, MANSFIELD 44906",
+      "sale_date": "2/5/2026",
+      "sale_price": "$425,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0553920611000",
+      "address": "1468 REST HAVEN DR, MANSFIELD 44903",
+      "sale_date": "2/5/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0460800904000",
+      "address": "CENTRAL AVE, SHELBY 44875",
+      "sale_date": "2/5/2026",
+      "sale_price": "$20,000",
+      "parcel_class": "COMMERCIAL"
+    },
+    {
+      "parcel_id": "0386022910000",
+      "address": "2063 W FOURTH ST, MANSFIELD 44906",
+      "sale_date": "2/5/2026",
+      "sale_price": "$6,240,000",
+      "parcel_class": "COMMERCIAL"
+    },
+    {
+      "parcel_id": "0386020416000",
+      "address": "LEXINGTON-SPRINGMILL RD, MANSFIELD 44906",
+      "sale_date": "2/5/2026",
+      "sale_price": "$6,240,000",
+      "parcel_class": "COMMERCIAL"
+    },
+    {
+      "parcel_id": "0386015306004",
+      "address": "2153 FERGUSON RD, ONTARIO 44906",
+      "sale_date": "2/5/20262/5/2026",
+      "sale_price": "$0$648,000",
+      "parcel_class": "COMMERCIALCOMMERCIAL"
+    },
+    {
+      "parcel_id": "0386015306003",
+      "address": "2165 FERGUSON RD, ONTARIO 44906",
+      "sale_date": "2/5/20262/5/2026",
+      "sale_price": "$0$648,000",
+      "parcel_class": "COMMERCIALCOMMERCIAL"
+    },
+    {
+      "parcel_id": "0372806016003",
+      "address": "4411 FLOWERS RD, MANSFIELD 44903",
+      "sale_date": "2/5/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289003414001",
+      "address": "369 DAVIDSON ST, MANSFIELD 44907",
+      "sale_date": "2/5/2026",
+      "sale_price": "$115,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270415214000",
+      "address": "POTH RD, MANSFIELD 44903",
+      "sale_date": "2/5/2026",
+      "sale_price": "$5,000,000",
+      "parcel_class": "COMMERCIAL"
+    },
+    {
+      "parcel_id": "0270405014000",
+      "address": "BOWMAN ST, MANSFIELD 44905",
+      "sale_date": "2/5/2026",
+      "sale_price": "$5,000,000",
+      "parcel_class": "COMMERCIAL"
+    },
+    {
+      "parcel_id": "0270210407000",
+      "address": "97 STEWART AVE S, MANSFIELD 44906",
+      "sale_date": "2/5/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0261108114000",
+      "address": "CRAWFORD AVE",
+      "sale_date": "2/5/2026",
+      "sale_price": "$55,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0261108113000",
+      "address": "843 CRAWFORD AVE, MANSFIELD 44905",
+      "sale_date": "2/5/2026",
+      "sale_price": "$55,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0261108102000",
+      "address": "CRAWFORD AVE",
+      "sale_date": "2/5/2026",
+      "sale_price": "$55,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0261101212000",
+      "address": "POTH RD, MANSFIELD 44906",
+      "sale_date": "2/5/2026",
+      "sale_price": "$5,000,000",
+      "parcel_class": "COMMERCIAL"
+    },
+    {
+      "parcel_id": "0250915302000",
+      "address": "1130 DELWOOD RD",
+      "sale_date": "2/5/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0201617701000",
+      "address": "34 WALLACE DR, LUCAS 44843",
+      "sale_date": "2/5/2026",
+      "sale_price": "$136,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0143400805008",
+      "address": "508 HONEYCREEK RD, BELLVILLE 44813",
+      "sale_date": "2/5/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0143400805007",
+      "address": "HONEYCREEK RD, BELLVILLE 44813",
+      "sale_date": "2/5/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0543815517000",
+      "address": "S MAIN ST, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$142,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0543815515000",
+      "address": "1680 S MAIN ST, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$142,000",
+      "parcel_class": "COMMERCIAL"
+    },
+    {
+      "parcel_id": "0491201011001",
+      "address": "7531 HILL RD, BUTLER 44822",
+      "sale_date": "2/4/2026",
+      "sale_price": "$310,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0491201010011",
+      "address": "7529 HILL RD, BUTLER 44822",
+      "sale_date": "2/4/2026",
+      "sale_price": "$310,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809180",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809179",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809178",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809177",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809176",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809175",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809174",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809173",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809172",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809171",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809170",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809169",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809168",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809167",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809166",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809165",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809164",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/20262/4/2026",
+      "sale_price": "$0$0",
+      "parcel_class": "RESIDENTIALRESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809163",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809162",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809161",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809160",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809159",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809158",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809157",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809156",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809155",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809154",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809153",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809152",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809151",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809150",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809149",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809148",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809147",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809146",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809145",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809144",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809143",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809142",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809141",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809140",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809139",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809138",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809137",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809136",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809135",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809134",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809133",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809132",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809130",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809129",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809128",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809127",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809126",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809125",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809124",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809123",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809122",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809121",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809120",
+      "address": "135 COOK RD",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809119",
+      "address": "135 COOK RD",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809118",
+      "address": "135 COOK RD",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809117",
+      "address": "135 COOK RD",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809116",
+      "address": "135 COOK RD",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809115",
+      "address": "135 COOK RD",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809114",
+      "address": "135 COOK RD",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809113",
+      "address": "135 COOK RD",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809112",
+      "address": "135 COOK RD",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809111",
+      "address": "135 COOK RD",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809110",
+      "address": "135 COOK RD",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809109",
+      "address": "135 COOK RD",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809108",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809107",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809106",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809105",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809104",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809103",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809102",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809101",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809100",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809099",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809098",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809097",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809096",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809095",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809094",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809093",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809092",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809091",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809090",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809089",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809088",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809087",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809086",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809085",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809084",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809083",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809082",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809081",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809080",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809079",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809078",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809077",
+      "address": "135 E COOK RD E, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809076",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809075",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809074",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809073",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809072",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809071",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809070",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809069",
+      "address": "135 E COOK DR, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809068",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809067",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809066",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809065",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809064",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809063",
+      "address": "135 COOK RD E, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809062",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809061",
+      "address": "135 COOK RD E, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809060",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809059",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809058",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809057",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809056",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809055",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809054",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809053",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809052",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809051",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809050",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809049",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809048",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809047",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809046",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809045",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809044",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809043",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809042",
+      "address": "135 COOK RD",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809041",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809040",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809039",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809038",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809037",
+      "address": "135 COOK RD E, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809036",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809035",
+      "address": "135 COOK RD E, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809034",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809033",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809032",
+      "address": "135 COOK RD E, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809031",
+      "address": "135 COOK RD E, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809030",
+      "address": "135 COOK RD E, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809029",
+      "address": "135 COOK RD E, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809028",
+      "address": "135 COOK RD E, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809027",
+      "address": "135 COOK RD E, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809026",
+      "address": "135 COOK RD E, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809025",
+      "address": "135 COOK RD E, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809024",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809023",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809022",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809021",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809020",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809019",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809018",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809017",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809016",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809015",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809014",
+      "address": "135 COOK RD E, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809013",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809012",
+      "address": "135 COOK RD E, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809011",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809010",
+      "address": "135 COOK RD E, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809009",
+      "address": "135 COOK RD E, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809008",
+      "address": "135 COOK RD E, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809007",
+      "address": "135 COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809006",
+      "address": "135 COOK RD E, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809005",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809004",
+      "address": "135 COOK RD E, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809003",
+      "address": "135 E COOK RD, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809002",
+      "address": "135 COOK RD E, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289007809001",
+      "address": "135 COOK RD E, MANSFIELD 44907",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270418510000",
+      "address": "KING ST, MANSFIELD 44903",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270418509000",
+      "address": "KING ST, MANSFIELD 44903",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270314615000",
+      "address": "126 128 BOWMAN ST",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270313502000",
+      "address": "148 BOWMAN ST, MANSFIELD 44903",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270310717000",
+      "address": "156 1/2 BOWMAN ST, MANSFIELD 44903",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "COMMERCIAL"
+    },
+    {
+      "parcel_id": "0270308510000",
+      "address": "130 BOWMAN ST",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270301103000",
+      "address": "BOWMAN ST, MANSFIELD 44903",
+      "sale_date": "2/4/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270212018000",
+      "address": "37 E LINDEN RD, MANSFIELD 44906",
+      "sale_date": "2/4/2026",
+      "sale_price": "$66,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0250909106000",
+      "address": "1007 DELWOOD RD, MANSFIELD 44905",
+      "sale_date": "2/4/20262/4/20262/4/2026",
+      "sale_price": "$255,000$0$0",
+      "parcel_class": "RESIDENTIALRESIDENTIALRESIDENTIAL"
+    },
+    {
+      "parcel_id": "0211703111040",
+      "address": "620 RUNNING BROOK WAY, MANSFIELD 44903",
+      "sale_date": "2/4/20262/3/20262/3/2026",
+      "sale_price": "$0$0$0",
+      "parcel_class": "RESIDENTIALRESIDENTIALRESIDENTIAL"
+    },
+    {
+      "parcel_id": "0596221017022",
+      "address": "2816 QUAIL RUN CT",
+      "sale_date": "2/3/2026",
+      "sale_price": "$420,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0543816207004",
+      "address": "2305 MANSFIELD WASHINGTON RD, MANSFIELD 44903",
+      "sale_date": "2/3/2026",
+      "sale_price": "$200,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0491201406001",
+      "address": "7551 BUNKER HILL RD, BUTLER 44822",
+      "sale_date": "2/3/2026",
+      "sale_price": "$585,000",
+      "parcel_class": "AGRICULTURAL"
+    },
+    {
+      "parcel_id": "0482719049001",
+      "address": "MILL RUN RD, LEXINGTON 44904",
+      "sale_date": "2/3/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0482713106000",
+      "address": "345 MILL RUN RD, LEXINGTON 44904",
+      "sale_date": "2/3/2026",
+      "sale_price": "$0",
+      "parcel_class": "INDUSTRIAL"
+    },
+    {
+      "parcel_id": "0482712407003",
+      "address": "MILL RUN RD, LEXINGTON 44904",
+      "sale_date": "2/3/2026",
+      "sale_price": "$0",
+      "parcel_class": "INDUSTRIAL"
+    },
+    {
+      "parcel_id": "0472607417008",
+      "address": "1350 LEXINGTON-ONTARIO RD, MANSFIELD 44903",
+      "sale_date": "2/3/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0472607414003",
+      "address": "LEX ONTARIO RD",
+      "sale_date": "2/3/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0472602809011",
+      "address": "3045 LAKEVIEW DR, LEXINGTON 44904",
+      "sale_date": "2/3/2026",
+      "sale_price": "$445,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0460822194045",
+      "address": "23 RIVER BEND DR, SHELBY 44875",
+      "sale_date": "2/3/2026",
+      "sale_price": "$224,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0386024706000",
+      "address": "1880 TANGLEWOOD DR S, ONTARIO 44906",
+      "sale_date": "2/3/2026",
+      "sale_price": "$115,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0372801403003",
+      "address": "3245 MILLSBORO RD, MANSFIELD 44906",
+      "sale_date": "2/3/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270701217000",
+      "address": "400 LEXINGTON AVE, MANSFIELD 44907",
+      "sale_date": "2/3/2026",
+      "sale_price": "$0",
+      "parcel_class": "COMMERCIAL"
+    },
+    {
+      "parcel_id": "0270424017000",
+      "address": "175 N MAIN ST, MANSFIELD 44902",
+      "sale_date": "2/3/2026",
+      "sale_price": "$346,100",
+      "parcel_class": "INDUSTRIAL"
+    },
+    {
+      "parcel_id": "0270424016000",
+      "address": "N MAIN ST, MANSFIELD 44903",
+      "sale_date": "2/3/2026",
+      "sale_price": "$346,100",
+      "parcel_class": "INDUSTRIAL"
+    },
+    {
+      "parcel_id": "0270424015000",
+      "address": "189 N MULBERRY ST, MANSFIELD 44902",
+      "sale_date": "2/3/2026",
+      "sale_price": "$0",
+      "parcel_class": "COMMERCIAL"
+    },
+    {
+      "parcel_id": "0270424014000",
+      "address": "N MAIN ST, MANSFIELD 44903",
+      "sale_date": "2/3/2026",
+      "sale_price": "$346,100",
+      "parcel_class": "INDUSTRIAL"
+    },
+    {
+      "parcel_id": "0270424013000",
+      "address": "N MAIN ST, MANSFIELD 44902",
+      "sale_date": "2/3/2026",
+      "sale_price": "$346,100",
+      "parcel_class": "COMMERCIAL"
+    },
+    {
+      "parcel_id": "0270418118000",
+      "address": "183 N FOURTH ST, MANSFIELD 44902",
+      "sale_date": "2/3/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270108505000",
+      "address": "182 VENNUM AVE, MANSFIELD 44903",
+      "sale_date": "2/3/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0261105913000",
+      "address": "HERRING AVE, MANSFIELD 44906",
+      "sale_date": "2/3/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0250919605000",
+      "address": "YALE AVE, MANSFIELD 44905",
+      "sale_date": "2/3/2026",
+      "sale_price": "$128,500",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0250919604000",
+      "address": "831 YALE AVE, MANSFIELD 44905",
+      "sale_date": "2/3/2026",
+      "sale_price": "$128,500",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0250912104000",
+      "address": "949 BEAL RD",
+      "sale_date": "2/3/2026",
+      "sale_price": "$170,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0250902905001",
+      "address": "1171 HOOVER RD, MANSFIELD 44903",
+      "sale_date": "2/3/2026",
+      "sale_price": "$600,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0211706515000",
+      "address": "2236 LAKECREST RD, MANSFIELD 44903",
+      "sale_date": "2/3/2026",
+      "sale_price": "$301,500",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0163226113000",
+      "address": "4028 GEORGE HAWK RD, SHELBY 44875",
+      "sale_date": "2/3/2026",
+      "sale_price": "$140,438",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0114014304000",
+      "address": "SR 13",
+      "sale_date": "2/3/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0114014301000",
+      "address": "3018 N MAIN STREET RD, MANSFIELD 44903",
+      "sale_date": "2/3/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0114012607000",
+      "address": "ERNSBERGER RD, MANSFIELD 44903",
+      "sale_date": "2/3/2026",
+      "sale_price": "$391,050",
+      "parcel_class": "AGRICULTURAL"
+    },
+    {
+      "parcel_id": "0569216304052",
+      "address": "549 FREEDOM CT, MANSFIELD 44904",
+      "sale_date": "2/2/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0533708413000",
+      "address": "1691 WILLOWICK DR, LEXINGTON 44904",
+      "sale_date": "2/2/2026",
+      "sale_price": "$324,900",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0533708412000",
+      "address": "WILLOWICK DR, LEXINGTON 44904",
+      "sale_date": "2/2/2026",
+      "sale_price": "$324,900",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0491204413000",
+      "address": "MCCUEN RD, BUTLER 44822",
+      "sale_date": "2/2/2026",
+      "sale_price": "$0",
+      "parcel_class": "AGRICULTURAL"
+    },
+    {
+      "parcel_id": "0491201013000",
+      "address": "4274 PLEASANT HILL RD, PERRYSVILLE 44864",
+      "sale_date": "2/2/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0460814203000",
+      "address": "73 VERNON RD, SHELBY 44875",
+      "sale_date": "2/2/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0460808017000",
+      "address": "PARKWOOD DR, SHELBY 44875",
+      "sale_date": "2/2/2026",
+      "sale_price": "$240,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0460808016000",
+      "address": "26 GRAND BLVD, SHELBY 44875",
+      "sale_date": "2/2/2026",
+      "sale_price": "$240,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0460806914001",
+      "address": "PARKWOOD DR, SHELBY 44875",
+      "sale_date": "2/2/2026",
+      "sale_price": "$240,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0386017005049",
+      "address": "677 VILLA DR, ONTARIO 44906",
+      "sale_date": "2/2/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0372808306001",
+      "address": "2315 MARION AVE RD, MANSFIELD 44903",
+      "sale_date": "2/2/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0289003517000",
+      "address": "221 WHITTIER RD, MANSFIELD 44907",
+      "sale_date": "2/2/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270704512000",
+      "address": "570 CRESCENT RD, MANSFIELD 44907",
+      "sale_date": "2/2/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270700417000",
+      "address": "705 COURTRIGHT BLVD, MANSFIELD 44907",
+      "sale_date": "2/2/2026",
+      "sale_price": "$322,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270402917000",
+      "address": "1050 SEMINOLE AVE, MANSFIELD 44906",
+      "sale_date": "2/2/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270401404000",
+      "address": "SEMINOLE AVE, MANSFIELD 44906",
+      "sale_date": "2/2/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270205107000",
+      "address": "64 HOFFMAN AVE, MANSFIELD 44906",
+      "sale_date": "2/2/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270102805000",
+      "address": "258 RICHLAND AVE",
+      "sale_date": "2/2/2026",
+      "sale_price": "$65,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0270102203000",
+      "address": "271 POPLAR ST, MANSFIELD 44903",
+      "sale_date": "2/2/2026",
+      "sale_price": "$0",
+      "parcel_class": "COMMERCIAL"
+    },
+    {
+      "parcel_id": "0250906008007",
+      "address": "OLD BOWMAN STREET RD, MANSFIELD 44903",
+      "sale_date": "2/2/2026",
+      "sale_price": "$66,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0250906007001",
+      "address": "1480 OLD BOWMAN STREET RD, MANSFIELD 44903",
+      "sale_date": "2/2/2026",
+      "sale_price": "$66,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0201617006000",
+      "address": "174 W MAIN ST, LUCAS 44843",
+      "sale_date": "2/2/2026",
+      "sale_price": "$225,000",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0114012702000",
+      "address": "241 EBY RD, SHILOH 44878",
+      "sale_date": "2/2/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    },
+    {
+      "parcel_id": "0105212001000",
+      "address": "7805 BRENNAMAN ST",
+      "sale_date": "2/2/2026",
+      "sale_price": "$0",
+      "parcel_class": "RESIDENTIAL"
+    }
+  ],
+  "metadata": {
+    "source": "qPublic - Richland County",
+    "county": "richland",
+    "state": "ohio",
+    "total_records": 666
+  }
+}

@@ -11,6 +11,13 @@ data/*
 !data/.gitkeep
 logs/*
 !logs/.gitkeep
+output/*
+!output/.gitkeep
+
+# Legacy scraper artifacts (old folder layout)
+sites/excesselite/logs/*
+sites/excesselite/output/*
+sites/excesselite/session_profile/*
 
 # IDE
 .vscode/
@@ -32,6 +39,7 @@ htmlcov/
 dist/
 build/
 
+.planning/
+
 # Website
 msedgedriver.exe
-.planning/
