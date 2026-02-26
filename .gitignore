@@ -39,5 +39,7 @@ htmlcov/
 dist/
 build/
 
+.planning/
+
 # Website
 msedgedriver.exe

@@ -127,11 +127,7 @@ class NewCountySerializer:
 
 ### 5. Test
 ```bash
-<<<<<<< Updated upstream
-python -m states.new_state.new_county.run
-=======
 python -m sites.states.new_state.new_county.run
->>>>>>> Stashed changes
 ```
 
 ## Project Organization
@@ -139,13 +135,8 @@ python -m sites.states.new_state.new_county.run
 ### By Feature
 - **Core Framework**: `core/` - Shared utilities (browser, logging, exceptions)
 - **Base Classes**: `core/base/` - Abstract classes to extend
-<<<<<<< Updated upstream
-- **Scrapers**: `site/states/{state}/{county}/` - County surplus sites
-- **Enrichment**: `site/enrichment/{site_name}/` - OSINT and data enrichment sites
-=======
 - **Scrapers**: `sites/states/{state}/{county}/` - County surplus sites
 - **Enrichment**: `sites/enrichment/{site_name}/` - OSINT and data enrichment sites
->>>>>>> Stashed changes
 - **CLI**: `cli/main.py` - Command-line interface
 - **Scheduling**: `scheduler/` - Cron jobs and automation
 
@@ -174,15 +165,9 @@ URL → scraper.py → raw HTML
 ```
 Global (config/)
     ↓
-<<<<<<< Updated upstream
-State (site/states/{state}/config.yaml)
-    ↓
-County (site/states/{state}/{county}/config.yaml)
-=======
 State (sites/states/{state}/config.yaml)
     ↓
 County (sites/states/{state}/{county}/config.yaml)
->>>>>>> Stashed changes
 ```
 
 ## Output Structure
