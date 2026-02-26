@@ -1,4 +1,4 @@
-from pydantic import BaseModel, HttpUrl
+from pydantic import BaseModel, HttpUrl, Field
 from typing import Optional
 from datetime import datetime
 
@@ -8,7 +8,7 @@ class ScrapeRequest(BaseModel):
 
 # Response model for GET /jobs/{job_id}
 class JobStatusResponse(BaseModel):
-    job_id: str
+    job_id: str = Field(..., alias="id")  # alias maps `Job.id` → `job_id`
     state: str
     county: str
     status: str
@@ -17,3 +17,6 @@ class JobStatusResponse(BaseModel):
     error: Optional[str] = None
     created_at: datetime
     updated_at: datetime
+
+    class Config:
+        allow_population_by_field_name = True
