@@ -1,6 +1,7 @@
 import asyncio
 import httpx
 from core.logger import get_logger  
+
 MAX_RETRIES = 3
 BASE_DELAY = 1  # seconds
 
@@ -24,13 +25,11 @@ async def send_webhook(
         for attempt in range(MAX_RETRIES):
             try:
                 response = await client.post(webhook_url, json=payload)
-
                 if response.status_code < 300:
                     logger.info(f"Webhook sent successfully for job {job_id} on attempt {attempt+1}")
-                    return  # Success
+                    return
                 else:
                     logger.warning(f"Webhook failed with status {response.status_code} for job {job_id}")
-
             except Exception as e:
                 logger.error(f"Webhook attempt {attempt+1} failed for job {job_id}: {e}")
 

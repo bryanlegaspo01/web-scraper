@@ -1,13 +1,11 @@
 # api/jobs.py
 
 import sqlite3
-import json
 from uuid import uuid4
 from datetime import datetime
 from typing import Optional, List
 from pydantic import BaseModel, Field
 
-# The data model stays the same so the rest of the app doesn't break
 class Job(BaseModel):
     id: str = Field(default_factory=lambda: str(uuid4()))
     state: str
@@ -25,7 +23,6 @@ class JobStore:
         self._init_db()
 
     def _init_db(self):
-        """Creates the 'filing cabinet' (table) if it doesn't exist."""
         with sqlite3.connect(self.db_path) as conn:
             conn.execute("""
                 CREATE TABLE IF NOT EXISTS jobs (
@@ -66,6 +63,14 @@ class JobStore:
                 (status, now, job_id)
             )
 
+    def update_webhook_url(self, job_id: str, webhook_url: str):
+        now = datetime.utcnow().isoformat()
+        with sqlite3.connect(self.db_path) as conn:
+            conn.execute(
+                "UPDATE jobs SET webhook_url = ?, updated_at = ? WHERE id = ?",
+                (webhook_url, now, job_id)
+            )
+
     def complete_job(self, job_id: str, result: str):
         now = datetime.utcnow().isoformat()
         with sqlite3.connect(self.db_path) as conn:
@@ -82,5 +87,5 @@ class JobStore:
                 (error, now, job_id)
             )
 
-# Create the global store instance
+# Global store
 job_store = JobStore()
