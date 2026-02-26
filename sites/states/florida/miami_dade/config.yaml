@@ -1,6 +1,0 @@
-site:
-  name: miami dade County
-  state: florida
-  county: miami_dade
-  url: https://example.gov
-  enabled: true

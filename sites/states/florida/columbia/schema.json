@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "Certificate Number": {"type": "string"},
+    "Parcel ID": {"type": "string"},
+    "Case Number": {"type": "string"},
+    "Unclaimed Amount": {"type": "string"},
+    "One Year Mark": {"type": "string"},
+    "Owner Name / Address": {"type": "string"},
+    "County": {"type": "string"},
+    "State": {"type": "string"},
+    "Source URL": {"type": "string", "format": "uri"},
+    "scraped_at": {"type": "string", "format": "date-time"}
+  },
+  "required": ["Certificate Number", "Parcel ID", "Owner Name / Address"],
+  "additionalProperties": false
+}
