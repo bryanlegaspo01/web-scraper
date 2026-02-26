@@ -1,0 +1,1456 @@
+2026-02-12 22:25:53,846 - INFO - Playwright Mortgage Scraper started
+2026-02-12 22:26:56,364 - ERROR - Playwright Scraper error: Page.wait_for_selector: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator(".a.block.group") to be visible
+Traceback (most recent call last):
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\main.py", line 51, in main
+    run_playwright_scraper()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 247, in run_playwright_scraper
+    main()
+    ~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 230, in main
+    data = scrape_counties(page)
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 157, in scrape_counties
+    page.wait_for_selector(".a.block.group")
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\sync_api\_generated.py", line 8217, in wait_for_selector
+    self._sync(
+    ~~~~~~~~~~^
+        self._impl_obj.wait_for_selector(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            selector=selector, timeout=timeout, state=state, strict=strict
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        )
+        ^
+    )
+    ^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_page.py", line 419, in wait_for_selector
+    return await self._main_frame.wait_for_selector(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_frame.py", line 369, in wait_for_selector
+    await self._channel.send(
+        "waitForSelector", self._timeout, locals_to_params(locals())
+    )
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TimeoutError: Page.wait_for_selector: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator(".a.block.group") to be visible
+
+2026-02-12 22:26:56,367 - INFO - Playwright Mortgage Scraper finished
+2026-02-12 22:27:16,617 - INFO - Playwright Mortgage Scraper started
+2026-02-12 22:27:27,986 - ERROR - Playwright Scraper error: Login failed — still on login page
+Traceback (most recent call last):
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\main.py", line 51, in main
+    run_playwright_scraper()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 247, in run_playwright_scraper
+    main()
+    ~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 221, in main
+    login(page)
+    ~~~~~^^^^^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 119, in login
+    raise Exception("Login failed — still on login page")
+Exception: Login failed — still on login page
+2026-02-12 22:27:27,991 - INFO - Playwright Mortgage Scraper finished
+2026-02-12 22:27:53,947 - INFO - Playwright Mortgage Scraper started
+2026-02-12 22:28:33,955 - INFO - Playwright Mortgage Scraper completed successfully
+2026-02-12 22:28:33,955 - INFO - Playwright Mortgage Scraper finished
+2026-02-12 22:29:45,283 - INFO - Playwright Mortgage Scraper started
+2026-02-12 22:49:00,818 - INFO - Playwright Mortgage Scraper completed successfully
+2026-02-12 22:49:00,826 - INFO - Playwright Mortgage Scraper finished
+2026-02-12 22:57:35,663 - INFO - Playwright Mortgage Scraper started
+2026-02-12 22:58:17,271 - INFO - Playwright Mortgage Scraper completed successfully
+2026-02-12 22:58:17,271 - INFO - Playwright Mortgage Scraper finished
+2026-02-12 22:58:49,042 - INFO - Playwright Mortgage Scraper started
+2026-02-12 23:02:26,222 - INFO - Playwright Mortgage Scraper completed successfully
+2026-02-12 23:02:26,228 - INFO - Playwright Mortgage Scraper finished
+2026-02-12 23:04:26,919 - INFO - Playwright Mortgage Scraper started
+2026-02-12 23:05:51,366 - INFO - Playwright Mortgage Scraper completed successfully
+2026-02-12 23:05:51,366 - INFO - Playwright Mortgage Scraper finished
+2026-02-12 23:06:46,887 - INFO - Playwright Mortgage Scraper started
+2026-02-12 23:07:44,078 - INFO - Playwright Mortgage Scraper completed successfully
+2026-02-12 23:07:44,079 - INFO - Playwright Mortgage Scraper finished
+2026-02-12 23:08:40,107 - INFO - Playwright Mortgage Scraper started
+2026-02-12 23:09:14,078 - ERROR - Playwright Scraper error: Page.wait_for_selector: Target page, context or browser has been closed
+Traceback (most recent call last):
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\main.py", line 51, in main
+    run_playwright_scraper()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 247, in run_playwright_scraper
+    main()
+    ~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 230, in main
+    data = scrape_counties(page)
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 157, in scrape_counties
+    page.wait_for_selector(".county-card")
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\sync_api\_generated.py", line 8217, in wait_for_selector
+    self._sync(
+    ~~~~~~~~~~^
+        self._impl_obj.wait_for_selector(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            selector=selector, timeout=timeout, state=state, strict=strict
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        )
+        ^
+    )
+    ^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_page.py", line 419, in wait_for_selector
+    return await self._main_frame.wait_for_selector(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_frame.py", line 369, in wait_for_selector
+    await self._channel.send(
+        "waitForSelector", self._timeout, locals_to_params(locals())
+    )
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TargetClosedError: Page.wait_for_selector: Target page, context or browser has been closed
+2026-02-12 23:09:14,081 - INFO - Playwright Mortgage Scraper finished
+2026-02-12 23:10:06,331 - INFO - Playwright Mortgage Scraper started
+2026-02-12 23:40:53,163 - INFO - Playwright Mortgage Scraper completed successfully
+2026-02-12 23:40:53,169 - INFO - Playwright Mortgage Scraper finished
+2026-02-12 23:41:05,030 - INFO - Playwright Mortgage Scraper started
+2026-02-12 23:42:25,780 - INFO - Playwright Mortgage Scraper completed successfully
+2026-02-12 23:42:25,780 - INFO - Playwright Mortgage Scraper finished
+2026-02-12 23:42:56,913 - INFO - Playwright Mortgage Scraper started
+2026-02-12 23:44:38,932 - INFO - Playwright Mortgage Scraper completed successfully
+2026-02-12 23:44:38,938 - INFO - Playwright Mortgage Scraper finished
+2026-02-12 23:45:53,525 - INFO - Playwright Mortgage Scraper started
+2026-02-12 23:47:36,001 - ERROR - Playwright Scraper error: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator("a.block.group") to be visible
+    123 × locator resolved to 280 elements. Proceeding with the first one: <a class="block group" href="https://excesselite.com/boards/alabama-73bc0f56-2df1-4def-9f37-512dfbff99f1/pins/2408">\u21b5              </a>
+Traceback (most recent call last):
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\main.py", line 51, in main
+    run_playwright_scraper()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 282, in run_playwright_scraper
+    main()
+    ~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 265, in main
+    data = scrape_counties(page)
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 190, in scrape_counties
+    page.wait_for_selector("a.block.group", timeout=60000)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\sync_api\_generated.py", line 8217, in wait_for_selector
+    self._sync(
+    ~~~~~~~~~~^
+        self._impl_obj.wait_for_selector(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            selector=selector, timeout=timeout, state=state, strict=strict
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        )
+        ^
+    )
+    ^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_page.py", line 419, in wait_for_selector
+    return await self._main_frame.wait_for_selector(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_frame.py", line 369, in wait_for_selector
+    await self._channel.send(
+        "waitForSelector", self._timeout, locals_to_params(locals())
+    )
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TimeoutError: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator("a.block.group") to be visible
+    123 × locator resolved to 280 elements. Proceeding with the first one: <a class="block group" href="https://excesselite.com/boards/alabama-73bc0f56-2df1-4def-9f37-512dfbff99f1/pins/2408">\u21b5              </a>
+
+2026-02-12 23:47:36,031 - INFO - Playwright Mortgage Scraper finished
+2026-02-12 23:50:17,652 - INFO - Playwright Mortgage Scraper started
+2026-02-12 23:54:41,026 - INFO - Playwright Mortgage Scraper completed successfully
+2026-02-12 23:54:41,027 - INFO - Playwright Mortgage Scraper finished
+2026-02-12 23:58:01,814 - INFO - Playwright Mortgage Scraper started
+2026-02-13 00:00:45,924 - INFO - Playwright Mortgage Scraper completed successfully
+2026-02-13 00:00:45,926 - INFO - Playwright Mortgage Scraper finished
+2026-02-13 00:00:52,828 - INFO - Playwright Mortgage Scraper started
+2026-02-13 00:01:31,710 - INFO - Playwright Mortgage Scraper completed successfully
+2026-02-13 00:01:31,710 - INFO - Playwright Mortgage Scraper finished
+2026-02-13 00:02:36,956 - INFO - Playwright Mortgage Scraper started
+2026-02-13 00:03:14,501 - INFO - Playwright Mortgage Scraper completed successfully
+2026-02-13 00:03:14,502 - INFO - Playwright Mortgage Scraper finished
+2026-02-13 08:22:02,710 - INFO - Playwright Mortgage Scraper started
+2026-02-13 08:23:05,048 - INFO - Playwright Mortgage Scraper completed successfully
+2026-02-13 08:23:05,048 - INFO - Playwright Mortgage Scraper finished
+2026-02-13 19:28:48,288 - INFO - Playwright Mortgage Scraper started
+2026-02-13 19:29:27,568 - INFO - Playwright Mortgage Scraper completed successfully
+2026-02-13 19:29:27,568 - INFO - Playwright Mortgage Scraper finished
+2026-02-13 19:32:39,526 - INFO - Playwright Mortgage Scraper started
+2026-02-13 19:34:15,051 - ERROR - Playwright Scraper error: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator("a.block.group") to be visible
+    123 × locator resolved to 280 elements. Proceeding with the first one: <a class="block group" href="https://excesselite.com/boards/alabama-73bc0f56-2df1-4def-9f37-512dfbff99f1/pins/2408">\u21b5              </a>
+Traceback (most recent call last):
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\main.py", line 51, in main
+    run_playwright_scraper()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 287, in run_playwright_scraper
+    main()
+    ~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 270, in main
+    data = scrape_counties(page)
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 195, in scrape_counties
+    page.wait_for_selector("a.block.group", timeout=60000)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\sync_api\_generated.py", line 8217, in wait_for_selector
+    self._sync(
+    ~~~~~~~~~~^
+        self._impl_obj.wait_for_selector(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            selector=selector, timeout=timeout, state=state, strict=strict
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        )
+        ^
+    )
+    ^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_page.py", line 419, in wait_for_selector
+    return await self._main_frame.wait_for_selector(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_frame.py", line 369, in wait_for_selector
+    await self._channel.send(
+        "waitForSelector", self._timeout, locals_to_params(locals())
+    )
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TimeoutError: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator("a.block.group") to be visible
+    123 × locator resolved to 280 elements. Proceeding with the first one: <a class="block group" href="https://excesselite.com/boards/alabama-73bc0f56-2df1-4def-9f37-512dfbff99f1/pins/2408">\u21b5              </a>
+
+2026-02-13 19:34:15,057 - INFO - Playwright Mortgage Scraper finished
+2026-02-13 19:41:52,197 - INFO - Playwright Mortgage Scraper started
+2026-02-13 19:43:09,319 - INFO - Playwright Mortgage Scraper completed successfully
+2026-02-13 19:43:09,319 - INFO - Playwright Mortgage Scraper finished
+2026-02-13 22:39:49,044 - INFO - Playwright Mortgage Scraper started
+2026-02-13 22:57:12,198 - INFO - Playwright Mortgage Scraper completed successfully
+2026-02-13 22:57:12,199 - INFO - Playwright Mortgage Scraper finished
+2026-02-13 23:50:37,273 - INFO - Playwright Mortgage Scraper started
+2026-02-13 23:51:01,996 - ERROR - Playwright Scraper error: Event loop is closed! Is Playwright already stopped?
+Traceback (most recent call last):
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\main.py", line 51, in main
+    run_playwright_scraper()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 356, in run_playwright_scraper
+    main()
+    ~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 317, in main
+    states = get_all_states(page)
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 146, in get_all_states
+    page.goto(BASE_URL, wait_until="domcontentloaded")
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\sync_api\_generated.py", line 9054, in goto
+    self._sync(
+    ~~~~~~~~~~^
+        self._impl_obj.goto(
+        ^^^^^^^^^^^^^^^^^^^^
+            url=url, timeout=timeout, waitUntil=wait_until, referer=referer
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        )
+        ^
+    )
+    ^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_sync_base.py", line 104, in _sync
+    raise Error("Event loop is closed! Is Playwright already stopped?")
+playwright._impl._errors.Error: Event loop is closed! Is Playwright already stopped?
+2026-02-13 23:51:01,998 - INFO - Playwright Mortgage Scraper finished
+2026-02-14 00:02:46,179 - INFO - Playwright Mortgage Scraper started
+2026-02-14 00:04:17,002 - ERROR - Playwright Scraper error: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator("a.block.group") to be visible
+Traceback (most recent call last):
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\main.py", line 51, in main
+    run_playwright_scraper()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 374, in run_playwright_scraper
+    main()
+    ~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 327, in main
+    states = get_all_states(page)
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 164, in get_all_states
+    page.wait_for_selector("a.block.group", timeout=60000)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\sync_api\_generated.py", line 8217, in wait_for_selector
+    self._sync(
+    ~~~~~~~~~~^
+        self._impl_obj.wait_for_selector(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            selector=selector, timeout=timeout, state=state, strict=strict
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        )
+        ^
+    )
+    ^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_page.py", line 419, in wait_for_selector
+    return await self._main_frame.wait_for_selector(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_frame.py", line 369, in wait_for_selector
+    await self._channel.send(
+        "waitForSelector", self._timeout, locals_to_params(locals())
+    )
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TimeoutError: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator("a.block.group") to be visible
+
+2026-02-14 00:04:17,006 - INFO - Playwright Mortgage Scraper finished
+2026-02-14 00:09:40,525 - INFO - Playwright Mortgage Scraper started
+2026-02-14 00:11:02,945 - ERROR - Playwright Scraper error: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator("a[href*='/boards/']") to be visible
+    121 × locator resolved to 124 elements. Proceeding with the first one: <a href="https://excesselite.com/boards/alabama-73bc0f56-2df1-4def-9f37-512dfbff99f1/pins/2458">Mobile</a>
+Traceback (most recent call last):
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\main.py", line 51, in main
+    run_playwright_scraper()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 366, in run_playwright_scraper
+    main()
+    ~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 319, in main
+    states = get_all_states(page)
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 147, in get_all_states
+    page.wait_for_selector("a[href*='/boards/']", timeout=60000)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\sync_api\_generated.py", line 8217, in wait_for_selector
+    self._sync(
+    ~~~~~~~~~~^
+        self._impl_obj.wait_for_selector(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            selector=selector, timeout=timeout, state=state, strict=strict
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        )
+        ^
+    )
+    ^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_page.py", line 419, in wait_for_selector
+    return await self._main_frame.wait_for_selector(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_frame.py", line 369, in wait_for_selector
+    await self._channel.send(
+        "waitForSelector", self._timeout, locals_to_params(locals())
+    )
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TimeoutError: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator("a[href*='/boards/']") to be visible
+    121 × locator resolved to 124 elements. Proceeding with the first one: <a href="https://excesselite.com/boards/alabama-73bc0f56-2df1-4def-9f37-512dfbff99f1/pins/2458">Mobile</a>
+
+2026-02-14 00:11:02,948 - INFO - Playwright Mortgage Scraper finished
+2026-02-14 00:13:21,649 - INFO - Playwright Mortgage Scraper started
+2026-02-14 00:18:45,031 - ERROR - Playwright Scraper error: Event loop is closed! Is Playwright already stopped?
+Traceback (most recent call last):
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\main.py", line 51, in main
+    run_playwright_scraper()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 367, in run_playwright_scraper
+    main()
+    ~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 356, in main
+    browser.close()
+    ~~~~~~~~~~~~~^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\sync_api\_generated.py", line 14339, in close
+    return mapping.from_maybe_impl(self._sync(self._impl_obj.close(reason=reason)))
+                                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_sync_base.py", line 104, in _sync
+    raise Error("Event loop is closed! Is Playwright already stopped?")
+playwright._impl._errors.Error: Event loop is closed! Is Playwright already stopped?
+2026-02-14 00:18:45,033 - INFO - Playwright Mortgage Scraper finished
+2026-02-14 00:18:49,434 - INFO - Playwright Mortgage Scraper started
+2026-02-14 00:19:06,211 - ERROR - Playwright Scraper error: Login failed — still on login page
+Traceback (most recent call last):
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\main.py", line 51, in main
+    run_playwright_scraper()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 367, in run_playwright_scraper
+    main()
+    ~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 316, in main
+    login(page)
+    ~~~~~^^^^^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 119, in login
+    raise Exception("Login failed — still on login page")
+Exception: Login failed — still on login page
+2026-02-14 00:19:06,215 - INFO - Playwright Mortgage Scraper finished
+2026-02-14 00:19:11,394 - INFO - Playwright Mortgage Scraper started
+2026-02-14 00:19:22,580 - ERROR - Playwright Scraper error: Target page, context or browser has been closed
+Traceback (most recent call last):
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\main.py", line 51, in main
+    run_playwright_scraper()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 367, in run_playwright_scraper
+    main()
+    ~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 316, in main
+    login(page)
+    ~~~~~^^^^^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 115, in login
+    page.wait_for_load_state("networkidle", timeout=60000)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\sync_api\_generated.py", line 9152, in wait_for_load_state
+    self._sync(self._impl_obj.wait_for_load_state(state=state, timeout=timeout))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_page.py", line 572, in wait_for_load_state
+    return await self._main_frame.wait_for_load_state(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_frame.py", line 273, in wait_for_load_state
+    return await self._wait_for_load_state_impl(state, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_frame.py", line 301, in _wait_for_load_state_impl
+    await waiter.result()
+playwright._impl._errors.Error: Target page, context or browser has been closed
+2026-02-14 00:19:22,583 - INFO - Playwright Mortgage Scraper finished
+2026-02-14 00:19:26,431 - INFO - Playwright Mortgage Scraper started
+2026-02-16 22:39:11,006 - INFO - Playwright Mortgage Scraper started
+2026-02-16 22:40:59,786 - ERROR - Playwright Scraper error: Event loop is closed! Is Playwright already stopped?
+Traceback (most recent call last):
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\main.py", line 51, in main
+    run_playwright_scraper()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 367, in run_playwright_scraper
+    main()
+    ~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 356, in main
+    browser.close()
+    ~~~~~~~~~~~~~^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\sync_api\_generated.py", line 14339, in close
+    return mapping.from_maybe_impl(self._sync(self._impl_obj.close(reason=reason)))
+                                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_sync_base.py", line 104, in _sync
+    raise Error("Event loop is closed! Is Playwright already stopped?")
+playwright._impl._errors.Error: Event loop is closed! Is Playwright already stopped?
+2026-02-16 22:40:59,788 - INFO - Playwright Mortgage Scraper finished
+2026-02-16 22:45:28,851 - INFO - Playwright Mortgage Scraper started
+2026-02-18 09:48:20,195 - INFO - Playwright Mortgage Scraper started
+2026-02-18 09:48:46,369 - ERROR - Playwright Scraper error: Page.click: Target page, context or browser has been closed
+Call log:
+  - waiting for locator("input[type='submit']")
+    - locator resolved to <input type="submit" name="commit" value="Log in" data-disable-with="Log in" class="button button-primary button-block"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <section class="signin section illustration-section-01">…</section> intercepts pointer events
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <section class="signin section illustration-section-01">…</section> intercepts pointer events
+    - retrying click action
+      - waiting 100ms
+    8 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <section class="signin section illustration-section-01">…</section> intercepts pointer events
+    - retrying click action
+      - waiting 500ms
+Traceback (most recent call last):
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\main.py", line 51, in main
+    run_playwright_scraper()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 373, in run_playwright_scraper
+    main()
+    ~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 322, in main
+    login(page)
+    ~~~~~^^^^^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 112, in login
+    page.click("input[type='submit']")
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\sync_api\_generated.py", line 9962, in click
+    self._sync(
+    ~~~~~~~~~~^
+        self._impl_obj.click(
+        ^^^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+        )
+        ^
+    )
+    ^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_page.py", line 854, in click
+    return await self._main_frame._click(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_frame.py", line 566, in _click
+    await self._channel.send("click", self._timeout, locals_to_params(locals()))
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TargetClosedError: Page.click: Target page, context or browser has been closed
+Call log:
+  - waiting for locator("input[type='submit']")
+    - locator resolved to <input type="submit" name="commit" value="Log in" data-disable-with="Log in" class="button button-primary button-block"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <section class="signin section illustration-section-01">…</section> intercepts pointer events
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <section class="signin section illustration-section-01">…</section> intercepts pointer events
+    - retrying click action
+      - waiting 100ms
+    8 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <section class="signin section illustration-section-01">…</section> intercepts pointer events
+    - retrying click action
+      - waiting 500ms
+
+2026-02-18 09:48:46,373 - INFO - Playwright Mortgage Scraper finished
+2026-02-18 09:49:31,825 - INFO - Playwright Mortgage Scraper started
+2026-02-18 09:49:52,403 - ERROR - Playwright Scraper error: Login failed — still on login page
+Traceback (most recent call last):
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\main.py", line 51, in main
+    run_playwright_scraper()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 373, in run_playwright_scraper
+    main()
+    ~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 322, in main
+    login(page)
+    ~~~~~^^^^^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 119, in login
+    raise Exception("Login failed — still on login page")
+Exception: Login failed — still on login page
+2026-02-18 09:49:52,406 - INFO - Playwright Mortgage Scraper finished
+2026-02-18 09:50:06,170 - INFO - Playwright Mortgage Scraper started
+2026-02-18 09:50:29,312 - ERROR - Playwright Scraper error: Page.wait_for_selector: Target page, context or browser has been closed
+Call log:
+  - waiting for locator("input[name='user[email]']") to be visible
+Traceback (most recent call last):
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\main.py", line 51, in main
+    run_playwright_scraper()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 373, in run_playwright_scraper
+    main()
+    ~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 322, in main
+    login(page)
+    ~~~~~^^^^^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 100, in login
+    page.wait_for_selector("input[name='user[email]']", timeout=60000)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\sync_api\_generated.py", line 8217, in wait_for_selector
+    self._sync(
+    ~~~~~~~~~~^
+        self._impl_obj.wait_for_selector(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            selector=selector, timeout=timeout, state=state, strict=strict
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        )
+        ^
+    )
+    ^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_page.py", line 419, in wait_for_selector
+    return await self._main_frame.wait_for_selector(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_frame.py", line 369, in wait_for_selector
+    await self._channel.send(
+        "waitForSelector", self._timeout, locals_to_params(locals())
+    )
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TargetClosedError: Page.wait_for_selector: Target page, context or browser has been closed
+Call log:
+  - waiting for locator("input[name='user[email]']") to be visible
+
+2026-02-18 09:50:29,316 - INFO - Playwright Mortgage Scraper finished
+2026-02-18 09:51:57,308 - INFO - Playwright Mortgage Scraper started
+2026-02-18 19:07:37,997 - INFO - Playwright Mortgage Scraper started
+2026-02-18 19:07:43,719 - ERROR - Playwright Scraper error: Page.goto: net::ERR_ABORTED; maybe frame was detached?
+Call log:
+  - navigating to "https://excesselite.com/login", waiting until "domcontentloaded"
+Traceback (most recent call last):
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\main.py", line 51, in main
+    run_playwright_scraper()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 396, in run_playwright_scraper
+    main()
+    ~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 345, in main
+    login(page)
+    ~~~~~^^^^^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 99, in login
+    page.goto(LOGIN_URL, wait_until="domcontentloaded", timeout=60000)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\sync_api\_generated.py", line 9054, in goto
+    self._sync(
+    ~~~~~~~~~~^
+        self._impl_obj.goto(
+        ^^^^^^^^^^^^^^^^^^^^
+            url=url, timeout=timeout, waitUntil=wait_until, referer=referer
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        )
+        ^
+    )
+    ^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_page.py", line 552, in goto
+    return await self._main_frame.goto(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_frame.py", line 153, in goto
+    await self._channel.send(
+        "goto", self._navigation_timeout, locals_to_params(locals())
+    )
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Page.goto: net::ERR_ABORTED; maybe frame was detached?
+Call log:
+  - navigating to "https://excesselite.com/login", waiting until "domcontentloaded"
+
+2026-02-18 19:07:43,722 - INFO - Playwright Mortgage Scraper finished
+2026-02-18 19:07:48,776 - INFO - Playwright Mortgage Scraper started
+2026-02-18 19:08:02,032 - ERROR - Playwright Scraper error: Login failed — still on login page
+Traceback (most recent call last):
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\main.py", line 51, in main
+    run_playwright_scraper()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 396, in run_playwright_scraper
+    main()
+    ~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 345, in main
+    login(page)
+    ~~~~~^^^^^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 121, in login
+    raise Exception("Login failed — still on login page")
+Exception: Login failed — still on login page
+2026-02-18 19:08:02,036 - INFO - Playwright Mortgage Scraper finished
+2026-02-18 19:09:12,517 - INFO - Playwright Mortgage Scraper started
+2026-02-18 19:12:24,259 - INFO - Playwright Mortgage Scraper started
+2026-02-18 19:13:04,003 - ERROR - Playwright Scraper error: Page.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("input[type='submit']")
+    - locator resolved to <input type="submit" name="commit" value="Log in" data-disable-with="Log in" class="button button-primary button-block"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <section class="signin section illustration-section-01">…</section> intercepts pointer events
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <section class="signin section illustration-section-01">…</section> intercepts pointer events
+    - retrying click action
+      - waiting 100ms
+    53 × waiting for element to be visible, enabled and stable
+       - element is visible, enabled and stable
+       - scrolling into view if needed
+       - done scrolling
+       - <section class="signin section illustration-section-01">…</section> intercepts pointer events
+     - retrying click action
+       - waiting 500ms
+Traceback (most recent call last):
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\main.py", line 51, in main
+    run_playwright_scraper()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper1.py", line 245, in run_playwright_scraper
+    main()
+    ~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper1.py", line 201, in main
+    login(page)
+    ~~~~~^^^^^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper1.py", line 83, in login
+    page.click("input[type='submit']")
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\sync_api\_generated.py", line 9962, in click
+    self._sync(
+    ~~~~~~~~~~^
+        self._impl_obj.click(
+        ^^^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+        )
+        ^
+    )
+    ^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_page.py", line 854, in click
+    return await self._main_frame._click(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_frame.py", line 566, in _click
+    await self._channel.send("click", self._timeout, locals_to_params(locals()))
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TimeoutError: Page.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("input[type='submit']")
+    - locator resolved to <input type="submit" name="commit" value="Log in" data-disable-with="Log in" class="button button-primary button-block"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <section class="signin section illustration-section-01">…</section> intercepts pointer events
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <section class="signin section illustration-section-01">…</section> intercepts pointer events
+    - retrying click action
+      - waiting 100ms
+    53 × waiting for element to be visible, enabled and stable
+       - element is visible, enabled and stable
+       - scrolling into view if needed
+       - done scrolling
+       - <section class="signin section illustration-section-01">…</section> intercepts pointer events
+     - retrying click action
+       - waiting 500ms
+
+2026-02-18 19:13:04,008 - INFO - Playwright Mortgage Scraper finished
+2026-02-18 19:15:01,875 - ERROR - Playwright Scraper error: Event loop is closed! Is Playwright already stopped?
+Traceback (most recent call last):
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\main.py", line 51, in main
+    run_playwright_scraper()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 396, in run_playwright_scraper
+    main()
+    ~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 385, in main
+    browser.close()
+    ~~~~~~~~~~~~~^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\sync_api\_generated.py", line 14339, in close
+    return mapping.from_maybe_impl(self._sync(self._impl_obj.close(reason=reason)))
+                                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_sync_base.py", line 104, in _sync
+    raise Error("Event loop is closed! Is Playwright already stopped?")
+playwright._impl._errors.Error: Event loop is closed! Is Playwright already stopped?
+2026-02-18 19:15:01,877 - INFO - Playwright Mortgage Scraper finished
+2026-02-18 19:15:11,965 - INFO - Playwright Mortgage Scraper started
+2026-02-18 19:15:48,333 - ERROR - Playwright Scraper error: Page.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("input[type='submit']")
+    - locator resolved to <input type="submit" name="commit" value="Log in" data-disable-with="Log in" class="button button-primary button-block"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <section class="signin section illustration-section-01">…</section> intercepts pointer events
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <section class="signin section illustration-section-01">…</section> intercepts pointer events
+    - retrying click action
+      - waiting 100ms
+    54 × waiting for element to be visible, enabled and stable
+       - element is visible, enabled and stable
+       - scrolling into view if needed
+       - done scrolling
+       - <section class="signin section illustration-section-01">…</section> intercepts pointer events
+     - retrying click action
+       - waiting 500ms
+Traceback (most recent call last):
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\main.py", line 51, in main
+    run_playwright_scraper()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper1.py", line 245, in run_playwright_scraper
+    main()
+    ~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper1.py", line 201, in main
+    login(page)
+    ~~~~~^^^^^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper1.py", line 83, in login
+    page.click("input[type='submit']")
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\sync_api\_generated.py", line 9962, in click
+    self._sync(
+    ~~~~~~~~~~^
+        self._impl_obj.click(
+        ^^^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+        )
+        ^
+    )
+    ^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_page.py", line 854, in click
+    return await self._main_frame._click(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_frame.py", line 566, in _click
+    await self._channel.send("click", self._timeout, locals_to_params(locals()))
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TimeoutError: Page.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("input[type='submit']")
+    - locator resolved to <input type="submit" name="commit" value="Log in" data-disable-with="Log in" class="button button-primary button-block"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <section class="signin section illustration-section-01">…</section> intercepts pointer events
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <section class="signin section illustration-section-01">…</section> intercepts pointer events
+    - retrying click action
+      - waiting 100ms
+    54 × waiting for element to be visible, enabled and stable
+       - element is visible, enabled and stable
+       - scrolling into view if needed
+       - done scrolling
+       - <section class="signin section illustration-section-01">…</section> intercepts pointer events
+     - retrying click action
+       - waiting 500ms
+
+2026-02-18 19:15:48,336 - INFO - Playwright Mortgage Scraper finished
+2026-02-18 19:19:12,707 - INFO - Playwright Mortgage Scraper started
+2026-02-18 19:20:19,878 - ERROR - Playwright Scraper error: Event loop is closed! Is Playwright already stopped?
+Traceback (most recent call last):
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\main.py", line 51, in main
+    run_playwright_scraper()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 396, in run_playwright_scraper
+    main()
+    ~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 385, in main
+    browser.close()
+    ~~~~~~~~~~~~~^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\sync_api\_generated.py", line 14339, in close
+    return mapping.from_maybe_impl(self._sync(self._impl_obj.close(reason=reason)))
+                                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_sync_base.py", line 104, in _sync
+    raise Error("Event loop is closed! Is Playwright already stopped?")
+playwright._impl._errors.Error: Event loop is closed! Is Playwright already stopped?
+2026-02-18 19:20:19,887 - INFO - Playwright Mortgage Scraper finished
+2026-02-18 19:21:22,943 - INFO - Playwright Mortgage Scraper started
+2026-02-18 19:21:58,018 - ERROR - Playwright Scraper error: Page.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("input[type='submit']")
+    - locator resolved to <input type="submit" name="commit" value="Log in" data-disable-with="Log in" class="button button-primary button-block"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <section class="signin section illustration-section-01">…</section> intercepts pointer events
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <section class="signin section illustration-section-01">…</section> intercepts pointer events
+    - retrying click action
+      - waiting 100ms
+    54 × waiting for element to be visible, enabled and stable
+       - element is visible, enabled and stable
+       - scrolling into view if needed
+       - done scrolling
+       - <section class="signin section illustration-section-01">…</section> intercepts pointer events
+     - retrying click action
+       - waiting 500ms
+Traceback (most recent call last):
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\main.py", line 51, in main
+    run_playwright_scraper()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 244, in run_playwright_scraper
+    main()
+    ~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 201, in main
+    login(page)
+    ~~~~~^^^^^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 83, in login
+    page.click("input[type='submit']")
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\sync_api\_generated.py", line 9962, in click
+    self._sync(
+    ~~~~~~~~~~^
+        self._impl_obj.click(
+        ^^^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+        )
+        ^
+    )
+    ^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_page.py", line 854, in click
+    return await self._main_frame._click(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_frame.py", line 566, in _click
+    await self._channel.send("click", self._timeout, locals_to_params(locals()))
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TimeoutError: Page.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("input[type='submit']")
+    - locator resolved to <input type="submit" name="commit" value="Log in" data-disable-with="Log in" class="button button-primary button-block"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <section class="signin section illustration-section-01">…</section> intercepts pointer events
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <section class="signin section illustration-section-01">…</section> intercepts pointer events
+    - retrying click action
+      - waiting 100ms
+    54 × waiting for element to be visible, enabled and stable
+       - element is visible, enabled and stable
+       - scrolling into view if needed
+       - done scrolling
+       - <section class="signin section illustration-section-01">…</section> intercepts pointer events
+     - retrying click action
+       - waiting 500ms
+
+2026-02-18 19:21:58,022 - INFO - Playwright Mortgage Scraper finished
+2026-02-18 19:24:51,498 - INFO - Playwright Mortgage Scraper started
+2026-02-18 19:25:00,947 - ERROR - Playwright Scraper error: Login failed
+Traceback (most recent call last):
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\main.py", line 51, in main
+    run_playwright_scraper()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 228, in run_playwright_scraper
+    main()
+    ~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 183, in main
+    login(page)
+    ~~~~~^^^^^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 59, in login
+    raise Exception("Login failed")
+Exception: Login failed
+2026-02-18 19:25:00,948 - INFO - Playwright Mortgage Scraper finished
+2026-02-18 19:28:17,921 - INFO - Playwright Mortgage Scraper started
+2026-02-18 19:28:26,857 - ERROR - Playwright Scraper error: Login failed
+Traceback (most recent call last):
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\main.py", line 51, in main
+    run_playwright_scraper()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 228, in run_playwright_scraper
+    main()
+    ~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 183, in main
+    login(page)
+    ~~~~~^^^^^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 59, in login
+    raise Exception("Login failed")
+Exception: Login failed
+2026-02-18 19:28:26,859 - INFO - Playwright Mortgage Scraper finished
+2026-02-18 19:32:25,724 - INFO - Playwright Mortgage Scraper started
+2026-02-18 19:33:40,710 - ERROR - Playwright Scraper error: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator("a[href^='/board_data/']") to be visible
+Traceback (most recent call last):
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\main.py", line 29, in main
+    run_playwright_scraper()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 242, in run_playwright_scraper
+    main()
+    ~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 201, in main
+    all_states = get_all_states(page)
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 80, in get_all_states
+    page.wait_for_selector("a[href^='/board_data/']", timeout=60000)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\sync_api\_generated.py", line 8217, in wait_for_selector
+    self._sync(
+    ~~~~~~~~~~^
+        self._impl_obj.wait_for_selector(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            selector=selector, timeout=timeout, state=state, strict=strict
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        )
+        ^
+    )
+    ^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_page.py", line 419, in wait_for_selector
+    return await self._main_frame.wait_for_selector(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_frame.py", line 369, in wait_for_selector
+    await self._channel.send(
+        "waitForSelector", self._timeout, locals_to_params(locals())
+    )
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TimeoutError: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator("a[href^='/board_data/']") to be visible
+
+2026-02-18 19:33:40,712 - INFO - Playwright Mortgage Scraper finished
+2026-02-18 19:35:13,117 - INFO - Playwright Mortgage Scraper started
+2026-02-18 19:36:46,017 - ERROR - Playwright Scraper error: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator("div[data-interactive-map-target='statesList']") to be visible
+Traceback (most recent call last):
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\main.py", line 29, in main
+    run_playwright_scraper()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 245, in run_playwright_scraper
+    main()
+    ~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 206, in main
+    all_states = get_all_states(page)
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 76, in get_all_states
+    page.wait_for_selector("div[data-interactive-map-target='statesList']", timeout=60000)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\sync_api\_generated.py", line 8217, in wait_for_selector
+    self._sync(
+    ~~~~~~~~~~^
+        self._impl_obj.wait_for_selector(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            selector=selector, timeout=timeout, state=state, strict=strict
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        )
+        ^
+    )
+    ^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_page.py", line 419, in wait_for_selector
+    return await self._main_frame.wait_for_selector(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_frame.py", line 369, in wait_for_selector
+    await self._channel.send(
+        "waitForSelector", self._timeout, locals_to_params(locals())
+    )
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TimeoutError: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator("div[data-interactive-map-target='statesList']") to be visible
+
+2026-02-18 19:36:46,019 - INFO - Playwright Mortgage Scraper finished
+2026-02-18 19:39:03,147 - INFO - Playwright Mortgage Scraper started
+2026-02-18 19:39:20,951 - ERROR - Playwright Scraper error: \u274c No states discovered from network traffic
+Traceback (most recent call last):
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\main.py", line 29, in main
+    run_playwright_scraper()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 242, in run_playwright_scraper
+    main()
+    ~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 203, in main
+    all_states = discover_states(page)
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 93, in discover_states
+    raise Exception("\u274c No states discovered from network traffic")
+Exception: \u274c No states discovered from network traffic
+2026-02-18 19:39:20,959 - INFO - Playwright Mortgage Scraper finished
+2026-02-18 19:42:02,675 - INFO - Playwright Mortgage Scraper started
+2026-02-18 19:42:13,436 - ERROR - Playwright Scraper error: \u274c No states found in DOM
+Traceback (most recent call last):
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\main.py", line 29, in main
+    run_playwright_scraper()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 234, in run_playwright_scraper
+    main()
+    ~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 195, in main
+    all_states = discover_states(page)
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 78, in discover_states
+    raise Exception("\u274c No states found in DOM")
+Exception: \u274c No states found in DOM
+2026-02-18 19:42:13,438 - INFO - Playwright Mortgage Scraper finished
+2026-02-18 19:44:13,237 - INFO - Playwright Mortgage Scraper started
+2026-02-18 19:44:51,425 - ERROR - Playwright Scraper error: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://excesselite.com/", waiting until "domcontentloaded"
+Traceback (most recent call last):
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\main.py", line 29, in main
+    run_playwright_scraper()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 241, in run_playwright_scraper
+    main()
+    ~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 202, in main
+    all_states = discover_states(page)
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 71, in discover_states
+    page.goto(BASE_URL, wait_until="domcontentloaded")
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\sync_api\_generated.py", line 9054, in goto
+    self._sync(
+    ~~~~~~~~~~^
+        self._impl_obj.goto(
+        ^^^^^^^^^^^^^^^^^^^^
+            url=url, timeout=timeout, waitUntil=wait_until, referer=referer
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        )
+        ^
+    )
+    ^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_page.py", line 552, in goto
+    return await self._main_frame.goto(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_frame.py", line 153, in goto
+    await self._channel.send(
+        "goto", self._navigation_timeout, locals_to_params(locals())
+    )
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TimeoutError: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://excesselite.com/", waiting until "domcontentloaded"
+
+2026-02-18 19:44:51,428 - INFO - Playwright Mortgage Scraper finished
+2026-02-18 19:51:21,409 - INFO - Playwright Mortgage Scraper started
+2026-02-18 19:52:17,446 - ERROR - Playwright Scraper error: Page.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("text=Mortgage Data")
+Traceback (most recent call last):
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\main.py", line 29, in main
+    run_playwright_scraper()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 239, in run_playwright_scraper
+    main()
+    ~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 200, in main
+    all_states = discover_states(page)
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 76, in discover_states
+    page.click("text=Mortgage Data", force=True)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\sync_api\_generated.py", line 9962, in click
+    self._sync(
+    ~~~~~~~~~~^
+        self._impl_obj.click(
+        ^^^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+        )
+        ^
+    )
+    ^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_page.py", line 854, in click
+    return await self._main_frame._click(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_frame.py", line 566, in _click
+    await self._channel.send("click", self._timeout, locals_to_params(locals()))
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TimeoutError: Page.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("text=Mortgage Data")
+
+2026-02-18 19:52:17,449 - INFO - Playwright Mortgage Scraper finished
+2026-02-18 19:52:40,695 - INFO - Playwright Mortgage Scraper started
+2026-02-18 19:53:32,281 - ERROR - Playwright Scraper error: Page.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("text=Mortgage Data")
+Traceback (most recent call last):
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\main.py", line 29, in main
+    run_playwright_scraper()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 239, in run_playwright_scraper
+    main()
+    ~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 200, in main
+    all_states = discover_states(page)
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 76, in discover_states
+    page.click("text=Mortgage Data", force=True)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\sync_api\_generated.py", line 9962, in click
+    self._sync(
+    ~~~~~~~~~~^
+        self._impl_obj.click(
+        ^^^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+        )
+        ^
+    )
+    ^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_page.py", line 854, in click
+    return await self._main_frame._click(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_frame.py", line 566, in _click
+    await self._channel.send("click", self._timeout, locals_to_params(locals()))
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TimeoutError: Page.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("text=Mortgage Data")
+
+2026-02-18 19:53:32,283 - INFO - Playwright Mortgage Scraper finished
+2026-02-18 19:56:05,079 - INFO - Playwright Mortgage Scraper started
+2026-02-18 19:59:22,097 - INFO - Playwright Mortgage Scraper completed successfully
+2026-02-18 19:59:22,097 - INFO - Playwright Mortgage Scraper finished
+2026-02-18 20:00:38,482 - INFO - Playwright Mortgage Scraper started
+2026-02-18 20:01:17,447 - INFO - Playwright Mortgage Scraper completed successfully
+2026-02-18 20:01:17,448 - INFO - Playwright Mortgage Scraper finished
+2026-02-18 20:04:15,224 - INFO - Playwright Mortgage Scraper started
+2026-02-18 20:09:53,990 - INFO - Playwright Mortgage Scraper completed successfully
+2026-02-18 20:09:53,991 - INFO - Playwright Mortgage Scraper finished
+2026-02-18 20:21:56,114 - INFO - Playwright Mortgage Scraper started
+2026-02-18 20:22:59,864 - ERROR - Playwright Scraper error: [Errno 13] Permission denied: 'mortgage_leads.csv'
+Traceback (most recent call last):
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\main.py", line 29, in main
+    run_playwright_scraper()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 296, in run_playwright_scraper
+    main()
+    ~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 282, in main
+    save_to_csv(all_data)
+    ~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper.py", line 210, in save_to_csv
+    df.to_csv(OUTPUT_FILE, index=False)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pandas\core\generic.py", line 3988, in to_csv
+    return DataFrameRenderer(formatter).to_csv(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        path_or_buf,
+        ^^^^^^^^^^^^
+    ...<14 lines>...
+        storage_options=storage_options,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pandas\io\formats\format.py", line 1025, in to_csv
+    csv_formatter.save()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pandas\io\formats\csvs.py", line 251, in save
+    with get_handle(
+         ~~~~~~~~~~^
+        self.filepath_or_buffer,
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        storage_options=self.storage_options,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ) as handles:
+    ^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pandas\io\common.py", line 926, in get_handle
+    handle = open(
+        handle,
+    ...<3 lines>...
+        newline="",
+    )
+PermissionError: [Errno 13] Permission denied: 'mortgage_leads.csv'
+2026-02-18 20:22:59,877 - INFO - Playwright Mortgage Scraper finished
+2026-02-18 20:24:24,823 - INFO - Playwright Mortgage Scraper started
+2026-02-18 20:25:34,153 - INFO - Playwright Mortgage Scraper completed successfully
+2026-02-18 20:25:34,154 - INFO - Playwright Mortgage Scraper finished
+2026-02-18 20:30:23,822 - INFO - Playwright Mortgage Scraper started
+2026-02-18 20:31:05,538 - INFO - Playwright Mortgage Scraper completed successfully
+2026-02-18 20:31:05,538 - INFO - Playwright Mortgage Scraper finished
+2026-02-18 20:34:06,112 - INFO - Playwright Mortgage Scraper started
+2026-02-18 21:15:33,553 - INFO - Playwright Mortgage Scraper started
+2026-02-18 21:16:05,291 - ERROR - Playwright Scraper error: \u274c No matching states found
+Traceback (most recent call last):
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\main.py", line 29, in main
+    run_playwright_scraper()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper1.py", line 305, in run_playwright_scraper
+    main()
+    ~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper1.py", line 267, in main
+    raise Exception("\u274c No matching states found")
+Exception: \u274c No matching states found
+2026-02-18 21:16:05,296 - INFO - Playwright Mortgage Scraper finished
+2026-02-18 21:16:38,284 - INFO - Playwright Mortgage Scraper started
+2026-02-18 21:18:12,992 - INFO - Playwright Mortgage Scraper completed successfully
+2026-02-18 21:18:12,992 - INFO - Playwright Mortgage Scraper finished
+2026-02-18 21:21:13,067 - INFO - Playwright Mortgage Scraper started
+2026-02-18 21:21:51,327 - INFO - Playwright Mortgage Scraper completed successfully
+2026-02-18 21:21:51,327 - INFO - Playwright Mortgage Scraper finished
+2026-02-18 21:38:28,216 - INFO - Playwright Mortgage Scraper started
+2026-02-18 21:38:43,917 - ERROR - Playwright Scraper error: Target page, context or browser has been closed
+Traceback (most recent call last):
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\main.py", line 29, in main
+    run_playwright_scraper()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper1.py", line 268, in run_playwright_scraper
+    main()
+    ~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper1.py", line 215, in main
+    login(page)
+    ~~~~~^^^^^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\states\arizona\yumacounty\scrapers\scraper1.py", line 76, in login
+    page.wait_for_load_state("domcontentloaded", timeout=90000)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\sync_api\_generated.py", line 9152, in wait_for_load_state
+    self._sync(self._impl_obj.wait_for_load_state(state=state, timeout=timeout))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_page.py", line 572, in wait_for_load_state
+    return await self._main_frame.wait_for_load_state(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_frame.py", line 273, in wait_for_load_state
+    return await self._wait_for_load_state_impl(state, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_frame.py", line 301, in _wait_for_load_state_impl
+    await waiter.result()
+playwright._impl._errors.Error: Target page, context or browser has been closed
+2026-02-18 21:38:43,921 - INFO - Playwright Mortgage Scraper finished
+2026-02-18 21:39:06,360 - INFO - Playwright Mortgage Scraper started
+2026-02-18 21:39:46,660 - INFO - Playwright Mortgage Scraper completed successfully
+2026-02-18 21:39:46,660 - INFO - Playwright Mortgage Scraper finished
+2026-02-19 01:37:33,954 - INFO - Playwright Mortgage Scraper completed successfully
+2026-02-19 01:37:33,985 - INFO - Playwright Mortgage Scraper finished
