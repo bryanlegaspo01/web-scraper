@@ -1,13 +1,9 @@
-<<<<<<< backend_integration
 """Backend API client."""
+
 import time
 from typing import Any, Dict, List, Optional
 
 import requests
-=======
-"""Backend API client"""
-
->>>>>>> main
 
 
 class BackendClient:
@@ -43,7 +39,9 @@ class BackendClient:
         """Submit a batch of lead payloads."""
         return self._request("POST", "/leads/batch", payload=leads)
 
-    def _request(self, method: str, path: str, payload: Optional[Any] = None) -> Dict[str, Any]:
+    def _request(
+        self, method: str, path: str, payload: Optional[Any] = None
+    ) -> Dict[str, Any]:
         headers = {"Accept": "application/json"}
         if self.api_key:
             headers[self.api_key_header] = self.api_key
@@ -83,7 +81,6 @@ class BackendClient:
         except ValueError:
             payload = response.text
 
-<<<<<<< backend_integration
         ok = 200 <= response.status_code < 300
         error: Optional[str] = None
         if not ok:
@@ -91,11 +88,6 @@ class BackendClient:
                 error = payload.get("message") or payload.get("error") or str(payload)
             else:
                 error = str(payload)
-=======
-    def __init__(self, config):
-        self.endpoint = config["endpoint"]
-        self.api_key = config["api_key"]
->>>>>>> main
 
         return {
             "ok": ok,
