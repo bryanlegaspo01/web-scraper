@@ -42,7 +42,11 @@ class ExcessEliteBackendIntegrationTests(unittest.TestCase):
     def test_batch_success(self, scraper_cls, detail_cls, client_cls, config_loader):
         scraper_cls.return_value.scrape.return_value = _scraped_records()
         detail_cls.return_value.scrape.return_value = _lead_rows()
-        detail_cls.output_fieldnames.return_value = ["Case Number", "Property Street", "First Name"]
+        detail_cls.output_fieldnames.return_value = [
+            "Case Number",
+            "Property Street",
+            "First Name",
+        ]
         config_loader.return_value = {
             "endpoint": "https://example.test/api",
             "api_key": "k",
@@ -63,7 +67,9 @@ class ExcessEliteBackendIntegrationTests(unittest.TestCase):
         client_cls.return_value = client
 
         with tempfile.TemporaryDirectory() as temp_dir:
-            result = ExcessEliteMiddlewareScraper(output_dir=temp_dir, dry_run=False).run()
+            result = ExcessEliteMiddlewareScraper(
+                output_dir=temp_dir, dry_run=False
+            ).run()
 
             self.assertEqual(result["counts"]["submitted"], 2)
             self.assertEqual(result["counts"]["failed"], 0)
@@ -74,10 +80,16 @@ class ExcessEliteBackendIntegrationTests(unittest.TestCase):
     @patch("sites.excesselite.scrapers.middleware_scraper.BackendClient")
     @patch("sites.excesselite.scrapers.middleware_scraper.ExcessEliteLeadDetailScraper")
     @patch("sites.excesselite.scrapers.middleware_scraper.ExcessEliteScraper")
-    def test_batch_failure_single_fallback(self, scraper_cls, detail_cls, client_cls, config_loader):
+    def test_batch_failure_single_fallback(
+        self, scraper_cls, detail_cls, client_cls, config_loader
+    ):
         scraper_cls.return_value.scrape.return_value = _scraped_records()
         detail_cls.return_value.scrape.return_value = _lead_rows()
-        detail_cls.output_fieldnames.return_value = ["Case Number", "Property Street", "First Name"]
+        detail_cls.output_fieldnames.return_value = [
+            "Case Number",
+            "Property Street",
+            "First Name",
+        ]
         config_loader.return_value = {
             "endpoint": "https://example.test/api",
             "api_key": "k",
@@ -102,13 +114,27 @@ class ExcessEliteBackendIntegrationTests(unittest.TestCase):
             "error": "batch validation failed",
         }
         client.send_one.side_effect = [
-            {"ok": True, "status_code": 201, "transport_error": False, "auth_error": False, "error": None},
-            {"ok": False, "status_code": 422, "transport_error": False, "auth_error": False, "error": "bad row"},
+            {
+                "ok": True,
+                "status_code": 201,
+                "transport_error": False,
+                "auth_error": False,
+                "error": None,
+            },
+            {
+                "ok": False,
+                "status_code": 422,
+                "transport_error": False,
+                "auth_error": False,
+                "error": "bad row",
+            },
         ]
         client_cls.return_value = client
 
         with tempfile.TemporaryDirectory() as temp_dir:
-            result = ExcessEliteMiddlewareScraper(output_dir=temp_dir, dry_run=False).run()
+            result = ExcessEliteMiddlewareScraper(
+                output_dir=temp_dir, dry_run=False
+            ).run()
             failed_path = Path(temp_dir) / "failed.json"
 
             self.assertEqual(result["counts"]["submitted"], 1)
@@ -122,10 +148,16 @@ class ExcessEliteBackendIntegrationTests(unittest.TestCase):
     @patch("sites.excesselite.scrapers.middleware_scraper.BackendClient")
     @patch("sites.excesselite.scrapers.middleware_scraper.ExcessEliteLeadDetailScraper")
     @patch("sites.excesselite.scrapers.middleware_scraper.ExcessEliteScraper")
-    def test_auth_failure_exits_non_zero(self, scraper_cls, detail_cls, client_cls, config_loader):
+    def test_auth_failure_exits_non_zero(
+        self, scraper_cls, detail_cls, client_cls, config_loader
+    ):
         scraper_cls.return_value.scrape.return_value = _scraped_records()
         detail_cls.return_value.scrape.return_value = _lead_rows()
-        detail_cls.output_fieldnames.return_value = ["Case Number", "Property Street", "First Name"]
+        detail_cls.output_fieldnames.return_value = [
+            "Case Number",
+            "Property Street",
+            "First Name",
+        ]
         config_loader.return_value = {
             "endpoint": "https://example.test/api",
             "api_key": "k",

@@ -41,7 +41,9 @@ class BackendClientTests(unittest.TestCase):
         self.assertEqual(self.client.session.request.call_count, 2)
 
     def test_batch_success(self):
-        self.client.session.request = Mock(return_value=self._response(201, {"created": 2}))
+        self.client.session.request = Mock(
+            return_value=self._response(201, {"created": 2})
+        )
 
         result = self.client.send_batch([{"lead": {}}, {"lead": {}}])
 
@@ -49,7 +51,9 @@ class BackendClientTests(unittest.TestCase):
         self.assertEqual(result["status_code"], 201)
 
     def test_auth_failure(self):
-        self.client.session.request = Mock(return_value=self._response(401, {"message": "unauthorized"}))
+        self.client.session.request = Mock(
+            return_value=self._response(401, {"message": "unauthorized"})
+        )
 
         result = self.client.send_one({"lead": {}})
 

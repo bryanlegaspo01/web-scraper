@@ -1,4 +1,5 @@
 """Map ExcessElite lead rows into Surplus CreateLeadDto payloads."""
+
 import hashlib
 import json
 import re
@@ -71,8 +72,12 @@ def map_excesselite_row_to_create_lead_dto(row: Dict[str, Any]) -> Dict[str, Any
         first_name = "Unknown"
         autofilled.append("contacts[0].first_name")
 
-    surplus_amount = _coerce_amount(_pick(row, "Surplus Amount", "surplus_fund", "amount_available"))
-    if surplus_amount == 0.0 and _pick(row, "Surplus Amount", "surplus_fund", "amount_available"):
+    surplus_amount = _coerce_amount(
+        _pick(row, "Surplus Amount", "surplus_fund", "amount_available")
+    )
+    if surplus_amount == 0.0 and _pick(
+        row, "Surplus Amount", "surplus_fund", "amount_available"
+    ):
         autofilled.append("auction.surplus[0].amount")
 
     dto = {
@@ -130,7 +135,9 @@ def build_dedupe_key(dto: Dict[str, Any]) -> str:
     prop = dto.get("property", {}) or {}
     resources = dto.get("resources", []) or []
 
-    first_resource = resources[0] if resources and isinstance(resources[0], dict) else {}
+    first_resource = (
+        resources[0] if resources and isinstance(resources[0], dict) else {}
+    )
     canonical = {
         "source": (lead.get("source") or "").strip().lower(),
         "case_number": (case.get("case_number") or "").strip().lower(),
