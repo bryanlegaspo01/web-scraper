@@ -9,9 +9,14 @@
     "property_address": { "type": "string" },
     "mailing_address": { "type": "string" },
     "sale_date": { "type": "string", "format": "date" },
-    "sale_amount": { "type": "string" },
+    "sale_amount": { "type": "number" },
     "excess_amount": { "type": "number" },
-    "contact_phone": { "type": "string" },
+    "contact_phone": {
+      "type": "string",
+      "pattern": "^(\\+?1[\\s.-]?)?\\(?\\d{3}\\)?[\\s.-]?\\d{3}[\\s.-]?\\d{4}$",
+      "minLength": 7,
+      "maxLength": 20
+    },
     "status": { "type": "string", "enum": ["New", "Verified", "Claimed"] },
     "scraped_at": { "type": "string", "format": "date-time" }
   },
