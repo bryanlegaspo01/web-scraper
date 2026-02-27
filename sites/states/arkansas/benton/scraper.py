@@ -5,6 +5,7 @@ import os
 import glob
 import pandas as pd
 import yaml
+import urllib.request
 from selenium import webdriver
 from selenium.webdriver.common.by import By
 
@@ -28,20 +29,16 @@ class BentonScraper:
         self._setup_driver()
 
     def _setup_driver(self):
+        """Attaches to an already open Chrome window on port 9222"""
         options = webdriver.ChromeOptions()
-        prefs = {
-            "download.default_directory": self.download_dir,
-            "download.prompt_for_download": False,
-            "download.directory_upgrade": True,
-            "safebrowsing.enabled": True
-        }
-        options.add_experimental_option("prefs", prefs)
-        
-        if self.config['scraper']['headless']:
-            options.add_argument("--headless")
-        options.add_argument(f"user-agent={self.config['scraper']['user_agent']}")
-        
-        self.driver = webdriver.Chrome(options=options)
+        options.add_experimental_option("debuggerAddress", "127.0.0.1:9222")
+
+        try:
+            self.logger.info("🔗 Attaching to existing Chrome window on port 9222...")
+            self.driver = webdriver.Chrome(options=options)
+        except Exception:
+            self.logger.error("❌ Could not attach to Chrome. Check port 9222.")
+            raise
 
     def scrape_cosl(self):
         """Step 1: Download and Parse the State Excel File"""
@@ -50,46 +47,34 @@ class BentonScraper:
         time.sleep(3)
 
         try:
-            # Try to click download link
-            try:
-                link = self.driver.find_element(By.PARTIAL_LINK_TEXT, "Available Excess Proceeds")
-                self.logger.info("Found download link. Clicking...")
-                link.click()
-            except:
-                self.logger.warning("Link not found? Checking if file already exists...")
-
-            if self._wait_for_download():
-                self._process_downloaded_file()
+            link = self.driver.find_element(By.PARTIAL_LINK_TEXT, "Available Excess Proceeds")
+            href = link.get_attribute("href")
+            self.logger.info(f"Found link. Downloading directly via Python: {href}")
+            
+            dest_path = os.path.join(self.download_dir, "excessproceeds.xlsx")
+            urllib.request.urlretrieve(href, dest_path)
+            self.logger.info("✅ Download complete!")
+            
+            self._process_downloaded_file()
             
         except Exception as e:
             self.logger.error(f"Failed to initiate download or process file: {e}")
 
-    def _wait_for_download(self, timeout=60):
-        self.logger.info(f"Waiting up to {timeout}s for download...")
-        end_time = time.time() + timeout
-        
-        while time.time() < end_time:
-            files = glob.glob(os.path.join(self.download_dir, "*.xlsx"))
-            temp_files = glob.glob(os.path.join(self.download_dir, "*.crdownload"))
-            
-            if files and not temp_files:
-                return True
-            time.sleep(1)
-        
-        self.logger.warning("Download timed out.")
-        return False
-
     def _process_downloaded_file(self):
-        """Reads the Excel file with Date Debugging"""
+        """Reads the Excel file and filters for Benton leads with year fallback"""
         try:
-            files = glob.glob(os.path.join(self.download_dir, "*.xlsx"))
+            files = glob.glob(os.path.join(self.download_dir, "*.xls*"))
+            if not files:
+                self.logger.error("No Excel files found!")
+                return
+                
             latest_file = max(files, key=os.path.getctime)
             self.logger.info(f"Processing file: {latest_file}")
             
             df = pd.read_excel(latest_file)
             df.columns = df.columns.str.strip().str.upper()
             
-            # Identify Key Columns
+            # Identify Column Names
             county_col = next((c for c in df.columns if 'COUNTY' in c), None)
             amount_col = next((c for c in df.columns if 'AMOUNT' in c or 'EXCESS' in c), None)
             parcel_col = next((c for c in df.columns if 'PARCEL' in c), None)
@@ -100,30 +85,18 @@ class BentonScraper:
             target_county = self.config['scraper']['county'].upper()
             mask = df[county_col].astype(str).str.upper().str.strip().str.contains(target_county, na=False)
             benton_data = df[mask].copy()
-            self.logger.info(f"Found {len(benton_data)} rows for county '{target_county}'.")
 
-            # --- DATE FILTERING LOGIC ---
+            # Optional Year Filtering with Fallback
             target_year = self.config['scraper'].get('target_year')
-            
             if date_col and not benton_data.empty:
-                # Convert to datetime
                 benton_data[date_col] = pd.to_datetime(benton_data[date_col], errors='coerce')
-                
-                # PRINT DEBUG INFO
-                unique_years = benton_data[date_col].dt.year.dropna().unique()
-                self.logger.info(f"📅 YEARS FOUND IN FILE: {sorted(unique_years)}")
-
                 if target_year:
-                    # Filter specifically for the target year
-                    filtered_data = benton_data[benton_data[date_col].dt.year == target_year]
-                    
-                    if len(filtered_data) == 0:
-                        self.logger.warning(f"⚠️ NO RECORDS FOUND FOR {target_year}!")
-                        self.logger.warning("Returning ALL years so you get data.")
-                        # Fallback: Don't filter if result is 0
+                    filtered_by_year = benton_data[benton_data[date_col].dt.year == target_year]
+                    if not filtered_by_year.empty:
+                        benton_data = filtered_by_year
+                        self.logger.info(f"Filtered for year: {target_year}")
                     else:
-                        benton_data = filtered_data
-                        self.logger.info(f"✅ Filtered to {len(benton_data)} rows from {target_year}.")
+                        self.logger.warning(f"No records found for {target_year}, keeping all years to avoid 0 results.")
 
             # Filter by Amount
             min_amount = self.config['scraper']['min_surplus_amount']
@@ -136,16 +109,75 @@ class BentonScraper:
             self.logger.info(f"Final Count: {len(high_value)} high-value leads.")
 
             for _, row in high_value.iterrows():
-                record = {
+                self.data.append({
                     "parcel_id": row.get(parcel_col, "N/A"),
                     "former_owner": row.get(owner_col, "N/A"),
                     "excess_amount": row.get(amount_col, 0.0),
-                    "sale_date": str(row.get(date_col, "N/A"))
-                }
-                self.data.append(record)
-
+                    "sale_date": str(row.get(date_col, "N/A")),
+                    "property_address": "N/A",
+                    "mailing_address": "N/A",
+                    "sale_amount": "N/A"
+                })
         except Exception as e:
-            self.logger.error(f"Error processing Excel file: {e}")
+            self.logger.error(f"Error processing Excel: {e}")
+
+    def enrich_with_county_data(self):
+        """Step 2: Scrape Detailed Info from ARCountyData Detail Pages"""
+        self.logger.info("Step 2: Enriching leads with ARCountyData...")
+        
+        base_url = "https://www.arcountydata.com/county.asp"
+        self.driver.get(base_url)
+        self.logger.info("🚨 ACTION REQUIRED: Click 'Search Real Estate Records' in browser NOW.")
+        time.sleep(15)
+
+        # Lock in the search page URL dynamically
+        search_page_url = self.driver.current_url
+
+        for record in self.data:
+            parcel_id = record['parcel_id']
+            if parcel_id == "N/A": continue
+
+            try:
+                self.logger.info(f"Searching: {parcel_id}")
+                self.driver.get(search_page_url)
+                time.sleep(2)
+                
+                # 1. Type Parcel and Search
+                try:
+                    search_input = self.driver.find_element(By.XPATH, "//input[contains(@name, 'Parcel')]")
+                    search_input.clear()
+                    search_input.send_keys(parcel_id)
+                    self.driver.find_element(By.XPATH, "//input[@type='submit' or @value='Search']").click()
+                    time.sleep(3)
+                except:
+                    self.logger.warning(f"Search form failed for {parcel_id}")
+                    continue
+
+                # 2. If we land on a RESULTS page, click the first parcel link
+                if "results" in self.driver.current_url.lower():
+                    try:
+                        parcel_link = self.driver.find_element(By.PARTIAL_LINK_TEXT, parcel_id)
+                        parcel_link.click()
+                        time.sleep(3)
+                    except:
+                        self.logger.warning(f"Could not click result link for {parcel_id}")
+                        continue
+
+                # 3. DETAILS Page Scraping
+                try:
+                    record['property_address'] = self.driver.find_element(By.XPATH, "//td[contains(.,'Property Address')]/following-sibling::td").text.strip()
+                except: pass
+
+                try:
+                    record['mailing_address'] = self.driver.find_element(By.XPATH, "//td[contains(.,'Mailing Address')]/following-sibling::td").text.strip()
+                except: pass
+                    
+                try:
+                    record['sale_amount'] = self.driver.find_element(By.XPATH, "//td[contains(.,'Sale Price')]/following-sibling::td").text.strip()
+                except: pass
+
+            except Exception as e:
+                self.logger.error(f"Failed enrichment for {parcel_id}: {e}")
 
     def close(self):
-        self.driver.quit()
+        self.logger.info("Scraping session ended. Reviewing data...")

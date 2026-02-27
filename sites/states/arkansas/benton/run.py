@@ -1,36 +1,35 @@
-import logging
 from .scraper import BentonScraper
 from .serializer import BentonSerializer
 
 def main():
-    print("--- STARTING BENTON PROCESS ---")
+    print("--- STARTING PROCESS ---")
     
     # 1. Initialize Tools
     scraper = BentonScraper()
-    serializer = BentonSerializer(output_dir="data/arkansas/benton/")
+    serializer = BentonSerializer(output_dir="data/arkansas/processed/")
 
     try:
-        # 2. Run the Scraper (Download & Extract)
-        # This will download the Excel, read it, and fill scraper.data
+        # 2. Run Step 1: Download & Extract from State
         scraper.scrape_cosl()
         
-        # 3. Check for Data and Save
+        # 3. Run Step 2: Enrich with County Assessor Data
         if scraper.data:
+            print("\n🔍 Initiating Phase 2: Enriching data with county records...")
+            scraper.enrich_with_county_data()
+            
             count = len(scraper.data)
-            print(f"\n🎉 SUCCESS: Extracted {count} high-value leads from the Excel file.")
+            print(f"\n🎉 SUCCESS: Extracted and enriched {count} high-value leads.")
             
-            # Save as JSON
+            # Save as JSON and CSV
             serializer.save_json(scraper.data)
-            
-            # Save as CSV
             serializer.save_csv(scraper.data)
         else:
-            print("\n⚠️ WARNING: The process finished, but no leads matched your criteria (check min_amount or county name).")
+            print("\n⚠️ WARNING: No leads matched your criteria.")
 
     except Exception as e:
         print(f"\n❌ FATAL ERROR: {e}")
     finally:
-        # 4. Clean up (Close Browser)
+        # 4. Clean up
         scraper.close()
         print("--- FINISHED ---")
 

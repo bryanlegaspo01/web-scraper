@@ -9,7 +9,9 @@
     "property_address": { "type": "string" },
     "mailing_address": { "type": "string" },
     "sale_date": { "type": "string", "format": "date" },
+    "sale_amount": { "type": "string" },
     "excess_amount": { "type": "number" },
+    "contact_phone": { "type": "string" },
     "status": { "type": "string", "enum": ["New", "Verified", "Claimed"] },
     "scraped_at": { "type": "string", "format": "date-time" }
   },
