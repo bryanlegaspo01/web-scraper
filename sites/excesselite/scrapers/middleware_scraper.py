@@ -1,6 +1,7 @@
 import argparse
 import csv
 import io
+import importlib.util
 import json
 import logging
 import os
@@ -14,16 +15,34 @@ from typing import Dict, List, Optional, Set, Tuple
 from urllib.parse import unquote, urljoin
 
 from playwright.sync_api import sync_playwright
+import yaml
+
+REPO_ROOT = Path(__file__).resolve().parents[3]
+if str(REPO_ROOT) not in sys.path:
+    sys.path.append(str(REPO_ROOT))
 
 try:
     from config import BASE_URL, DEFAULT_TIMEOUT, EMAIL, LOGIN_URL, LOGS_DIR, OUTPUT_DIR, PASSWORD, SLOW_MO
-except ModuleNotFoundError:
-    project_dir = Path(__file__).resolve().parent.parent
-    if str(project_dir) not in sys.path:
-        sys.path.append(str(project_dir))
-    from config import BASE_URL, DEFAULT_TIMEOUT, EMAIL, LOGIN_URL, LOGS_DIR, OUTPUT_DIR, PASSWORD, SLOW_MO
-from scrapers.mortgageLeadScraper import collect_mortgage_records
-from scrapers.taxdatascraper import collect_tax_records
+except (ModuleNotFoundError, ImportError):
+    config_path = Path(__file__).resolve().parent.parent / "config.py"
+    spec = importlib.util.spec_from_file_location("excesselite_local_config", config_path)
+    if spec is None or spec.loader is None:
+        raise RuntimeError(f"Unable to load config module at {config_path}")
+    local_config = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(local_config)
+    BASE_URL = local_config.BASE_URL
+    DEFAULT_TIMEOUT = local_config.DEFAULT_TIMEOUT
+    EMAIL = local_config.EMAIL
+    LOGIN_URL = local_config.LOGIN_URL
+    LOGS_DIR = local_config.LOGS_DIR
+    OUTPUT_DIR = local_config.OUTPUT_DIR
+    PASSWORD = local_config.PASSWORD
+    SLOW_MO = local_config.SLOW_MO
+from core.backend.client import BackendClient
+from sites.excesselite.mappers.surplus_api_mapper import (
+    build_dedupe_key,
+    map_excesselite_row_to_create_lead_dto,
+)
 
 DEFAULT_OUTPUT_DIR = OUTPUT_DIR
 DEFAULT_STORAGE_STATE = os.path.join(DEFAULT_OUTPUT_DIR, "excesselite_storage_state.json")
@@ -31,6 +50,8 @@ TARGETS_CSV = "excesselite_intersection_targets.csv"
 AUDIT_JSON = "excesselite_audit.json"
 AUDIT_CSV = "excesselite_audit.csv"
 LEADS_CSV = "excesselite_leads.csv"
+SUBMITTED_JSON = "submitted.json"
+FAILED_JSON = "failed.json"
 
 
 def _require_credentials() -> Tuple[str, str]:
@@ -213,6 +234,38 @@ def _dispatch_targets(targets: List[Dict]) -> None:
     print(f"[middleware] dispatching {len(targets)} intersection targets")
 
 
+def _resolve_env_tokens(value):
+    if isinstance(value, dict):
+        return {key: _resolve_env_tokens(item) for key, item in value.items()}
+    if isinstance(value, list):
+        return [_resolve_env_tokens(item) for item in value]
+    if isinstance(value, str) and value.startswith("${") and value.endswith("}"):
+        return os.getenv(value[2:-1], "")
+    return value
+
+
+def _load_backend_config() -> Dict:
+    config_path = REPO_ROOT / "config" / "backend.yaml"
+    with open(config_path, "r", encoding="utf-8") as config_file:
+        raw = yaml.safe_load(config_file) or {}
+    return _resolve_env_tokens(raw)
+
+
+def _load_collectors():
+    try:
+        from scrapers.mortgageLeadScraper import collect_mortgage_records
+        from scrapers.taxdatascraper import collect_tax_records
+    except ModuleNotFoundError:
+        from sites.excesselite.scrapers.mortgageLeadScraper import collect_mortgage_records
+        from sites.excesselite.scrapers.taxdatascraper import collect_tax_records
+    return collect_mortgage_records, collect_tax_records
+
+
+def _chunked(items: List[Dict], size: int) -> List[List[Dict]]:
+    chunk_size = max(int(size), 1)
+    return [items[index : index + chunk_size] for index in range(0, len(items), chunk_size)]
+
+
 class ExcessEliteScraper:
     """Scrapes counties with lead lists by lead type (mortgage/tax)."""
 
@@ -245,6 +298,7 @@ class ExcessEliteScraper:
         self.state_targets: Dict[str, str] = {}
 
     def scrape(self, requested_states: Optional[List[str]] = None) -> Dict:
+        collect_mortgage_records, collect_tax_records = _load_collectors()
         playwright, browser, context, page, session_mode = self.session_manager.run_with_authenticated_page()
         try:
             selected_states = [state.strip() for state in (requested_states or []) if state and state.strip()]
@@ -572,6 +626,8 @@ class ExcessEliteMiddlewareScraper:
         audit_json_path = os.path.join(self.output_dir, AUDIT_JSON)
         audit_csv_path = os.path.join(self.output_dir, AUDIT_CSV)
         leads_csv_path = os.path.join(self.output_dir, LEADS_CSV)
+        submitted_json_path = os.path.join(self.output_dir, SUBMITTED_JSON)
+        failed_json_path = os.path.join(self.output_dir, FAILED_JSON)
 
         scraper_config = {
             "site": {
@@ -626,6 +682,121 @@ class ExcessEliteMiddlewareScraper:
             lead_rows,
             ExcessEliteLeadDetailScraper.output_fieldnames(),
         )
+
+        backend_config = _load_backend_config()
+        client = BackendClient(backend_config)
+        use_batch = bool(backend_config.get("use_batch", True))
+        batch_size = int(backend_config.get("batch_size", 100))
+        dedupe_enabled = bool(backend_config.get("dedupe_enabled", True))
+
+        raw_rows_count = len(lead_rows)
+        mapped_entries: List[Dict] = []
+        autofilled_rows_count = 0
+        for row in lead_rows:
+            dto = map_excesselite_row_to_create_lead_dto(row)
+            autofilled_fields = (dto.get("_meta") or {}).get("autofilled_fields", [])
+            if autofilled_fields:
+                autofilled_rows_count += 1
+            mapped_entries.append(
+                {
+                    "fingerprint": build_dedupe_key(dto),
+                    "dto": dto,
+                }
+            )
+
+        if dedupe_enabled:
+            seen_fingerprints: Set[str] = set()
+            deduped_entries: List[Dict] = []
+            for item in mapped_entries:
+                fingerprint = item["fingerprint"]
+                if fingerprint in seen_fingerprints:
+                    continue
+                seen_fingerprints.add(fingerprint)
+                deduped_entries.append(item)
+        else:
+            deduped_entries = mapped_entries
+
+        submitted_records: List[Dict] = []
+        failed_records: List[Dict] = []
+
+        if not self.dry_run and deduped_entries:
+            preflight = client._request("GET", "/leads")
+            if not preflight["ok"] and (preflight["transport_error"] or preflight["auth_error"]):
+                raise RuntimeError(
+                    f"Backend preflight failed status={preflight['status_code']} error={preflight['error']}"
+                )
+
+            def _submit_one(entry: Dict, reason: str = "") -> None:
+                payload = {key: value for key, value in entry["dto"].items() if key != "_meta"}
+                result = client.send_one(payload)
+                if result["ok"]:
+                    submitted_records.append(
+                        {
+                            "fingerprint": entry["fingerprint"],
+                            "mode": "single",
+                            "status_code": result["status_code"],
+                        }
+                    )
+                else:
+                    if result["transport_error"] or result["auth_error"]:
+                        raise RuntimeError(
+                            f"Backend single submit failed status={result['status_code']} error={result['error']}"
+                        )
+                    failed_records.append(
+                        {
+                            "fingerprint": entry["fingerprint"],
+                            "payload": payload,
+                            "error": result["error"],
+                            "status_code": result["status_code"],
+                            "mode": "single",
+                            "reason": reason,
+                        }
+                    )
+
+            if use_batch:
+                for batch in _chunked(deduped_entries, batch_size):
+                    payloads = [{key: value for key, value in item["dto"].items() if key != "_meta"} for item in batch]
+                    batch_result = client.send_batch(payloads)
+                    if batch_result["ok"]:
+                        for item in batch:
+                            submitted_records.append(
+                                {
+                                    "fingerprint": item["fingerprint"],
+                                    "mode": "batch",
+                                    "status_code": batch_result["status_code"],
+                                }
+                            )
+                        continue
+
+                    if batch_result["transport_error"] or batch_result["auth_error"]:
+                        raise RuntimeError(
+                            f"Backend batch submit failed status={batch_result['status_code']} error={batch_result['error']}"
+                        )
+
+                    for item in batch:
+                        _submit_one(item, reason="batch_failed_fallback_single")
+            else:
+                for item in deduped_entries:
+                    _submit_one(item)
+
+        with open(submitted_json_path, "w", encoding="utf-8") as submitted_file:
+            json.dump(
+                {
+                    "submitted": submitted_records,
+                    "count": len(submitted_records),
+                },
+                submitted_file,
+                indent=2,
+            )
+        with open(failed_json_path, "w", encoding="utf-8") as failed_file:
+            json.dump(
+                {
+                    "failed": failed_records,
+                    "count": len(failed_records),
+                },
+                failed_file,
+                indent=2,
+            )
 
         audit_rows: List[Dict] = []
         for item in results["tax_only"]:
@@ -684,6 +855,12 @@ class ExcessEliteMiddlewareScraper:
                         "mortgage_only": len(results["mortgage_only"]),
                         "intersection": len(results["intersection_targets"]),
                         "lead_rows": len(lead_rows),
+                        "raw_rows": raw_rows_count,
+                        "mapped_rows": len(mapped_entries),
+                        "autofilled_rows": autofilled_rows_count,
+                        "deduped_rows": len(deduped_entries),
+                        "submitted": len(submitted_records),
+                        "failed": len(failed_records),
                     },
                 },
                 json_file,
@@ -698,18 +875,43 @@ class ExcessEliteMiddlewareScraper:
         print(
             "[middleware] completed "
             f"(tax={len(tax_map)}, mortgage={len(mortgage_map)}, "
-            f"intersection={len(results['intersection_targets'])}, lead_rows={len(lead_rows)})"
+            f"intersection={len(results['intersection_targets'])}, lead_rows={len(lead_rows)}, "
+            f"raw_rows={raw_rows_count}, mapped_rows={len(mapped_entries)}, "
+            f"autofilled_rows={autofilled_rows_count}, deduped_rows={len(deduped_entries)}, "
+            f"submitted={len(submitted_records)}, failed={len(failed_records)})"
+        )
+        self.logger.info(
+            "run_summary=%s",
+            json.dumps(
+                {
+                    "raw_rows": raw_rows_count,
+                    "mapped_rows": len(mapped_entries),
+                    "autofilled_rows": autofilled_rows_count,
+                    "deduped_rows": len(deduped_entries),
+                    "submitted": len(submitted_records),
+                    "failed": len(failed_records),
+                },
+                sort_keys=True,
+            ),
         )
         return {
             "targets_csv": targets_path,
             "audit_json": audit_json_path,
             "audit_csv": audit_csv_path,
             "leads_csv": leads_csv_path,
+            "submitted_json": submitted_json_path,
+            "failed_json": failed_json_path,
             "counts": {
                 "tax": len(tax_map),
                 "mortgage": len(mortgage_map),
                 "intersection": len(results["intersection_targets"]),
                 "lead_rows": len(lead_rows),
+                "raw_rows": raw_rows_count,
+                "mapped_rows": len(mapped_entries),
+                "autofilled_rows": autofilled_rows_count,
+                "deduped_rows": len(deduped_entries),
+                "submitted": len(submitted_records),
+                "failed": len(failed_records),
             },
         }
 

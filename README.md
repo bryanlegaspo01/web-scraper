@@ -75,3 +75,21 @@ python -m sites.states.california.los_angeles.run
 # ExcessElite middleware (from sites/excesselite)
 python run.py --state ohio georgia --dry-run
 ```
+
+## Surplus API Backend (ExcessElite Phase 1)
+
+ExcessElite middleware now supports direct backend submission to the Surplus API:
+
+- Preflight: `GET /leads`
+- Batch write: `POST /leads/batch`
+- Fallback write: `POST /leads` (per-row when batch fails)
+
+Configure `config/backend.yaml` and environment variables:
+
+- `BACKEND_API_URL` (example: `https://surplus-db-mw-9biyd.ondigitalocean.app/api`)
+- `BACKEND_API_KEY`
+- `api_key_header` defaults to `x-api-key`
+- `use_batch` defaults to `true`
+- `batch_size` defaults to `100`
+- `dedupe_enabled` defaults to `true`
+- `placeholder_policy` defaults to `autofill`
