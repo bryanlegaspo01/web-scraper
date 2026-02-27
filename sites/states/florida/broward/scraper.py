@@ -67,8 +67,9 @@ class Scraper(BaseScraper):
                 try:
                     # Click and wait for the AJAX request to complete
                     with page.expect_response(
-                        lambda response: "table/filter" in response.url
-                        and response.status == 200,
+                        lambda response: (
+                            "table/filter" in response.url and response.status == 200
+                        ),
                         timeout=5000,
                     ) as _:
                         next_btn.click()
