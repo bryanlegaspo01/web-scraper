@@ -10,7 +10,7 @@ def run_site(site_path):
         site_path: e.g., 'nevada/clark'
     """
     # Fix: Point directly to sites.{state}.{county}.run
-    module_path = f"sites.{site_path.replace('/', '.')}.run"
+    module_path = f"sites.states.{site_path.replace('/', '.')}.run"
     try:
         module = importlib.import_module(module_path)
         module.main()
@@ -22,7 +22,7 @@ def run_site(site_path):
 def list_sites():
     """List all available sites"""
     # Fix: Path is now projects_root/sites/
-    base_path = Path(__file__).resolve().parent.parent / "sites"
+    base_path = Path(__file__).resolve().parent.parent / "sites" / "states"
     if not base_path.exists():
         print("No sites found.")
         return
