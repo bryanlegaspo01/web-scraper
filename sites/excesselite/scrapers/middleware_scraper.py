@@ -17,6 +17,12 @@ from urllib.parse import unquote, urljoin
 from playwright.sync_api import sync_playwright
 import yaml
 
+from core.backend.client import BackendClient
+from sites.excesselite.mappers.surplus_api_mapper import (
+    build_dedupe_key,
+    map_excesselite_row_to_create_lead_dto,
+)
+
 REPO_ROOT = Path(__file__).resolve().parents[3]
 if str(REPO_ROOT) not in sys.path:
     sys.path.append(str(REPO_ROOT))
@@ -32,22 +38,23 @@ try:
         PASSWORD,
         SLOW_MO,
     )
-except ModuleNotFoundError:
-    project_dir = Path(__file__).resolve().parent.parent
-    if str(project_dir) not in sys.path:
-        sys.path.append(str(project_dir))
-    from config import (
-        BASE_URL,
-        DEFAULT_TIMEOUT,
-        EMAIL,
-        LOGIN_URL,
-        LOGS_DIR,
-        OUTPUT_DIR,
-        PASSWORD,
-        SLOW_MO,
+except (ModuleNotFoundError, ImportError):
+    config_path = Path(__file__).resolve().parent.parent / "config.py"
+    spec = importlib.util.spec_from_file_location(
+        "excesselite_local_config", config_path
     )
-from scrapers.mortgageLeadScraper import collect_mortgage_records
-from scrapers.taxdatascraper import collect_tax_records
+    if spec is None or spec.loader is None:
+        raise RuntimeError(f"Unable to load config module at {config_path}")
+    local_config = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(local_config)
+    BASE_URL = local_config.BASE_URL
+    DEFAULT_TIMEOUT = local_config.DEFAULT_TIMEOUT
+    EMAIL = local_config.EMAIL
+    LOGIN_URL = local_config.LOGIN_URL
+    LOGS_DIR = local_config.LOGS_DIR
+    OUTPUT_DIR = local_config.OUTPUT_DIR
+    PASSWORD = local_config.PASSWORD
+    SLOW_MO = local_config.SLOW_MO
 
 DEFAULT_OUTPUT_DIR = OUTPUT_DIR
 DEFAULT_STORAGE_STATE = os.path.join(
@@ -279,14 +286,18 @@ def _load_collectors():
         from scrapers.mortgageLeadScraper import collect_mortgage_records
         from scrapers.taxdatascraper import collect_tax_records
     except ModuleNotFoundError:
-        from sites.excesselite.scrapers.mortgageLeadScraper import collect_mortgage_records
+        from sites.excesselite.scrapers.mortgageLeadScraper import (
+            collect_mortgage_records,
+        )
         from sites.excesselite.scrapers.taxdatascraper import collect_tax_records
     return collect_mortgage_records, collect_tax_records
 
 
 def _chunked(items: List[Dict], size: int) -> List[List[Dict]]:
     chunk_size = max(int(size), 1)
-    return [items[index : index + chunk_size] for index in range(0, len(items), chunk_size)]
+    return [
+        items[index : index + chunk_size] for index in range(0, len(items), chunk_size)
+    ]
 
 
 class ExcessEliteScraper:
@@ -321,14 +332,10 @@ class ExcessEliteScraper:
         self.state_targets: Dict[str, str] = {}
 
     def scrape(self, requested_states: Optional[List[str]] = None) -> Dict:
-<<<<<<< backend_integration
         collect_mortgage_records, collect_tax_records = _load_collectors()
-        playwright, browser, context, page, session_mode = self.session_manager.run_with_authenticated_page()
-=======
         playwright, browser, context, page, session_mode = (
             self.session_manager.run_with_authenticated_page()
         )
->>>>>>> main
         try:
             selected_states = [
                 state.strip()
@@ -783,13 +790,17 @@ class ExcessEliteMiddlewareScraper:
 
         if not self.dry_run and deduped_entries:
             preflight = client._request("GET", "/leads")
-            if not preflight["ok"] and (preflight["transport_error"] or preflight["auth_error"]):
+            if not preflight["ok"] and (
+                preflight["transport_error"] or preflight["auth_error"]
+            ):
                 raise RuntimeError(
                     f"Backend preflight failed status={preflight['status_code']} error={preflight['error']}"
                 )
 
             def _submit_one(entry: Dict, reason: str = "") -> None:
-                payload = {key: value for key, value in entry["dto"].items() if key != "_meta"}
+                payload = {
+                    key: value for key, value in entry["dto"].items() if key != "_meta"
+                }
                 result = client.send_one(payload)
                 if result["ok"]:
                     submitted_records.append(
@@ -817,7 +828,14 @@ class ExcessEliteMiddlewareScraper:
 
             if use_batch:
                 for batch in _chunked(deduped_entries, batch_size):
-                    payloads = [{key: value for key, value in item["dto"].items() if key != "_meta"} for item in batch]
+                    payloads = [
+                        {
+                            key: value
+                            for key, value in item["dto"].items()
+                            if key != "_meta"
+                        }
+                        for item in batch
+                    ]
                     batch_result = client.send_batch(payloads)
                     if batch_result["ok"]:
                         for item in batch:
