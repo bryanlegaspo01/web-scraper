@@ -1,8 +1,13 @@
+<<<<<<< backend_integration
 """Backend API client."""
 import time
 from typing import Any, Dict, List, Optional
 
 import requests
+=======
+"""Backend API client"""
+
+>>>>>>> main
 
 
 class BackendClient:
@@ -78,6 +83,7 @@ class BackendClient:
         except ValueError:
             payload = response.text
 
+<<<<<<< backend_integration
         ok = 200 <= response.status_code < 300
         error: Optional[str] = None
         if not ok:
@@ -85,6 +91,11 @@ class BackendClient:
                 error = payload.get("message") or payload.get("error") or str(payload)
             else:
                 error = str(payload)
+=======
+    def __init__(self, config):
+        self.endpoint = config["endpoint"]
+        self.api_key = config["api_key"]
+>>>>>>> main
 
         return {
             "ok": ok,

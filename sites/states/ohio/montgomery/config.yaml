@@ -1,0 +1,19 @@
+site:
+  name: "Montgomery County Clerk of Courts - Excess Funds"
+  state: ohio
+  county: montgomery
+
+pdf_url: "https://www.mcclerkofcourts.org/Downloads/Excess-Funds.pdf"
+court_search_url: "https://pro.mcohio.org/"
+parcel_search_url: "https://www.mcrealestate.org/search/commonsearch.aspx?mode=parid"
+
+output:
+  json: "data/ohio/montgomery/json/output.json"
+  csv: "data/ohio/montgomery/csv/output.csv"
+
+browser:
+  timeout: 30
+  wait_until: networkidle
+  cdp_url: "http://localhost:9222"
+  edge_path: "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe"
+  user_data_dir: "C:\\Users\\jesso\\AppData\\Local\\Microsoft\\Edge\\User Data"
