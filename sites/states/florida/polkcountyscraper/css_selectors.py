@@ -1,5 +1,6 @@
 """CSS selectors for Polk County surplus funds page"""
 
+
 class Selectors:
     # Main data table - targets the main content table specifically
     # Using a more specific selector than just "table" to avoid header/nav tables

@@ -9,13 +9,12 @@ from sites.states.ohio.montgomery.selectors import (
     COL_PLAINTIFF,
     COL_STATUS,
     RESULTS_ROWS,
-)   
+)
 
 _SALE_DATE_RE = re.compile(r"^\d{2}-[A-Z]{3}-\d{2,4}$", re.IGNORECASE)
 
 
 class MontgomeryParser(BaseParser):
-
     # ------------------------------------------------------------------
     # Court search results
     # ------------------------------------------------------------------
@@ -31,14 +30,14 @@ class MontgomeryParser(BaseParser):
             if not cells:
                 continue
             record = {
-                "case_number":         _cell(cells, COL_CASE_NUMBER),
-                "case_type":           _cell(cells, COL_CASE_TYPE),
-                "plaintiff":           _cell(cells, COL_PLAINTIFF),
-                "owner_name":          _cell(cells, COL_DEFENDANT),  
-                "case_status":         _cell(cells, COL_STATUS),
-                "address":             None,
+                "case_number": _cell(cells, COL_CASE_NUMBER),
+                "case_type": _cell(cells, COL_CASE_TYPE),
+                "plaintiff": _cell(cells, COL_PLAINTIFF),
+                "owner_name": _cell(cells, COL_DEFENDANT),
+                "case_status": _cell(cells, COL_STATUS),
+                "address": None,
                 "surplus_fund_amount": None,
-                "sale_amount":         None,
+                "sale_amount": None,
                 "contact_information": None,
             }
             records.append(record)
@@ -104,8 +103,8 @@ class MontgomeryParser(BaseParser):
 
         soup = BeautifulSoup(html, "html.parser")
         result: dict = {
-            "mailing_address":   None,
-            "latest_sale_date":  None,
+            "mailing_address": None,
+            "latest_sale_date": None,
             "latest_sale_price": None,
         }
 
@@ -151,6 +150,7 @@ class MontgomeryParser(BaseParser):
 # ------------------------------------------------------------------
 # Helpers
 # ------------------------------------------------------------------
+
 
 def _cell(cells, index: int) -> str | None:
     """Safely retrieve stripped text from a table cell by index."""

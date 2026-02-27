@@ -1,5 +1,6 @@
 from bs4 import BeautifulSoup
 
+
 class CoslParser:
     """Parse HTML for COSL pages"""
 
@@ -21,13 +22,15 @@ class CoslParser:
             if view_link:
                 view_link = view_link.get("href")
 
-            rows.append({
-                "owner": owner,
-                "parcel": parcel,
-                "county": county,
-                "amount": amount,
-                "view_link": view_link
-            })
+            rows.append(
+                {
+                    "owner": owner,
+                    "parcel": parcel,
+                    "county": county,
+                    "amount": amount,
+                    "view_link": view_link,
+                }
+            )
         return rows
 
     def parse_view_page(self, html):

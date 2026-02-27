@@ -16,17 +16,37 @@ from urllib.parse import unquote, urljoin
 from playwright.sync_api import sync_playwright
 
 try:
-    from config import BASE_URL, DEFAULT_TIMEOUT, EMAIL, LOGIN_URL, LOGS_DIR, OUTPUT_DIR, PASSWORD, SLOW_MO
+    from config import (
+        BASE_URL,
+        DEFAULT_TIMEOUT,
+        EMAIL,
+        LOGIN_URL,
+        LOGS_DIR,
+        OUTPUT_DIR,
+        PASSWORD,
+        SLOW_MO,
+    )
 except ModuleNotFoundError:
     project_dir = Path(__file__).resolve().parent.parent
     if str(project_dir) not in sys.path:
         sys.path.append(str(project_dir))
-    from config import BASE_URL, DEFAULT_TIMEOUT, EMAIL, LOGIN_URL, LOGS_DIR, OUTPUT_DIR, PASSWORD, SLOW_MO
+    from config import (
+        BASE_URL,
+        DEFAULT_TIMEOUT,
+        EMAIL,
+        LOGIN_URL,
+        LOGS_DIR,
+        OUTPUT_DIR,
+        PASSWORD,
+        SLOW_MO,
+    )
 from scrapers.mortgageLeadScraper import collect_mortgage_records
 from scrapers.taxdatascraper import collect_tax_records
 
 DEFAULT_OUTPUT_DIR = OUTPUT_DIR
-DEFAULT_STORAGE_STATE = os.path.join(DEFAULT_OUTPUT_DIR, "excesselite_storage_state.json")
+DEFAULT_STORAGE_STATE = os.path.join(
+    DEFAULT_OUTPUT_DIR, "excesselite_storage_state.json"
+)
 TARGETS_CSV = "excesselite_intersection_targets.csv"
 AUDIT_JSON = "excesselite_audit.json"
 AUDIT_CSV = "excesselite_audit.csv"
@@ -35,7 +55,9 @@ LEADS_CSV = "excesselite_leads.csv"
 
 def _require_credentials() -> Tuple[str, str]:
     if not EMAIL or not PASSWORD:
-        raise ValueError("Missing SCRAPER_EMAIL or SCRAPER_PASSWORD environment variables.")
+        raise ValueError(
+            "Missing SCRAPER_EMAIL or SCRAPER_PASSWORD environment variables."
+        )
     return EMAIL, PASSWORD
 
 
@@ -47,9 +69,15 @@ class ExcessEliteParser:
         cleaned = " ".join(cleaned.split())
         return cleaned.title()
 
-    def resolve_requested_states(self, requested_states: Optional[List[str]], available_states: List[str]) -> Dict:
+    def resolve_requested_states(
+        self, requested_states: Optional[List[str]], available_states: List[str]
+    ) -> Dict:
         available_sorted = sorted(dict.fromkeys(available_states))
-        available_map = {self.normalize_state_name(state).casefold(): state for state in available_sorted if state}
+        available_map = {
+            self.normalize_state_name(state).casefold(): state
+            for state in available_sorted
+            if state
+        }
 
         if not requested_states:
             return {
@@ -130,7 +158,11 @@ def _normalize_value(value: str) -> str:
 
 def _normalize_county_value(value: str) -> str:
     cleaned = re.sub(r"[^a-z0-9\s]", " ", (value or "").casefold())
-    cleaned = re.sub(r"\b(county|parish|borough|census area|municipality|city and borough)\b", "", cleaned)
+    cleaned = re.sub(
+        r"\b(county|parish|borough|census area|municipality|city and borough)\b",
+        "",
+        cleaned,
+    )
     return " ".join(cleaned.split())
 
 
@@ -138,10 +170,14 @@ def _record_key(state: str, county: str) -> Tuple[str, str]:
     return _normalize_value(state), _normalize_county_value(county)
 
 
-def _normalize_records_by_lead_type(records: List[Dict], target_lead_type: str) -> Dict[Tuple[str, str], Dict]:
+def _normalize_records_by_lead_type(
+    records: List[Dict], target_lead_type: str
+) -> Dict[Tuple[str, str], Dict]:
     normalized: Dict[Tuple[str, str], Dict] = {}
     for record in records:
-        lead_type_raw = (record.get("lead_type") or record.get("source") or "").strip().lower()
+        lead_type_raw = (
+            (record.get("lead_type") or record.get("source") or "").strip().lower()
+        )
         if "tax" in lead_type_raw:
             lead_type = "tax"
         elif "mortgage" in lead_type_raw:
@@ -245,9 +281,15 @@ class ExcessEliteScraper:
         self.state_targets: Dict[str, str] = {}
 
     def scrape(self, requested_states: Optional[List[str]] = None) -> Dict:
-        playwright, browser, context, page, session_mode = self.session_manager.run_with_authenticated_page()
+        playwright, browser, context, page, session_mode = (
+            self.session_manager.run_with_authenticated_page()
+        )
         try:
-            selected_states = [state.strip() for state in (requested_states or []) if state and state.strip()]
+            selected_states = [
+                state.strip()
+                for state in (requested_states or [])
+                if state and state.strip()
+            ]
             requested_for_collectors = selected_states or None
 
             self.logger.info(
@@ -255,12 +297,20 @@ class ExcessEliteScraper:
                 selected_states or "(none provided)",
             )
             mortgage_records = self._with_retries(
-                lambda: collect_mortgage_records(page, selected_states=requested_for_collectors)
+                lambda: collect_mortgage_records(
+                    page, selected_states=requested_for_collectors
+                )
             )
             tax_records = self._with_retries(
-                lambda: collect_tax_records(page, selected_states=requested_for_collectors)
+                lambda: collect_tax_records(
+                    page, selected_states=requested_for_collectors
+                )
             )
-            self.logger.info("Collector results: mortgage=%s tax=%s", len(mortgage_records), len(tax_records))
+            self.logger.info(
+                "Collector results: mortgage=%s tax=%s",
+                len(mortgage_records),
+                len(tax_records),
+            )
 
             records_map: Dict[Tuple[str, str, str], Dict] = {}
             for item in mortgage_records:
@@ -298,18 +348,27 @@ class ExcessEliteScraper:
                     item.get("lead_type", ""),
                 ),
             )
-            discovered_states = sorted({(item.get("state") or "").strip() for item in records if item.get("state")})
+            discovered_states = sorted(
+                {
+                    (item.get("state") or "").strip()
+                    for item in records
+                    if item.get("state")
+                }
+            )
             discovered_state_lookup = {state.casefold() for state in discovered_states}
             skipped_states = [
                 state
                 for state in selected_states
-                if self.parser.normalize_state_name(state).casefold() not in discovered_state_lookup
+                if self.parser.normalize_state_name(state).casefold()
+                not in discovered_state_lookup
             ]
 
             return {
                 "metadata": {
                     "run_timestamp": datetime.now(timezone.utc).isoformat(),
-                    "source_url": self.site.get("source_url", "https://excesselite.com/"),
+                    "source_url": self.site.get(
+                        "source_url", "https://excesselite.com/"
+                    ),
                     "leads_url": self.site.get("leads_url", ""),
                     "requested_states": selected_states,
                     "matched_states": discovered_states,
@@ -329,7 +388,10 @@ class ExcessEliteScraper:
             playwright.stop()
 
     def _go_to_leads_page(self, page) -> None:
-        page.goto(self.site.get("leads_url", self.site.get("app_url", "")), wait_until="domcontentloaded")
+        page.goto(
+            self.site.get("leads_url", self.site.get("app_url", "")),
+            wait_until="domcontentloaded",
+        )
         page.wait_for_timeout(1200)
 
     def _fetch_available_states(self, page) -> List[str]:
@@ -355,7 +417,9 @@ class ExcessEliteScraper:
                         label = ""
                     # Prefer canonical state from URL path; UI text can include totals.
                     state_from_href = self._extract_state_from_board_href(href)
-                    state = self.parser.normalize_state_name(state_from_href or self._clean_state_text(label))
+                    state = self.parser.normalize_state_name(
+                        state_from_href or self._clean_state_text(label)
+                    )
                     if state:
                         state_targets[state] = urljoin(source_url, href)
             else:
@@ -411,7 +475,10 @@ class ExcessEliteScraper:
                 if not href:
                     continue
                 context_text = (
-                    card.locator("xpath=ancestor::*[self::div][1]").inner_text(timeout=600) or ""
+                    card.locator("xpath=ancestor::*[self::div][1]").inner_text(
+                        timeout=600
+                    )
+                    or ""
                 ).lower()
                 if "mortgage" in context_text and "mortgage" not in board_urls:
                     board_urls["mortgage"] = urljoin(source_url, href)
@@ -425,7 +492,9 @@ class ExcessEliteScraper:
         page.goto(board_url, wait_until="domcontentloaded", timeout=self.timeout_ms)
         page.wait_for_timeout(1000)
         counties: Dict[str, Dict] = {}
-        cards = page.locator("div[data-target='search.item'], div[data-item-name], div.county-card")
+        cards = page.locator(
+            "div[data-target='search.item'], div[data-item-name], div.county-card"
+        )
         total = cards.count()
         for idx in range(total):
             try:
@@ -435,7 +504,9 @@ class ExcessEliteScraper:
                     continue
                 raw_county = (card.get_attribute("data-item-name") or "").strip()
                 if not raw_county:
-                    raw_county = (card.locator("h3").first.inner_text(timeout=700) or "").strip()
+                    raw_county = (
+                        card.locator("h3").first.inner_text(timeout=700) or ""
+                    ).strip()
                 county = self._derive_county_from_text(raw_county, state)
                 if not county or county.lower() == state.lower():
                     continue
@@ -658,7 +729,8 @@ class ExcessEliteMiddlewareScraper:
                     "county": item.get("county", ""),
                     "source": "intersection",
                     "lead_count": item.get("mortgage_lead_count", ""),
-                    "lead_link": item.get("mortgage_lead_link", "") or item.get("tax_lead_link", ""),
+                    "lead_link": item.get("mortgage_lead_link", "")
+                    or item.get("tax_lead_link", ""),
                 }
             )
 
@@ -788,7 +860,9 @@ class ExcessEliteLeadDetailScraper:
         r"\b(st|street|ave|avenue|rd|road|dr|drive|ln|lane|blvd|boulevard|ct|court|way|cir|circle|pl|place|trl|trail|ter|terrace)\b",
         re.IGNORECASE,
     )
-    PHONE_PATTERN = re.compile(r"\(\d{3}\)\s*\d{3}-\d{4}|\b\d{3}[-.\s]\d{3}[-.\s]\d{4}\b")
+    PHONE_PATTERN = re.compile(
+        r"\(\d{3}\)\s*\d{3}-\d{4}|\b\d{3}[-.\s]\d{3}[-.\s]\d{4}\b"
+    )
     EMAIL_PATTERN = re.compile(r"[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}", re.IGNORECASE)
     MONEY_PATTERN = re.compile(r"\$\s*\d[\d,]*(?:\.\d{2})?")
     GENERIC_OWNER_VALUES = {
@@ -872,7 +946,9 @@ class ExcessEliteLeadDetailScraper:
         "button:has-text('Download')",
     )
 
-    def __init__(self, logger, headless: bool, storage_state_path: Optional[str], timeout_ms: int) -> None:
+    def __init__(
+        self, logger, headless: bool, storage_state_path: Optional[str], timeout_ms: int
+    ) -> None:
         self.logger = logger
         self.timeout_ms = timeout_ms
         self.session_manager = ExcessEliteSessionManager(
@@ -885,7 +961,9 @@ class ExcessEliteLeadDetailScraper:
         if not targets:
             return []
 
-        playwright, browser, context, page, _ = self.session_manager.run_with_authenticated_page()
+        playwright, browser, context, page, _ = (
+            self.session_manager.run_with_authenticated_page()
+        )
         try:
             all_rows: List[Dict] = []
             for item in targets:
@@ -898,12 +976,18 @@ class ExcessEliteLeadDetailScraper:
                         lead_links.append(value)
 
                 if not lead_links:
-                    self.logger.info("Skipping lead page for %s/%s (missing lead_link)", state, county)
+                    self.logger.info(
+                        "Skipping lead page for %s/%s (missing lead_link)",
+                        state,
+                        county,
+                    )
                     continue
 
                 for lead_link in lead_links:
                     try:
-                        rows = self._scrape_lead_page(page, state=state, county=county, lead_link=lead_link)
+                        rows = self._scrape_lead_page(
+                            page, state=state, county=county, lead_link=lead_link
+                        )
                         all_rows.extend(rows)
                     except Exception as exc:
                         self.logger.warning(
@@ -923,10 +1007,17 @@ class ExcessEliteLeadDetailScraper:
     def output_fieldnames(cls) -> List[str]:
         columns = ["state", "county"] + list(cls.BASE_LEAD_COLUMNS)
         for index in range(1, 6):
-            columns.extend([f"RELATIVE {index}: {suffix}" for suffix in cls.RELATIVE_FIELD_SUFFIXES])
+            columns.extend(
+                [
+                    f"RELATIVE {index}: {suffix}"
+                    for suffix in cls.RELATIVE_FIELD_SUFFIXES
+                ]
+            )
         return columns
 
-    def _scrape_lead_page(self, page, state: str, county: str, lead_link: str) -> List[Dict]:
+    def _scrape_lead_page(
+        self, page, state: str, county: str, lead_link: str
+    ) -> List[Dict]:
         page.goto(lead_link, wait_until="domcontentloaded", timeout=self.timeout_ms)
         page.wait_for_timeout(800)
         parsed_rows: List[Dict] = []
@@ -938,7 +1029,9 @@ class ExcessEliteLeadDetailScraper:
                 rows = self._get_table_rows(table, len(headers))
                 for row_values in rows:
                     row_data = dict(zip(headers, row_values))
-                    parsed_rows.append(self._build_wide_output_row(row_data, state, county, lead_link))
+                    parsed_rows.append(
+                        self._build_wide_output_row(row_data, state, county, lead_link)
+                    )
         if parsed_rows:
             return parsed_rows
 
@@ -949,7 +1042,9 @@ class ExcessEliteLeadDetailScraper:
         csv_rows = self._parse_csv_text(csv_text)
         fallback_rows: List[Dict] = []
         for row_data in csv_rows:
-            fallback_rows.append(self._build_wide_output_row(row_data, state, county, lead_link))
+            fallback_rows.append(
+                self._build_wide_output_row(row_data, state, county, lead_link)
+            )
         return fallback_rows
 
     @staticmethod
@@ -990,10 +1085,14 @@ class ExcessEliteLeadDetailScraper:
                 continue
             values: List[str] = []
             for cell_idx in range(cells.count()):
-                values.append((cells.nth(cell_idx).inner_text(timeout=500) or "").strip())
+                values.append(
+                    (cells.nth(cell_idx).inner_text(timeout=500) or "").strip()
+                )
             # Some grids include a leading blank control column that is not part
             # of the named headers. Drop leading empties until widths align.
-            while len(values) > header_count and values and not (values[0] or "").strip():
+            while (
+                len(values) > header_count and values and not (values[0] or "").strip()
+            ):
                 values.pop(0)
             if len(values) < header_count:
                 values.extend([""] * (header_count - len(values)))
@@ -1001,7 +1100,9 @@ class ExcessEliteLeadDetailScraper:
         return rows
 
     def _pick_value(self, row_data: Dict[str, str], aliases: Tuple[str, ...]) -> str:
-        normalized_items = [(self._normalize_header(key), value) for key, value in row_data.items()]
+        normalized_items = [
+            (self._normalize_header(key), value) for key, value in row_data.items()
+        ]
         for alias in aliases:
             normalized_alias = self._normalize_header(alias)
             for key, value in normalized_items:
@@ -1009,9 +1110,13 @@ class ExcessEliteLeadDetailScraper:
                     return value
         return ""
 
-    def _collect_values(self, row_data: Dict[str, str], aliases: Tuple[str, ...]) -> List[str]:
+    def _collect_values(
+        self, row_data: Dict[str, str], aliases: Tuple[str, ...]
+    ) -> List[str]:
         values: List[str] = []
-        normalized_items = [(self._normalize_header(key), value) for key, value in row_data.items()]
+        normalized_items = [
+            (self._normalize_header(key), value) for key, value in row_data.items()
+        ]
         for alias in aliases:
             normalized_alias = self._normalize_header(alias)
             for key, value in normalized_items:
@@ -1042,8 +1147,12 @@ class ExcessEliteLeadDetailScraper:
             result["Source"] = lead_link
         return result
 
-    def _map_row_to_output_fields(self, row_data: Dict[str, str]) -> Optional[Dict[str, str]]:
-        all_values = [value.strip() for value in row_data.values() if (value or "").strip()]
+    def _map_row_to_output_fields(
+        self, row_data: Dict[str, str]
+    ) -> Optional[Dict[str, str]]:
+        all_values = [
+            value.strip() for value in row_data.values() if (value or "").strip()
+        ]
         address = self._pick_value(row_data, self.ADDRESS_ALIASES)
         owner_name = self._pick_value(row_data, self.OWNER_ALIASES)
         surplus_fund = self._pick_value(row_data, self.SURPLUS_ALIASES)
@@ -1079,7 +1188,9 @@ class ExcessEliteLeadDetailScraper:
 
         contact_information = self._build_contact_information(contact_bits)
 
-        if not any([address, owner_name, surplus_fund, sale_amount, contact_information]):
+        if not any(
+            [address, owner_name, surplus_fund, sale_amount, contact_information]
+        ):
             return None
         return {
             "address": address,
@@ -1147,7 +1258,9 @@ class ExcessEliteLeadDetailScraper:
                 return value
         return ""
 
-    def _extract_amount_with_keywords(self, row_data: Dict[str, str], keywords: Tuple[str, ...]) -> str:
+    def _extract_amount_with_keywords(
+        self, row_data: Dict[str, str], keywords: Tuple[str, ...]
+    ) -> str:
         for key, value in row_data.items():
             normalized_key = self._normalize_header(key)
             if not any(token in normalized_key for token in keywords):

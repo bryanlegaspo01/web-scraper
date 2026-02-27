@@ -7,6 +7,7 @@ from selenium.common.exceptions import TimeoutException
 from .selectors import POPUP_BUTTON
 import logging
 
+
 class CalhounScraper(BaseScraper):
     def scrape(self):
         driver = create_driver(self.config.get("selenium", {}))
@@ -33,4 +34,3 @@ class CalhounScraper(BaseScraper):
 
         finally:
             driver.quit()
-

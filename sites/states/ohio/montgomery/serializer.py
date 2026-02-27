@@ -4,7 +4,7 @@ from pathlib import Path
 
 import pandas as pd
 
-_SITE_DIR     = Path(__file__).parent
+_SITE_DIR = Path(__file__).parent
 _PROJECT_ROOT = _SITE_DIR.parents[3]
 
 _REQUIRED_FIELDS = (
@@ -19,21 +19,22 @@ _REQUIRED_FIELDS = (
 
 
 class MontgomerySerializer:
-
     def serialize(self, raw_records: list[dict]) -> list[dict]:
         now = datetime.now(timezone.utc).isoformat()
         return [self._to_schema(r, now) for r in raw_records]
 
     def save(self, records: list[dict], config: dict) -> None:
-        json_path    = _PROJECT_ROOT / config["output"]["json"]
-        csv_path     = _PROJECT_ROOT / config["output"]["csv"]
+        json_path = _PROJECT_ROOT / config["output"]["json"]
+        csv_path = _PROJECT_ROOT / config["output"]["csv"]
         local_output = _SITE_DIR / "output.json"
 
         existing = self._load_existing(json_path)
-        complete_existing   = [r for r in existing if self._is_complete(r)]
+        complete_existing = [r for r in existing if self._is_complete(r)]
         incomplete_existing = [r for r in existing if not self._is_complete(r)]
 
-        complete_keys = {r["case_number"] for r in complete_existing if r.get("case_number")}
+        complete_keys = {
+            r["case_number"] for r in complete_existing if r.get("case_number")
+        }
 
         if incomplete_existing:
             print(
@@ -41,8 +42,8 @@ class MontgomerySerializer:
                 f"will be replaced by fresh scrape data."
             )
 
-        new_records  = []
-        skipped      = 0
+        new_records = []
+        skipped = 0
         for r in records:
             cn = r.get("case_number")
             if not cn:
@@ -82,14 +83,16 @@ class MontgomerySerializer:
         # Return the set of case numbers that are already fully scraped on disk
 
         json_path = _PROJECT_ROOT / config["output"]["json"]
-        existing  = self._load_existing(json_path)
-        complete  = {
+        existing = self._load_existing(json_path)
+        complete = {
             r["case_number"]
             for r in existing
             if r.get("case_number") and self._is_complete(r)
         }
         if complete:
-            print(f"[serializer] {len(complete)} complete record(s) found on disk — will be skipped.")
+            print(
+                f"[serializer] {len(complete)} complete record(s) found on disk — will be skipped."
+            )
         return complete
 
     # ------------------------------------------------------------------
@@ -124,13 +127,13 @@ class MontgomerySerializer:
     def _to_schema(raw: dict, scraped_at: str) -> dict:
         """Map a raw scraper dict to the 8 output columns."""
         return {
-            "case_number":         raw.get("case_number"),
-            "owner_name":          raw.get("defendant_name") or raw.get("owner_name"),
-            "address":             raw.get("address"),
-            "mailing_address":     raw.get("mailing_address"),
+            "case_number": raw.get("case_number"),
+            "owner_name": raw.get("defendant_name") or raw.get("owner_name"),
+            "address": raw.get("address"),
+            "mailing_address": raw.get("mailing_address"),
             "surplus_fund_amount": raw.get("surplus_fund_amount"),
-            "latest_sale_date":    raw.get("latest_sale_date"),
-            "latest_sale_price":   raw.get("latest_sale_price"),
-            "parcel_number":       raw.get("parcel_number"),
-            "scraped_at":          scraped_at,
+            "latest_sale_date": raw.get("latest_sale_date"),
+            "latest_sale_price": raw.get("latest_sale_price"),
+            "parcel_number": raw.get("parcel_number"),
+            "scraped_at": scraped_at,
         }

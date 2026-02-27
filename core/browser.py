@@ -1,4 +1,5 @@
 """Browser driver factory supporting Selenium and Playwright."""
+
 from __future__ import annotations
 
 from typing import Any
@@ -146,7 +147,6 @@ class PlaywrightDriver:
         finally:
             if self._pw:
                 self._pw.stop()
-            
 
 
 def _to_playwright_selector(by: str, value: str) -> str:
@@ -160,11 +160,11 @@ def _to_playwright_selector(by: str, value: str) -> str:
     if by_lower == "class name":
         return "." + ".".join(value.split())
     if by_lower == "name":
-        return f"[name=\"{value}\"]"
+        return f'[name="{value}"]'
     if by_lower == "xpath":
         return f"xpath={value}"
     if by_lower == "link text":
-        return f"text=\"{value}\""
+        return f'text="{value}"'
     if by_lower == "partial link text":
         return f"text={value}"
     return value

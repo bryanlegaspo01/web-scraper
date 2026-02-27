@@ -1,4 +1,5 @@
 """Richland County scraper using Playwright for Cloudflare-protected qPublic site"""
+
 import logging
 import time
 import subprocess
@@ -10,14 +11,14 @@ from .selectors import Selectors
 
 class Scraper:
     """Web scraper for Richland County property sales data"""
-    
+
     # Constants for magic numbers
     BROWSER_STARTUP_WAIT = 3  # seconds to wait for browser to start
     NAVIGATION_WAIT = 2  # seconds to wait between page navigations
     DEFAULT_TIMEOUT = 30  # default timeout in seconds
     DEFAULT_PAGE_LOAD_WAIT = 10  # default wait after page load
     DEFAULT_CDP_PORT = 9222
-    
+
     def __init__(self, config):
         self.config = config
         self.logger = logging.getLogger(__name__)
@@ -25,7 +26,7 @@ class Scraper:
 
     def _is_port_in_use(self, port):
         with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as s:
-            return s.connect_ex(('localhost', port)) == 0
+            return s.connect_ex(("localhost", port)) == 0
 
     def _launch_edge_browser(self, port=DEFAULT_CDP_PORT):
         if self._is_port_in_use(port):
@@ -41,14 +42,12 @@ class Scraper:
         cmd = [
             edge_path,
             f"--remote-debugging-port={port}",
-            f"--user-data-dir={user_data_dir}"
+            f"--user-data-dir={user_data_dir}",
         ]
 
         self.logger.info(f"Launching Edge browser on port {port}")
         process = subprocess.Popen(
-            cmd, 
-            stdout=subprocess.DEVNULL, 
-            stderr=subprocess.DEVNULL
+            cmd, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL
         )
         time.sleep(self.BROWSER_STARTUP_WAIT)
 
@@ -102,35 +101,49 @@ class Scraper:
         return all_html
 
     def _get_scrape_plan(self):
-        months = ['January', 'February', 'March', 'April', 'May', 'June',
-                  'July', 'August', 'September', 'October', 'November', 'December']
+        months = [
+            "January",
+            "February",
+            "March",
+            "April",
+            "May",
+            "June",
+            "July",
+            "August",
+            "September",
+            "October",
+            "November",
+            "December",
+        ]
 
         # Allow scrape plan to be configured
-        scrape_plan = self.config.get('scraping', {}).get('scrape_plan')
+        scrape_plan = self.config.get("scraping", {}).get("scrape_plan")
         if scrape_plan:
             return scrape_plan
-        
+
         # Default scrape plan
-        return [
-            ('2024', months),
-            ('2025', months),
-            ('2026', ['January', 'February'])
-        ]
+        return [("2024", months), ("2025", months), ("2026", ["January", "February"])]
 
     def scrape(self) -> str:
         """Main scraping function - scrapes sales data for configured time period
-        
+
         Returns:
             Combined HTML string with PAGE_BREAK delimiters
-            
+
         Raises:
             Exception: If scraping fails
         """
-        url = self.config['site']['url']
-        timeout = self.config.get('scraping', {}).get('timeout', self.DEFAULT_TIMEOUT) * 1000
-        page_load_wait = self.config.get('scraping', {}).get('page_load_wait', self.DEFAULT_PAGE_LOAD_WAIT)
-        use_cdp = self.config.get('scraping', {}).get('use_cdp', False)
-        cdp_url = self.config.get('scraping', {}).get('cdp_url', f'http://localhost:{self.DEFAULT_CDP_PORT}')
+        url = self.config["site"]["url"]
+        timeout = (
+            self.config.get("scraping", {}).get("timeout", self.DEFAULT_TIMEOUT) * 1000
+        )
+        page_load_wait = self.config.get("scraping", {}).get(
+            "page_load_wait", self.DEFAULT_PAGE_LOAD_WAIT
+        )
+        use_cdp = self.config.get("scraping", {}).get("use_cdp", False)
+        cdp_url = self.config.get("scraping", {}).get(
+            "cdp_url", f"http://localhost:{self.DEFAULT_CDP_PORT}"
+        )
 
         scrape_plan = self._get_scrape_plan()
         all_html = []
@@ -139,7 +152,7 @@ class Scraper:
         try:
             # Launch browser if using CDP mode
             if use_cdp:
-                port = int(cdp_url.split(':')[-1])
+                port = int(cdp_url.split(":")[-1])
                 self.browser_process = self._launch_edge_browser(port)
 
             with sync_playwright() as p:
@@ -157,9 +170,13 @@ class Scraper:
                 sales_list_url = self._navigate_to_sales_list(page, url, timeout)
 
                 # Loop through years and months to scrape
-                all_html = self._scrape_all_months(page, sales_list_url, scrape_plan, timeout, page_load_wait)
+                all_html = self._scrape_all_months(
+                    page, sales_list_url, scrape_plan, timeout, page_load_wait
+                )
 
-                self.logger.info(f"Scraping complete. Total pages collected: {len(all_html)}")
+                self.logger.info(
+                    f"Scraping complete. Total pages collected: {len(all_html)}"
+                )
 
                 if not use_cdp:
                     browser.close()
@@ -189,41 +206,45 @@ class Scraper:
             raise
 
     def _launch_new_browser(self, playwright, timeout):
-        headless = self.config.get('scraping', {}).get('headless', False)
-        user_agent = self.config.get('headers', {}).get(
-            'User-Agent',
-            'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
-            '(KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'
+        headless = self.config.get("scraping", {}).get("headless", False)
+        user_agent = self.config.get("headers", {}).get(
+            "User-Agent",
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+            "(KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
         )
 
         self.logger.info("Launching new browser instance")
         browser = playwright.chromium.launch(headless=headless)
         context = browser.new_context(
             user_agent=user_agent,
-            viewport={'width': 1920, 'height': 1080},
+            viewport={"width": 1920, "height": 1080},
             java_script_enabled=True,
         )
         page = context.new_page()
         page.set_default_timeout(timeout)
-        
+
         return browser, page
 
     def _navigate_to_sales_list(self, page, url, timeout):
         self.logger.info(f"Navigating to {url}")
-        page.goto(url, wait_until='load')
+        page.goto(url, wait_until="load")
 
         self.logger.info("Clicking Sales List button...")
-        sales_list_btn = page.wait_for_selector(Selectors.SALES_LIST_BUTTON, timeout=timeout)
+        sales_list_btn = page.wait_for_selector(
+            Selectors.SALES_LIST_BUTTON, timeout=timeout
+        )
         sales_list_btn.click()
 
         sales_list_url = page.url
         self.logger.info(f"Sales List URL: {sales_list_url}")
-        
+
         return sales_list_url
 
-    def _scrape_all_months(self, page, sales_list_url, scrape_plan, timeout, page_load_wait):
+    def _scrape_all_months(
+        self, page, sales_list_url, scrape_plan, timeout, page_load_wait
+    ):
         all_html = []
-        
+
         for year, month_list in scrape_plan:
             self.logger.info(f"Starting year {year}")
 
@@ -235,7 +256,7 @@ class Scraper:
                     month_selector = f"a[aria-label='View {month}, {year} Sales List']"
                     month_link = page.wait_for_selector(month_selector, timeout=timeout)
                     month_link.click()
-                    page.wait_for_load_state('networkidle')
+                    page.wait_for_load_state("networkidle")
                     time.sleep(page_load_wait)
 
                     # Scrape all pages for this month
@@ -244,19 +265,19 @@ class Scraper:
 
                     # Return to main sales list page
                     self.logger.info("Returning to Sales List...")
-                    page.goto(sales_list_url, wait_until='networkidle')
+                    page.goto(sales_list_url, wait_until="networkidle")
                     time.sleep(self.NAVIGATION_WAIT)
-                    
+
                 except Exception as e:
                     self.logger.error(f"Failed to scrape {month} {year}: {e}")
                     # Continue with next month instead of failing completely
                     try:
-                        page.goto(sales_list_url, wait_until='networkidle')
+                        page.goto(sales_list_url, wait_until="networkidle")
                         time.sleep(self.NAVIGATION_WAIT)
                     except Exception:
                         self.logger.error("Failed to return to sales list")
                         raise
-        
+
         return all_html
 
     def __del__(self):

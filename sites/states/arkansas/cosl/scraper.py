@@ -5,6 +5,7 @@ import yaml
 from time import sleep
 from urllib.parse import urljoin
 
+
 class CoslScraper:
     def __init__(self, config_file: str) -> None:
         with open(config_file) as f:
@@ -33,11 +34,10 @@ class CoslScraper:
                 print(f"Attempt {attempt} failed for {url}: {e}")
 
             if attempt < self.max_retries:
-                sleep(2 ** attempt)  # 2, 4, 8 seconds
+                sleep(2**attempt)  # 2, 4, 8 seconds
 
         print(f"Failed to fetch {url} after {self.max_retries} attempts")
         return None
-
 
     def scrape(self):
         for letter in self.letters:
@@ -52,7 +52,9 @@ class CoslScraper:
                     page_failures += 1
 
                     if page_failures >= self.max_retries:
-                        print(f"Page {page} failed repeatedly. Skipping to next letter.")
+                        print(
+                            f"Page {page} failed repeatedly. Skipping to next letter."
+                        )
                         break
 
                     print(f"Page {page} failed. Retrying...")
@@ -81,4 +83,3 @@ class CoslScraper:
                 print(f"Letter {letter} page {page} done")
                 page += 1
                 sleep(0.5)
-
