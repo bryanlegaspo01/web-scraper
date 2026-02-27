@@ -3,23 +3,11 @@ import logging
 import sys
 import os
 import glob
-import tempfile
-import shutil
-import urllib.request
-import urllib.error
-import urllib.parse
 import pandas as pd
 import yaml
+import urllib.request
 from selenium import webdriver
 from selenium.webdriver.common.by import By
-from selenium.webdriver.support.ui import WebDriverWait
-from selenium.webdriver.support import expected_conditions as EC
-from selenium.common.exceptions import (
-    NoSuchElementException,
-    ElementClickInterceptedException,
-    WebDriverException,
-    TimeoutException,
-)
 
 class BentonScraper:
     def __init__(self, config_path="sites/states/arkansas/benton/config.yaml"):
@@ -48,8 +36,8 @@ class BentonScraper:
         try:
             self.logger.info("🔗 Attaching to existing Chrome window on port 9222...")
             self.driver = webdriver.Chrome(options=options)
-        except Exception as e:
-            self.logger.error("❌ Could not attach to Chrome. Check port 9222.", exc_info=True)
+        except Exception:
+            self.logger.error("❌ Could not attach to Chrome. Check port 9222.")
             raise
 
     def scrape_cosl(self):
@@ -64,25 +52,7 @@ class BentonScraper:
             self.logger.info(f"Found link. Downloading directly via Python: {href}")
             
             dest_path = os.path.join(self.download_dir, "excessproceeds.xlsx")
-            parsed = urllib.parse.urlparse(href)
-            if parsed.scheme not in ("http", "https"):
-                raise ValueError(f"Invalid URL scheme: {parsed.scheme!r}")
-            try:
-                with urllib.request.urlopen(href, timeout=30) as response:
-                    tmp_fd, tmp_path = tempfile.mkstemp(dir=self.download_dir)
-                    try:
-                        with os.fdopen(tmp_fd, 'wb') as tmp_file:
-                            shutil.copyfileobj(response, tmp_file)
-                        shutil.move(tmp_path, dest_path)
-                    except Exception:
-                        try:
-                            os.unlink(tmp_path)
-                        except OSError:
-                            pass
-                        raise
-            except (urllib.error.URLError, urllib.error.HTTPError, OSError, ValueError) as dl_err:
-                self.logger.error(f"Download failed: {dl_err}")
-                return
+            urllib.request.urlretrieve(href, dest_path)
             self.logger.info("✅ Download complete!")
             
             self._process_downloaded_file()
@@ -146,27 +116,19 @@ class BentonScraper:
                     "sale_date": str(row.get(date_col, "N/A")),
                     "property_address": "N/A",
                     "mailing_address": "N/A",
-                    "sale_amount": None
+                    "sale_amount": "N/A"
                 })
         except Exception as e:
             self.logger.error(f"Error processing Excel: {e}")
 
-    def enrich_with_county_data(self) -> int:
-        """Step 2: Scrape Detailed Info from ARCountyData Detail Pages.
-
-        Returns:
-            int: number of records successfully enriched with at least one field.
-        """
+    def enrich_with_county_data(self):
+        """Step 2: Scrape Detailed Info from ARCountyData Detail Pages"""
         self.logger.info("Step 2: Enriching leads with ARCountyData...")
-        enriched_count = 0
+        
         base_url = "https://www.arcountydata.com/county.asp"
         self.driver.get(base_url)
         self.logger.info("🚨 ACTION REQUIRED: Click 'Search Real Estate Records' in browser NOW.")
-        try:
-            WebDriverWait(self.driver, 120).until(EC.url_changes(base_url))
-            self.logger.info("✅ Navigation detected, proceeding.")
-        except TimeoutException:
-            self.logger.error("❌ Timed out (120s) waiting for user navigation. Proceeding with current page.")
+        time.sleep(15)
 
         # Lock in the search page URL dynamically
         search_page_url = self.driver.current_url
@@ -187,11 +149,9 @@ class BentonScraper:
                     search_input.send_keys(parcel_id)
                     self.driver.find_element(By.XPATH, "//input[@type='submit' or @value='Search']").click()
                     time.sleep(3)
-                except (NoSuchElementException, WebDriverException) as e:
-                    self.logger.warning(f"Search form failed for {parcel_id}: {e}")
+                except:
+                    self.logger.warning(f"Search form failed for {parcel_id}")
                     continue
-                except (SystemExit, KeyboardInterrupt):
-                    raise
 
                 # 2. If we land on a RESULTS page, click the first parcel link
                 if "results" in self.driver.current_url.lower():
@@ -199,36 +159,25 @@ class BentonScraper:
                         parcel_link = self.driver.find_element(By.PARTIAL_LINK_TEXT, parcel_id)
                         parcel_link.click()
                         time.sleep(3)
-                    except (NoSuchElementException, ElementClickInterceptedException, WebDriverException) as e:
-                        self.logger.warning(f"Could not click result link for {parcel_id}: {e}")
+                    except:
+                        self.logger.warning(f"Could not click result link for {parcel_id}")
                         continue
 
                 # 3. DETAILS Page Scraping
                 try:
                     record['property_address'] = self.driver.find_element(By.XPATH, "//td[contains(.,'Property Address')]/following-sibling::td").text.strip()
-                except Exception as e:
-                    self.logger.debug(f"failed to extract property_address: {e}")
+                except: pass
 
                 try:
                     record['mailing_address'] = self.driver.find_element(By.XPATH, "//td[contains(.,'Mailing Address')]/following-sibling::td").text.strip()
-                except Exception as e:
-                    self.logger.debug(f"failed to extract mailing_address: {e}")
-
+                except: pass
+                    
                 try:
-                    raw_sale = self.driver.find_element(By.XPATH, "//td[contains(.,'Sale Price')]/following-sibling::td").text.strip()
-                    record['sale_amount'] = float(raw_sale.replace('$', '').replace(',', '')) if raw_sale else None
-                except Exception as e:
-                    self.logger.debug(f"failed to extract sale_amount: {e}")
-
-                # Count record as enriched if any detail field was populated
-                if any(record.get(f) not in (None, "N/A", "") for f in ("property_address", "mailing_address", "sale_amount")):
-                    enriched_count += 1
+                    record['sale_amount'] = self.driver.find_element(By.XPATH, "//td[contains(.,'Sale Price')]/following-sibling::td").text.strip()
+                except: pass
 
             except Exception as e:
                 self.logger.error(f"Failed enrichment for {parcel_id}: {e}")
-
-        self.logger.info(f"Enrichment complete: {enriched_count}/{len(self.data)} records enriched.")
-        return enriched_count
 
     def close(self):
         self.logger.info("Scraping session ended. Reviewing data...")
