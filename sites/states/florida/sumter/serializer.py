@@ -5,6 +5,7 @@ from core.logger import get_logger
 
 logger = get_logger("sumter_serializer", log_file="logs/sumter_serializer.log")
 
+
 def save_csv(data, path):
     Path(path).parent.mkdir(parents=True, exist_ok=True)
     if not data:

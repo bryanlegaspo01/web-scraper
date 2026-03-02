@@ -43,7 +43,7 @@ def fetch_archive_links():
             text = a.get_text().strip()
             href = a["href"]
             if "Sale Results" in text and "PDF" in text.upper():
-                full_url = urljoin(ROOT_URL, href) # type: ignore
+                full_url = urljoin(ROOT_URL, href)  # type: ignore
                 if full_url not in links:
                     links.append(full_url)
 
