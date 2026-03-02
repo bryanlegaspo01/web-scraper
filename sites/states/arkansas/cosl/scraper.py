@@ -1,9 +1,11 @@
 import requests
+import io
+from playwright.sync_api import sync_playwright
+from urllib.parse import urljoin
 from .parser import CoslParser
 from .serializer import CoslSerializer
 import yaml
 from time import sleep
-from urllib.parse import urljoin
 
 class CoslScraper:
     def __init__(self, config_file: str) -> None:
@@ -11,74 +13,70 @@ class CoslScraper:
             self.config = yaml.safe_load(f)
 
         self.base_url = self.config["base_url"]
-        self.view_base_url = self.config["view_base_url"]
-        self.letters = self.config["letters"]
+        self.excel_page_url = self.config["excel_page_url"]
         self.headers = self.config.get("headers", {})
-        self.timeout = self.config.get("timeout", 30)  # updated timeout
+        self.timeout = self.config.get("timeout", 30)
         self.max_retries = self.config.get("max_retries", 3)
 
         self.parser = CoslParser()
         self.serializer = CoslSerializer(self.config["output_file"])
 
-    def fetch_with_retries(self, url: str) -> str | None:
+    def fetch_with_retries(self, url: str, stream: bool = False):
         """Fetch URL with retry logic and exponential backoff"""
         for attempt in range(1, self.max_retries + 1):
             try:
-                resp = requests.get(url, headers=self.headers, timeout=self.timeout)
+                resp = requests.get(url, headers=self.headers, timeout=self.timeout, stream=stream)
                 if resp.status_code == 200:
-                    return resp.text
+                    return resp
                 else:
                     print(f"Warning: status {resp.status_code} for {url}")
             except requests.RequestException as e:
                 print(f"Attempt {attempt} failed for {url}: {e}")
 
             if attempt < self.max_retries:
-                sleep(2 ** attempt)  # 2, 4, 8 seconds
+                sleep(2 ** attempt)
 
         print(f"Failed to fetch {url} after {self.max_retries} attempts")
         return None
 
+    def find_excel_download_url(self) -> str | None:
+        """
+        Use Playwright to fully render the Excess page, then locate
+        the Excel download link via the 'far fa-file-excel' icon.
+        """
+        print(f"Visiting page: {self.excel_page_url}")
+        with sync_playwright() as p:
+            browser = p.chromium.launch(headless=True)
+            page = browser.new_page()
+            page.goto(self.excel_page_url, wait_until="networkidle")
+
+            # Locate anchor containing the Excel icon
+            anchor = page.query_selector("a:has(i.far.fa-file-excel)")
+            href = anchor.get_attribute("href") if anchor else None
+            browser.close()
+
+        if not href:
+            print("Could not find Excel download link on the page.")
+            return None
+
+        return href if href.startswith("http") else urljoin(self.base_url, href)
 
     def scrape(self):
-        for letter in self.letters:
-            page = 1
-            page_failures = 0
+        excel_url = self.find_excel_download_url()
+        if not excel_url:
+            print("Aborting: no Excel URL found.")
+            return
 
-            while True:
-                url = f"{self.base_url}?pageNumber={page}&currentFilter={letter}"
-                html = self.fetch_with_retries(url)
+        print(f"Downloading Excel from: {excel_url}")
+        resp = self.fetch_with_retries(excel_url, stream=True)
+        if not resp:
+            print("Aborting: could not download Excel file.")
+            return
 
-                if not html:
-                    page_failures += 1
+        rows = self.parser.parse_excel_bytes(io.BytesIO(resp.content))
+        print(f"Parsed {len(rows)} rows from Excel.")
 
-                    if page_failures >= self.max_retries:
-                        print(f"Page {page} failed repeatedly. Skipping to next letter.")
-                        break
+        for row in rows:
+            self.serializer.write_row(row)
 
-                    print(f"Page {page} failed. Retrying...")
-                    sleep(1)
-                    continue
-
-                page_failures = 0
-
-                rows = self.parser.parse_list_page(html)
-                if not rows:
-                    break
-
-                for row in rows:
-                    view_link = row.get("view_link")
-
-                    if view_link:
-                        view_url = urljoin(self.view_base_url, view_link)
-                        view_html = self.fetch_with_retries(view_url)
-
-                        if view_html:
-                            details = self.parser.parse_view_page(view_html)
-                            row.update(details)
-
-                    self.serializer.write_row(row)
-
-                print(f"Letter {letter} page {page} done")
-                page += 1
-                sleep(0.5)
-
+        print("Done. All rows written to output.")
