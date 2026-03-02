@@ -5,6 +5,7 @@ Lucas PDF-based scraper does not rely on these selectors, but they are
 kept for reference and potential future HTML-based scrapers.
 """
 
+
 class Selectors:
     # Table selectors
     TABLE = "table"
