@@ -1,4 +1,3 @@
-import playwright
 import requests
 from io import BytesIO
 from .parser import SumterParser
@@ -11,12 +10,12 @@ from datetime import datetime
 import re
 import os
 import json
-import csv, time
+import csv
 
 logger = get_logger("sumter_scraper", log_file="logs/sumter_scraper.log")
 
-class SumterScraper:
 
+class SumterScraper:
     def __init__(self, config):
         self.config = config
         self.parser = SumterParser()
@@ -26,7 +25,9 @@ class SumterScraper:
         page_url = self.config["request"]["url"]
         headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
 
-        r = requests.get(page_url, headers=headers, timeout=self.config["request"].get("timeout", 60))
+        r = requests.get(
+            page_url, headers=headers, timeout=self.config["request"].get("timeout", 60)
+        )
         r.raise_for_status()
 
         soup = BeautifulSoup(r.text, "html.parser")
@@ -56,7 +57,7 @@ class SumterScraper:
             r.raise_for_status()
             logger.info("PDF downloaded successfully")
             return BytesIO(r.content)
-        except requests.RequestException as e:
+        except requests.RequestException:
             logger.exception("Failed to download PDF")
             raise
 
@@ -92,8 +93,6 @@ class SumterScraper:
             writer.writeheader()
             writer.writerows(data)
 
-
-
     def run(self):
         logger.info("Scraper run started")
 
@@ -105,7 +104,9 @@ class SumterScraper:
         processed_parcels = {item["parcel_number"] for item in saved_data}
 
         # Only process parcels not yet done
-        remaining = [r for r in fresh_data if r["parcel_number"] not in processed_parcels]
+        remaining = [
+            r for r in fresh_data if r["parcel_number"] not in processed_parcels
+        ]
 
         logger.info(f"{len(remaining)} parcels remaining to process")
 
@@ -136,7 +137,9 @@ class SumterScraper:
 
                 # Status: no_parcel if empty
                 if not parcel or str(parcel).strip() == "":
-                    record.update({"sale_price": None, "amount_owed": None, "status": "no_parcel"})
+                    record.update(
+                        {"sale_price": None, "amount_owed": None, "status": "no_parcel"}
+                    )
                     saved_data.append(record)
                     logger.info("Parcel missing: set status no_parcel")
                     self.save_progress(saved_data)
@@ -150,7 +153,9 @@ class SumterScraper:
                 sale_date_pdf = record.get("sale_date")
                 surplus_raw = record.get("amount_of_surplus", 0) or 0
                 try:
-                    surplus = float(str(surplus_raw).replace("$", "").replace(",", "").strip())
+                    surplus = float(
+                        str(surplus_raw).replace("$", "").replace(",", "").strip()
+                    )
                 except (ValueError, AttributeError):
                     surplus = 0.0
 
@@ -159,22 +164,30 @@ class SumterScraper:
                     page.goto("https://www.sumterpa.com/", wait_until="networkidle")
 
                     # Step 2: Click menu -> Record Search
-                    page.wait_for_selector("a.dashicons-search.mega-menu-link", timeout=10000)
+                    page.wait_for_selector(
+                        "a.dashicons-search.mega-menu-link", timeout=10000
+                    )
                     page.click("a.dashicons-search.mega-menu-link")
-                    page.wait_for_selector("a.mega-menu-link[href*='PageType=Search']", timeout=10000)
+                    page.wait_for_selector(
+                        "a.mega-menu-link[href*='PageType=Search']", timeout=10000
+                    )
                     page.click("a.mega-menu-link[href*='PageType=Search']")
                     page.wait_for_timeout(500)
 
                     # Accept modal if it appears
                     try:
-                        page.wait_for_selector("a.btn.btn-primary.button-1", timeout=3000)
+                        page.wait_for_selector(
+                            "a.btn.btn-primary.button-1", timeout=3000
+                        )
                         page.click("a.btn.btn-primary.button-1")
                         page.wait_for_timeout(500)
-                    except:
+                    except Exception:
                         pass
 
                     # Step 3: Enter parcel
-                    page.wait_for_selector("#ctlBodyPane_ctl02_ctl01_txtParcelID", timeout=10000)
+                    page.wait_for_selector(
+                        "#ctlBodyPane_ctl02_ctl01_txtParcelID", timeout=10000
+                    )
                     page.fill("#ctlBodyPane_ctl02_ctl01_txtParcelID", parcel)
 
                     # Step 4: Click search
@@ -183,41 +196,57 @@ class SumterScraper:
 
                     # Step 5: Wait for table and match sale date
                     try:
-                        page.wait_for_selector("#ctlBodyPane_ctl07_ctl01_grdSales tbody tr", timeout=10000)
+                        page.wait_for_selector(
+                            "#ctlBodyPane_ctl07_ctl01_grdSales tbody tr", timeout=10000
+                        )
                         sale_price = self._match_sale_date(page, sale_date_pdf)
 
                         if sale_price is not None:
-                            record.update({
-                                "sale_price": sale_price,
-                                "amount_owed": sale_price - surplus,
-                                "status": "done"
-                            })
+                            record.update(
+                                {
+                                    "sale_price": sale_price,
+                                    "amount_owed": sale_price - surplus,
+                                    "status": "done",
+                                }
+                            )
                         else:
-                            record.update({
-                                "sale_price": None,
-                                "amount_owed": None,
-                                "status": "no_data"
-                            })
+                            record.update(
+                                {
+                                    "sale_price": None,
+                                    "amount_owed": None,
+                                    "status": "no_data",
+                                }
+                            )
 
                     except PlaywrightTimeoutError:
-                        logger.warning(f"Timeout loading sales table for parcel {parcel}")
-                        record.update({
-                            "sale_price": None,
-                            "amount_owed": None,
-                            "status": "failed"
-                        })
+                        logger.warning(
+                            f"Timeout loading sales table for parcel {parcel}"
+                        )
+                        record.update(
+                            {
+                                "sale_price": None,
+                                "amount_owed": None,
+                                "status": "failed",
+                            }
+                        )
 
                     except Exception:
-                        logger.exception(f"Unexpected error parsing sales table for parcel {parcel}")
-                        record.update({
-                            "sale_price": None,
-                            "amount_owed": None,
-                            "status": "failed"
-                        })
+                        logger.exception(
+                            f"Unexpected error parsing sales table for parcel {parcel}"
+                        )
+                        record.update(
+                            {
+                                "sale_price": None,
+                                "amount_owed": None,
+                                "status": "failed",
+                            }
+                        )
 
                 except Exception:
                     logger.exception(f"Failed parcel {parcel} at main scraping step")
-                    record.update({"sale_price": None, "amount_owed": None, "status": "failed"})
+                    record.update(
+                        {"sale_price": None, "amount_owed": None, "status": "failed"}
+                    )
 
                 saved_data.append(record)
                 self.save_progress(saved_data)
@@ -228,12 +257,12 @@ class SumterScraper:
 
             browser.close()
         return records
-    
+
     def _match_sale_date(self, page, sale_date_pdf):
         try:
             dt = datetime.strptime(sale_date_pdf, "%m/%d/%Y")
             normalized = f"{dt.month}/{dt.day}/{dt.year}"
-        except:
+        except ValueError:
             normalized = None
 
         rows = page.query_selector_all("#ctlBodyPane_ctl07_ctl01_grdSales tbody tr")
