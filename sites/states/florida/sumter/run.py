@@ -3,7 +3,7 @@ import yaml
 
 from .scraper import SumterScraper
 from .serializer import save_csv, save_json
-from core.logger import get_logger   
+from core.logger import get_logger
 
 
 logger = get_logger("sumter_run", log_file="logs/sumter_run.log")
@@ -38,7 +38,7 @@ def main():
         print(f"Saved {len(data)} records")
         logger.info("Run completed successfully")
 
-    except Exception as e:
+    except Exception:
         logger.exception("Scraper failed with error")
         raise
 
