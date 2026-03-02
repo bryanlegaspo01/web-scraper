@@ -1,6 +1,7 @@
 site:
-  name: miami dade County
-  state: florida
-  county: miami_dade
-  url: https://example.gov
-  enabled: true
+  url: "https://www.clarkcountynv.gov/government/elected_officials/county_treasurer/excess-proceeds"
+  name: "Clark County Treasurer"
+  
+settings:
+  wait_min: 3
+  wait_max: 6

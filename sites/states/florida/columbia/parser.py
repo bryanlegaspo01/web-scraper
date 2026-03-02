@@ -9,6 +9,7 @@ logger = get_logger("columbia_parser")
 
 class ColumbiaParser:
     """Parser for Columbia County Unclaimed Tax Deed Funds"""
+
     EXPECTED_COLUMNS = 6
 
     @staticmethod

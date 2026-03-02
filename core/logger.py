@@ -1,7 +1,7 @@
 """Logging setup"""
+
 import logging
-import sys
-from pathlib import Path
+
 
 def get_logger(name, log_file=None):
     """Get configured logger instance"""

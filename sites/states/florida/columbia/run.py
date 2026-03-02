@@ -12,7 +12,7 @@ from core.logger import get_logger
 logger = get_logger("columbia_main")
 
 CONFIG_PATH = Path(__file__).parent / "config.yaml"
-CSV_FILE = "data/raw/florida/columbia/columbia_fl_unclaimed_tax_deed_funds.csv"
+CSV_FILE = "data/florida/columbia/columbia_fl_unclaimed_tax_deed_funds.csv"
 
 
 async def enrich_csv_with_sales():
