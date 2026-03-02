@@ -1,5 +1,10 @@
 endpoint: ${BACKEND_API_URL}
 api_key: ${BACKEND_API_KEY}
+api_key_header: x-api-key
 timeout: 30
 retry_attempts: 3
 retry_delay: 5
+batch_size: 100
+use_batch: true
+dedupe_enabled: true
+placeholder_policy: autofill
