@@ -1,4 +1,5 @@
 """Browser driver factory supporting Selenium and Playwright."""
+
 from __future__ import annotations
 
 from typing import Any
@@ -46,7 +47,7 @@ class PlaywrightElement:
 
     @property
     def text(self) -> str:
-        text = self._locator.inner_text(timeout=0) if self._locator else ""
+        text = self._locator.inner_text() if self._locator else ""
         return text.strip() if text else ""
 
     def get_attribute(self, name: str) -> str | None:
@@ -136,14 +137,16 @@ class PlaywrightDriver:
         return [PlaywrightElement(locator.nth(i)) for i in range(count)]
 
     def quit(self) -> None:
-        if self._page:
-            self._page.close()
-        if self._context:
-            self._context.close()
-        if self._browser:
-            self._browser.close()
-        if self._pw:
-            self._pw.stop()
+        try:
+            if self._page:
+                self._page.close()
+            if self._context:
+                self._context.close()
+            if self._browser:
+                self._browser.close()
+        finally:
+            if self._pw:
+                self._pw.stop()
 
 
 def _to_playwright_selector(by: str, value: str) -> str:
@@ -157,11 +160,11 @@ def _to_playwright_selector(by: str, value: str) -> str:
     if by_lower == "class name":
         return "." + ".".join(value.split())
     if by_lower == "name":
-        return f"[name=\"{value}\"]"
+        return f'[name="{value}"]'
     if by_lower == "xpath":
         return f"xpath={value}"
     if by_lower == "link text":
-        return f"text=\"{value}\""
+        return f'text="{value}"'
     if by_lower == "partial link text":
         return f"text={value}"
     return value

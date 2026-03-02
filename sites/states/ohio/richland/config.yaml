@@ -1,0 +1,18 @@
+site:
+  name: Richland County
+  state: ohio
+  county: richland
+  url: https://qpublic.schneidercorp.com/Application.aspx?AppID=1067&LayerID=25465&PageTypeID=33&PageID=10476
+  enabled: true
+
+scraping:
+  use_cdp: true
+  cdp_url: http://localhost:9222
+  headless: false
+
+output:
+  data_dir: data/ohio/richland
+  log_dir: logs/ohio/richland
+
+headers:
+  User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36

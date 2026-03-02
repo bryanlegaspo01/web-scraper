@@ -1,0 +1,53 @@
+2026-02-19 01:37:04,976 - INFO - Playwright Mortgage Scraper started
+2026-02-19 01:37:34,905 - ERROR - Playwright Scraper error: Page.goto: net::ERR_ABORTED at https://excesselite.com/
+Call log:
+  - navigating to "https://excesselite.com/", waiting until "domcontentloaded"
+Traceback (most recent call last):
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\excesselite\main.py", line 29, in main
+    run_playwright_scraper()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\excesselite\scrapers\scraper1.py", line 268, in run_playwright_scraper
+    main()
+    ~~~~^^
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\excesselite\scrapers\scraper1.py", line 217, in main
+    all_states = get_all_states(page)
+  File "C:\Users\USER\web_scraper\surplus-scraper\sites\excesselite\scrapers\scraper1.py", line 90, in get_all_states
+    page.goto(BASE_URL, wait_until="domcontentloaded", timeout=90000)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\sync_api\_generated.py", line 9054, in goto
+    self._sync(
+    ~~~~~~~~~~^
+        self._impl_obj.goto(
+        ^^^^^^^^^^^^^^^^^^^^
+            url=url, timeout=timeout, waitUntil=wait_until, referer=referer
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        )
+        ^
+    )
+    ^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_page.py", line 552, in goto
+    return await self._main_frame.goto(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_frame.py", line 153, in goto
+    await self._channel.send(
+        "goto", self._navigation_timeout, locals_to_params(locals())
+    )
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\playwright\_impl\_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Page.goto: net::ERR_ABORTED at https://excesselite.com/
+Call log:
+  - navigating to "https://excesselite.com/", waiting until "domcontentloaded"
+
+2026-02-19 01:37:34,911 - INFO - Playwright Mortgage Scraper finished
+2026-02-19 01:38:24,556 - INFO - Playwright Mortgage Scraper started
+2026-02-19 01:39:05,833 - INFO - Playwright Mortgage Scraper completed successfully
+2026-02-19 01:39:05,833 - INFO - Playwright Mortgage Scraper finished
