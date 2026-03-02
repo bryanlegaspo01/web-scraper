@@ -7,6 +7,8 @@ import io
 import json
 from urllib.parse import urljoin
 
+from sites.excesselite.config import BASE_URL
+
 
 def clean_currency(value):
     """Removes symbols and converts to float for the 'price' field."""
@@ -38,7 +40,7 @@ def fetch_archive_links():
             text = a.get_text().strip()
             href = a["href"]
             if "Sale Results" in text and "PDF" in text.upper():
-                full_url = urljoin(ROOT_URL, href)
+                full_url = urljoin(ROOT_URL, href) # type: ignore
                 if full_url not in links:
                     links.append(full_url)
 
@@ -131,7 +133,7 @@ def main():
             print(f"  -> Failed {url}: {e}")
 
     # Final data structure
-    output_obj = {"county": COUNTY, "state": STATE, "items": all_items}
+    output_obj = {"county": COUNTY, "state": STATE, "items": all_items} # type: ignore
 
     if all_items:
         # Create consolidated CSV
