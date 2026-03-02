@@ -9,6 +9,7 @@ logger = get_logger("columbia_parser")
 
 class ColumbiaParser:
     """Parser for Columbia County Unclaimed Tax Deed Funds"""
+
     EXPECTED_COLUMNS = 6
 
     @staticmethod
@@ -87,7 +88,6 @@ class ColumbiaParser:
         VALID_YEARS = ["2024", "2025", "2026"]
 
         for row in history_rows:
-
             cols = row.find_all("td")
             if len(cols) < 8:
                 continue
@@ -107,7 +107,6 @@ class ColumbiaParser:
                 and date_text[:4] in VALID_YEARS
                 and grantee == owner_name.upper()
             ):
-
                 sale_price = ColumbiaParser.clean_currency(sale_text)
 
                 return {

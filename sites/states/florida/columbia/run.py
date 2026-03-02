@@ -3,7 +3,7 @@ import yaml
 import csv
 import re
 import asyncio
-import logging
+
 
 from .scraper import scrape_property, get_browser, run_scraper
 from .serializer import Serializer
@@ -12,7 +12,7 @@ from core.logger import get_logger
 logger = get_logger("columbia_main")
 
 CONFIG_PATH = Path(__file__).parent / "config.yaml"
-CSV_FILE = "data/raw/florida/columbia/columbia_fl_unclaimed_tax_deed_funds.csv"
+CSV_FILE = "data/florida/columbia/columbia_fl_unclaimed_tax_deed_funds.csv"
 
 
 async def enrich_csv_with_sales():
@@ -39,7 +39,7 @@ async def enrich_csv_with_sales():
         # Convert unclaimed amount safely
         try:
             raw_amount = row.get("Unclaimed Amount", "0")
-            raw_amount = re.sub(r'[^0-9.]', '', str(raw_amount))
+            raw_amount = re.sub(r"[^0-9.]", "", str(raw_amount))
             unclaimed_amount = float(raw_amount) if raw_amount else 0.0
         except Exception:
             unclaimed_amount = 0.0
@@ -97,8 +97,12 @@ def run_full_scraper():
         return
 
     output_path = config.get("output_path", "output")
-    Serializer.save_csv(records, output_path, "columbia_fl_unclaimed_tax_deed_funds.csv")
-    Serializer.save_json(records, output_path, "columbia_fl_unclaimed_tax_deed_funds.jsonl")
+    Serializer.save_csv(
+        records, output_path, "columbia_fl_unclaimed_tax_deed_funds.csv"
+    )
+    Serializer.save_json(
+        records, output_path, "columbia_fl_unclaimed_tax_deed_funds.jsonl"
+    )
 
     logger.info(
         "Scraper finished successfully. Scraped %d records. Saved to %s",
