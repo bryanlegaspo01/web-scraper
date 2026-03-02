@@ -7,7 +7,10 @@ import io
 import json
 from urllib.parse import urljoin
 
-from sites.excesselite.config import BASE_URL
+BASE_URL = "https://www.co.walworth.wi.us/Archive.aspx?AMID=38"
+ROOT_URL = "https://www.co.walworth.wi.us/"
+COUNTY = "Walworth"
+STATE = "Wisconsin"
 
 
 def clean_currency(value):
@@ -133,7 +136,7 @@ def main():
             print(f"  -> Failed {url}: {e}")
 
     # Final data structure
-    output_obj = {"county": COUNTY, "state": STATE, "items": all_items} # type: ignore
+    output_obj = {"county": COUNTY, "state": STATE, "items": all_items}
 
     if all_items:
         # Create consolidated CSV

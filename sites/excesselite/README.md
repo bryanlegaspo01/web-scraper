@@ -13,12 +13,16 @@ Set credentials only via environment variables:
 
 - `SCRAPER_EMAIL`
 - `SCRAPER_PASSWORD`
+- `BACKEND_API_URL`
+- `BACKEND_API_KEY`
 
 Example (PowerShell):
 
 ```powershell
 $env:SCRAPER_EMAIL="your-email@example.com"
 $env:SCRAPER_PASSWORD="your-password"
+$env:BACKEND_API_URL="https://surplus-db-mw-9biyd.ondigitalocean.app/api"
+$env:BACKEND_API_KEY="your-api-key"
 ```
 
 ## Install
@@ -50,6 +54,12 @@ Example dry-run for one state:
 python run.py --state ohio --dry-run --no-headless
 ```
 
+Example submit run:
+
+```bash
+python run.py --state ohio
+```
+
 ## Middleware outputs
 
 By default, files are written under the repository root `output/` directory:
@@ -69,6 +79,30 @@ Logs are written under the repository root `logs/` directory.
 - `surplus_fund`
 - `sale_amount`
 - `contact_information`
+
+Backend submission artifacts:
+
+- `submitted.json` (successful fingerprints and mode metadata)
+- `failed.json` (failed payloads and API errors)
+
+## Payload mapping notes (CreateLeadDto)
+
+Middleware maps each lead row into required sections:
+
+- `lead`: source is always `excesselite`, status is `new`, foreclosure type derived or `unknown`
+- `case`: case number from row or `UNKNOWN_CASE`
+- `property`: address from row or `UNKNOWN ADDRESS`
+- `auction`: surplus amount coerced to numeric (fallback `0`)
+- `contacts`: always includes one contact, with `first_name` fallback `Unknown`
+- `resources`: includes source lead URL when present
+
+If required data is missing, placeholders are auto-filled (`placeholder_policy: autofill`).
+
+## Backend troubleshooting
+
+- `401/403` usually means invalid/missing API key or wrong `api_key_header`.
+- Transport/preflight failures fail the run with non-zero exit.
+- Row-level validation failures are written to `failed.json` and do not fail the full run.
 
 Buckets in audit artifacts:
 

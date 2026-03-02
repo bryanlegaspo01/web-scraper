@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "property_owner_address": { "type": "string" },
+    "application_number": { "type": "string" },
+    "sale_date": { "type": "string" },
+    "amount_of_surplus": { "type": "string" },
+    "parcel_number": { "type": "string" },
+    "application_date": { "type": "string" },
+    "claims": { "type": "string" },
+    "source_url": { "type": "string" },
+    "scraped_at": { "type": "string" }
+  }
+}

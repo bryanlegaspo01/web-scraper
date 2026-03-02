@@ -10,14 +10,14 @@ import yaml
 project_root = Path(__file__).parent.parent.parent.parent.parent
 sys.path.insert(0, str(project_root))
 
-from core.browser import create_driver  # noqa: E402
-from sites.states.florida.polkcountyscraper.parser import Parser  # noqa: E402
-from sites.states.florida.polkcountyscraper.scraper import Scraper  # noqa: E402
-from sites.states.florida.polkcountyscraper.serializer import Serializer  # noqa: E402
-
 
 def main():
     """Run the Polk County scraper"""
+    from core.browser import create_driver
+    from sites.states.florida.polkcountyscraper.scraper import Scraper
+    from sites.states.florida.polkcountyscraper.parser import Parser
+    from sites.states.florida.polkcountyscraper.serializer import Serializer
+
     print(f"Running {Path(__file__).parent.name} scraper...")
 
     # Load configuration

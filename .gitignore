@@ -14,6 +14,14 @@ logs/*
 output/*
 !output/.gitkeep
 
+# Data and logs in any subdirectory
+**/data/*
+!**/data/.gitkeep
+**/logs/*
+!**/logs/.gitkeep
+**/output/*
+!**/output/.gitkeep
+
 # Legacy scraper artifacts (old folder layout)
 sites/excesselite/logs/*
 sites/excesselite/output/*
