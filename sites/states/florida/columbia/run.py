@@ -3,7 +3,6 @@ import yaml
 import csv
 import re
 import asyncio
-import logging
 
 from .scraper import scrape_property, get_browser, run_scraper
 from .serializer import Serializer
