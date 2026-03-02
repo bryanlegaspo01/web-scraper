@@ -1,0 +1,46 @@
+[
+  {
+    "case_number": "2010 CV 01767",
+    "owner_name": "MWAWAZA SANYIKA",
+    "address": "310 SANDALWOOD DRIVE, DAYTON, OH 45405",
+    "mailing_address": "2344 DANFORD SQ",
+    "surplus_fund_amount": "$1,536.83",
+    "latest_sale_date": "01-APR-25",
+    "latest_sale_price": "$37,000",
+    "parcel_number": "R72 11207 0052",
+    "scraped_at": "2026-02-20T11:31:43.921510+00:00"
+  },
+  {
+    "case_number": "2010 CV 00106",
+    "owner_name": "MICHAEL T SALUNGA",
+    "address": "704 W. 40TH PLACE, APT. 2D, HOBART, IN 46342",
+    "mailing_address": "3307 ULTIMATE WAY",
+    "surplus_fund_amount": "$6,232.74",
+    "latest_sale_date": "14-MAY-19",
+    "latest_sale_price": "$43,000",
+    "parcel_number": "K45 50001 0415",
+    "scraped_at": "2026-02-20T11:54:07.933817+00:00"
+  },
+  {
+    "case_number": "2014 CV 06720",
+    "owner_name": "DAF HOLDINGS LLC",
+    "address": "14 BROOKHAVEN DRIVE, DAYTON, OH 45426-3156",
+    "mailing_address": "14 BROOKHAVEN DR",
+    "surplus_fund_amount": "$4,205.23",
+    "latest_sale_date": "14-DEC-21",
+    "latest_sale_price": "$127,000",
+    "parcel_number": "H33002120034",
+    "scraped_at": "2026-02-20T11:54:07.933817+00:00"
+  },
+  {
+    "case_number": "2012 CV 08977",
+    "owner_name": "MARJORIE L MOEHL DECEASED",
+    "address": "3561 S JOSHUA TREE LANE, GILBERT, AZ 85297",
+    "mailing_address": "PO BOX 751624",
+    "surplus_fund_amount": "$407.47",
+    "latest_sale_date": "23-DEC-19",
+    "latest_sale_price": "",
+    "parcel_number": "M58003040004",
+    "scraped_at": "2026-02-24T15:10:45.879502+00:00"
+  }
+]

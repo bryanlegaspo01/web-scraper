@@ -1,0 +1,17 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "BentonTaxOverage",
+  "type": "object",
+  "properties": {
+    "parcel_id": { "type": "string" },
+    "case_id": { "type": "string" },
+    "former_owner": { "type": "string" },
+    "property_address": { "type": "string" },
+    "mailing_address": { "type": "string" },
+    "sale_date": { "type": "string", "format": "date" },
+    "excess_amount": { "type": "number" },
+    "status": { "type": "string", "enum": ["New", "Verified", "Claimed"] },
+    "scraped_at": { "type": "string", "format": "date-time" }
+  },
+  "required": ["parcel_id", "former_owner", "excess_amount"]
+}
