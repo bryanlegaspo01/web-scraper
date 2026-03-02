@@ -1,0 +1,14 @@
+scraper:
+  state: "Arkansas"
+  county: "BENT"            # from Benton to BENT
+  base_url_cosl: "https://www.cosl.org/Home/Excess/0"
+  base_url_county: "https://www.arcountydata.com/"
+  min_surplus_amount: 2000.00
+  target_year: 2025         # <--- NEW SETTING
+  timeout: 30
+  headless: false
+  user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+  
+paths:
+  output_dir: "data/processed/"
+  log_dir: "logs/"
