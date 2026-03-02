@@ -26,7 +26,9 @@ class CoslScraper:
         """Fetch URL with retry logic and exponential backoff"""
         for attempt in range(1, self.max_retries + 1):
             try:
-                resp = requests.get(url, headers=self.headers, timeout=self.timeout, stream=stream)
+                resp = requests.get(
+                    url, headers=self.headers, timeout=self.timeout, stream=stream
+                )
                 if resp.status_code == 200:
                     return resp
                 else:
@@ -35,7 +37,7 @@ class CoslScraper:
                 print(f"Attempt {attempt} failed for {url}: {e}")
 
             if attempt < self.max_retries:
-                sleep(2 ** attempt)
+                sleep(2**attempt)
 
         print(f"Failed to fetch {url} after {self.max_retries} attempts")
         return None

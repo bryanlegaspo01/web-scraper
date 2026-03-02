@@ -25,9 +25,7 @@ class CoslParser:
             entry = series.to_dict()
 
             # Determine foreclosure_type based on presence of a lien holder name
-            lien = (
-                entry.get("liens", "")
-            ).strip()
+            lien = (entry.get("liens", "")).strip()
 
             entry["foreclosure_type"] = "Tax Lien" if lien else "Tax Sale"
             rows.append(entry)
