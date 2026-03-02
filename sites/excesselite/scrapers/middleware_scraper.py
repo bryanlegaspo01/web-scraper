@@ -4,6 +4,7 @@ import io
 import json
 import logging
 import os
+import socket
 import re
 import sys
 import tempfile
@@ -31,6 +32,8 @@ TARGETS_CSV = "excesselite_intersection_targets.csv"
 AUDIT_JSON = "excesselite_audit.json"
 AUDIT_CSV = "excesselite_audit.csv"
 LEADS_CSV = "excesselite_leads.csv"
+DEFAULT_LOCK_FILE = os.path.join(LOGS_DIR, "excesselite_hourly.lock")
+DEFAULT_LOCK_TIMEOUT_SECONDS = int(os.getenv("EXCESSELITE_LOCK_TIMEOUT_SECONDS", "7200"))
 
 
 def _require_credentials() -> Tuple[str, str]:
@@ -211,6 +214,80 @@ def _build_intersection(
 def _dispatch_targets(targets: List[Dict]) -> None:
     # Placeholder for downstream pipeline dispatch.
     print(f"[middleware] dispatching {len(targets)} intersection targets")
+
+
+class MiddlewareRunLock:
+    def __init__(self, lock_file_path: str, timeout_seconds: int, logger) -> None:
+        self.lock_file_path = lock_file_path
+        self.timeout_seconds = max(int(timeout_seconds or 0), 1)
+        self.logger = logger
+        self.owner = {
+            "pid": os.getpid(),
+            "hostname": socket.gethostname(),
+            "started_at_epoch": int(time.time()),
+            "started_at": datetime.now(timezone.utc).isoformat(),
+        }
+        self.acquired = False
+
+    def acquire(self) -> Tuple[bool, Optional[Dict]]:
+        os.makedirs(os.path.dirname(self.lock_file_path), exist_ok=True)
+        try:
+            with open(self.lock_file_path, "x", encoding="utf-8") as lock_handle:
+                json.dump(self.owner, lock_handle)
+            self.acquired = True
+            return True, None
+        except FileExistsError:
+            holder = self._read_holder()
+            if self._is_stale(holder):
+                self.logger.warning(
+                    "Found stale middleware lock (path=%s holder=%s). Replacing.",
+                    self.lock_file_path,
+                    holder,
+                )
+                try:
+                    os.remove(self.lock_file_path)
+                except FileNotFoundError:
+                    pass
+                except OSError:
+                    return False, holder
+                return self.acquire()
+            return False, holder
+
+    def release(self) -> None:
+        if not self.acquired:
+            return
+        try:
+            holder = self._read_holder()
+            if holder and holder.get("pid") != self.owner.get("pid"):
+                self.logger.warning(
+                    "Skipping lock release due to owner mismatch (expected pid=%s, actual holder=%s)",
+                    self.owner.get("pid"),
+                    holder,
+                )
+                return
+            if os.path.exists(self.lock_file_path):
+                os.remove(self.lock_file_path)
+        except OSError as exc:
+            self.logger.warning("Failed to release middleware lock %s: %s", self.lock_file_path, exc)
+        finally:
+            self.acquired = False
+
+    def _read_holder(self) -> Optional[Dict]:
+        try:
+            with open(self.lock_file_path, "r", encoding="utf-8") as lock_handle:
+                payload = json.load(lock_handle)
+                return payload if isinstance(payload, dict) else None
+        except (FileNotFoundError, json.JSONDecodeError, OSError):
+            return None
+
+    def _is_stale(self, holder: Optional[Dict]) -> bool:
+        if not holder:
+            return True
+        started_at_epoch = holder.get("started_at_epoch")
+        if not isinstance(started_at_epoch, int):
+            return True
+        age = int(time.time()) - started_at_epoch
+        return age >= self.timeout_seconds
 
 
 class ExcessEliteScraper:
@@ -551,6 +628,8 @@ class ExcessEliteMiddlewareScraper:
         output_dir: str = DEFAULT_OUTPUT_DIR,
         storage_state_path: Optional[str] = DEFAULT_STORAGE_STATE,
         save_storage_state: bool = True,
+        lock_file_path: str = DEFAULT_LOCK_FILE,
+        lock_timeout_seconds: int = DEFAULT_LOCK_TIMEOUT_SECONDS,
     ):
         self.selected_states = selected_states
         self.dry_run = dry_run
@@ -558,6 +637,8 @@ class ExcessEliteMiddlewareScraper:
         self.output_dir = output_dir
         self.storage_state_path = storage_state_path
         self.save_storage_state = save_storage_state
+        self.lock_file_path = lock_file_path
+        self.lock_timeout_seconds = max(int(lock_timeout_seconds or 0), 1)
         os.makedirs(LOGS_DIR, exist_ok=True)
         logging.basicConfig(
             filename=os.path.join(LOGS_DIR, "excesselite_middleware.log"),
@@ -567,151 +648,218 @@ class ExcessEliteMiddlewareScraper:
         self.logger = logging.getLogger("excesselite_middleware")
 
     def run(self) -> Dict:
-        os.makedirs(self.output_dir, exist_ok=True)
-        targets_path = os.path.join(self.output_dir, TARGETS_CSV)
-        audit_json_path = os.path.join(self.output_dir, AUDIT_JSON)
-        audit_csv_path = os.path.join(self.output_dir, AUDIT_CSV)
-        leads_csv_path = os.path.join(self.output_dir, LEADS_CSV)
-
-        scraper_config = {
-            "site": {
-                "source_url": f"{BASE_URL.rstrip('/')}/",
-                "leads_url": BASE_URL,
-                "app_url": BASE_URL,
-            },
-            "runtime": {
-                "timeout_ms": DEFAULT_TIMEOUT or 30000,
-                "retry_delay_ms": 1200,
-                "interaction_retries": 3,
-            },
-        }
-        scraper = ExcessEliteScraper(
-            config=scraper_config,
+        lock = MiddlewareRunLock(
+            lock_file_path=self.lock_file_path,
+            timeout_seconds=self.lock_timeout_seconds,
             logger=self.logger,
-            headless=self.headless,
-            storage_state_path=self.storage_state_path,
-            save_storage_state=self.save_storage_state,
         )
-        scraped = scraper.scrape(requested_states=self.selected_states)
-        records = scraped.get("records", [])
-        metadata = scraped.get("metadata", {})
-
-        tax_map = _normalize_records_by_lead_type(records, "tax")
-        mortgage_map = _normalize_records_by_lead_type(records, "mortgage")
-        results = _build_intersection(tax_map=tax_map, mortgage_map=mortgage_map)
-
-        _write_csv(
-            targets_path,
-            results["intersection_targets"],
-            [
-                "state",
-                "county",
-                "source",
-                "tax_lead_count",
-                "tax_lead_link",
-                "mortgage_lead_count",
-                "mortgage_lead_link",
-            ],
-        )
-
-        lead_scraper = ExcessEliteLeadDetailScraper(
-            logger=self.logger,
-            headless=self.headless,
-            storage_state_path=self.storage_state_path,
-            timeout_ms=int(DEFAULT_TIMEOUT or 60000),
-        )
-        lead_rows = lead_scraper.scrape(results["intersection_targets"])
-        _write_csv(
-            leads_csv_path,
-            lead_rows,
-            ExcessEliteLeadDetailScraper.output_fieldnames(),
-        )
-
-        audit_rows: List[Dict] = []
-        for item in results["tax_only"]:
-            audit_rows.append(
-                {
-                    "bucket": "tax_only",
-                    "state": item.get("state", ""),
-                    "county": item.get("county", ""),
-                    "source": "tax",
-                    "lead_count": item.get("lead_count", ""),
-                    "lead_link": "",
-                }
+        acquired, holder = lock.acquire()
+        if not acquired:
+            message = (
+                f"[middleware] skipped: overlapping run detected "
+                f"(lock={self.lock_file_path}, holder={holder})"
             )
-        for item in results["mortgage_only"]:
-            audit_rows.append(
-                {
-                    "bucket": "mortgage_only",
-                    "state": item.get("state", ""),
-                    "county": item.get("county", ""),
-                    "source": "mortgage",
-                    "lead_count": item.get("lead_count", ""),
-                    "lead_link": item.get("lead_link", ""),
-                }
-            )
-        for item in results["intersection_targets"]:
-            audit_rows.append(
-                {
-                    "bucket": "intersection",
-                    "state": item.get("state", ""),
-                    "county": item.get("county", ""),
-                    "source": "intersection",
-                    "lead_count": item.get("mortgage_lead_count", ""),
-                    "lead_link": item.get("mortgage_lead_link", "") or item.get("tax_lead_link", ""),
-                }
+            self.logger.warning(message)
+            print(message)
+            return {
+                "skipped": True,
+                "reason": "lock-held",
+                "lock_file": self.lock_file_path,
+                "lock_holder": holder,
+            }
+
+        try:
+            self.logger.info(
+                "Middleware run started (states=%s, dry_run=%s, lock=%s)",
+                self.selected_states or "ALL",
+                self.dry_run,
+                self.lock_file_path,
             )
 
-        _write_csv(
-            audit_csv_path,
-            audit_rows,
-            ["bucket", "state", "county", "source", "lead_count", "lead_link"],
-        )
+            os.makedirs(self.output_dir, exist_ok=True)
+            targets_path = os.path.join(self.output_dir, TARGETS_CSV)
+            audit_json_path = os.path.join(self.output_dir, AUDIT_JSON)
+            audit_csv_path = os.path.join(self.output_dir, AUDIT_CSV)
+            leads_csv_path = os.path.join(self.output_dir, LEADS_CSV)
 
-        with open(audit_json_path, "w", encoding="utf-8") as json_file:
-            json.dump(
-                {
-                    "metadata": metadata,
-                    "tax_only": results["tax_only"],
-                    "mortgage_only": results["mortgage_only"],
-                    "intersection_targets": results["intersection_targets"],
-                    "selected_states": self.selected_states or [],
-                    "dry_run": self.dry_run,
-                    "counts": {
-                        "tax": len(tax_map),
-                        "mortgage": len(mortgage_map),
-                        "tax_only": len(results["tax_only"]),
-                        "mortgage_only": len(results["mortgage_only"]),
-                        "intersection": len(results["intersection_targets"]),
-                        "lead_rows": len(lead_rows),
-                    },
+            scraper_config = {
+                "site": {
+                    "source_url": f"{BASE_URL.rstrip('/')}/",
+                    "leads_url": BASE_URL,
+                    "app_url": BASE_URL,
                 },
-                json_file,
-                indent=2,
+                "runtime": {
+                    "timeout_ms": DEFAULT_TIMEOUT or 30000,
+                    "retry_delay_ms": 1200,
+                    "interaction_retries": 3,
+                },
+            }
+            scraper = ExcessEliteScraper(
+                config=scraper_config,
+                logger=self.logger,
+                headless=self.headless,
+                storage_state_path=self.storage_state_path,
+                save_storage_state=self.save_storage_state,
+            )
+            scraped = scraper.scrape(requested_states=self.selected_states)
+            records = scraped.get("records", [])
+            metadata = scraped.get("metadata", {})
+
+            tax_map = _normalize_records_by_lead_type(records, "tax")
+            mortgage_map = _normalize_records_by_lead_type(records, "mortgage")
+            results = _build_intersection(tax_map=tax_map, mortgage_map=mortgage_map)
+
+            _write_csv(
+                targets_path,
+                results["intersection_targets"],
+                [
+                    "state",
+                    "county",
+                    "source",
+                    "tax_lead_count",
+                    "tax_lead_link",
+                    "mortgage_lead_count",
+                    "mortgage_lead_link",
+                ],
             )
 
-        if self.dry_run:
-            print("[middleware] dry-run enabled, skipping dispatch")
-        else:
-            _dispatch_targets(results["intersection_targets"])
+            lead_scraper = ExcessEliteLeadDetailScraper(
+                logger=self.logger,
+                headless=self.headless,
+                storage_state_path=self.storage_state_path,
+                timeout_ms=int(DEFAULT_TIMEOUT or 60000),
+            )
+            lead_rows = lead_scraper.scrape(results["intersection_targets"])
+            _write_csv(
+                leads_csv_path,
+                lead_rows,
+                ExcessEliteLeadDetailScraper.output_fieldnames(),
+            )
 
-        print(
-            "[middleware] completed "
-            f"(tax={len(tax_map)}, mortgage={len(mortgage_map)}, "
-            f"intersection={len(results['intersection_targets'])}, lead_rows={len(lead_rows)})"
-        )
-        return {
-            "targets_csv": targets_path,
-            "audit_json": audit_json_path,
-            "audit_csv": audit_csv_path,
-            "leads_csv": leads_csv_path,
-            "counts": {
-                "tax": len(tax_map),
-                "mortgage": len(mortgage_map),
-                "intersection": len(results["intersection_targets"]),
-                "lead_rows": len(lead_rows),
-            },
-        }
+            audit_rows: List[Dict] = []
+            for item in results["tax_only"]:
+                audit_rows.append(
+                    {
+                        "bucket": "tax_only",
+                        "state": item.get("state", ""),
+                        "county": item.get("county", ""),
+                        "source": "tax",
+                        "lead_count": item.get("lead_count", ""),
+                        "lead_link": "",
+                    }
+                )
+            for item in results["mortgage_only"]:
+                audit_rows.append(
+                    {
+                        "bucket": "mortgage_only",
+                        "state": item.get("state", ""),
+                        "county": item.get("county", ""),
+                        "source": "mortgage",
+                        "lead_count": item.get("lead_count", ""),
+                        "lead_link": item.get("lead_link", ""),
+                    }
+                )
+            for item in results["intersection_targets"]:
+                audit_rows.append(
+                    {
+                        "bucket": "intersection",
+                        "state": item.get("state", ""),
+                        "county": item.get("county", ""),
+                        "source": "intersection",
+                        "lead_count": item.get("mortgage_lead_count", ""),
+                        "lead_link": item.get("mortgage_lead_link", "") or item.get("tax_lead_link", ""),
+                    }
+                )
+
+            _write_csv(
+                audit_csv_path,
+                audit_rows,
+                ["bucket", "state", "county", "source", "lead_count", "lead_link"],
+            )
+
+            with open(audit_json_path, "w", encoding="utf-8") as json_file:
+                json.dump(
+                    {
+                        "metadata": metadata,
+                        "tax_only": results["tax_only"],
+                        "mortgage_only": results["mortgage_only"],
+                        "intersection_targets": results["intersection_targets"],
+                        "selected_states": self.selected_states or [],
+                        "dry_run": self.dry_run,
+                        "counts": {
+                            "tax": len(tax_map),
+                            "mortgage": len(mortgage_map),
+                            "tax_only": len(results["tax_only"]),
+                            "mortgage_only": len(results["mortgage_only"]),
+                            "intersection": len(results["intersection_targets"]),
+                            "lead_rows": len(lead_rows),
+                        },
+                    },
+                    json_file,
+                    indent=2,
+                )
+
+            intersection_by_state: Dict[str, int] = {}
+            for row in results["intersection_targets"]:
+                state_name = (row.get("state") or "").strip()
+                if not state_name:
+                    continue
+                intersection_by_state[state_name] = intersection_by_state.get(state_name, 0) + 1
+
+            lead_rows_by_state: Dict[str, int] = {}
+            for row in lead_rows:
+                state_name = (row.get("state") or "").strip()
+                if not state_name:
+                    continue
+                lead_rows_by_state[state_name] = lead_rows_by_state.get(state_name, 0) + 1
+
+            matched_states = metadata.get("matched_states", []) or []
+            skipped_states = metadata.get("skipped_states", []) or []
+            for state_name in sorted(matched_states):
+                self.logger.info(
+                    "STATE_RESULT state=%s status=success intersection=%s lead_rows=%s",
+                    state_name,
+                    intersection_by_state.get(state_name, 0),
+                    lead_rows_by_state.get(state_name, 0),
+                )
+            for state_name in sorted(skipped_states):
+                self.logger.warning(
+                    "STATE_RESULT state=%s status=failure reason=no_records_discovered",
+                    state_name,
+                )
+
+            if self.dry_run:
+                print("[middleware] dry-run enabled, skipping dispatch")
+            else:
+                _dispatch_targets(results["intersection_targets"])
+
+            print(
+                "[middleware] completed "
+                f"(tax={len(tax_map)}, mortgage={len(mortgage_map)}, "
+                f"intersection={len(results['intersection_targets'])}, lead_rows={len(lead_rows)})"
+            )
+            self.logger.info(
+                "Middleware run completed (tax=%s mortgage=%s intersection=%s lead_rows=%s)",
+                len(tax_map),
+                len(mortgage_map),
+                len(results["intersection_targets"]),
+                len(lead_rows),
+            )
+            return {
+                "targets_csv": targets_path,
+                "audit_json": audit_json_path,
+                "audit_csv": audit_csv_path,
+                "leads_csv": leads_csv_path,
+                "counts": {
+                    "tax": len(tax_map),
+                    "mortgage": len(mortgage_map),
+                    "intersection": len(results["intersection_targets"]),
+                    "lead_rows": len(lead_rows),
+                },
+                "lock_file": self.lock_file_path,
+            }
+        finally:
+            lock.release()
 
 
 class ExcessEliteLeadDetailScraper:
@@ -1269,6 +1417,17 @@ def parse_args():
         default=DEFAULT_STORAGE_STATE,
         help="Optional storage state path for session reuse.",
     )
+    parser.add_argument(
+        "--lock-file",
+        default=DEFAULT_LOCK_FILE,
+        help="File path used to prevent overlapping middleware cron runs.",
+    )
+    parser.add_argument(
+        "--lock-timeout-seconds",
+        type=int,
+        default=DEFAULT_LOCK_TIMEOUT_SECONDS,
+        help="Treat lock files older than this timeout as stale and replace them.",
+    )
     return parser.parse_args()
 
 
@@ -1281,6 +1440,8 @@ def main():
         output_dir=args.output_dir,
         storage_state_path=args.storage_state,
         save_storage_state=True,
+        lock_file_path=args.lock_file,
+        lock_timeout_seconds=args.lock_timeout_seconds,
     )
     scraper.run()
 

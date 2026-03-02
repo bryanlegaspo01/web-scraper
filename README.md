@@ -75,3 +75,64 @@ python -m sites.states.california.los_angeles.run
 # ExcessElite middleware (from sites/excesselite)
 python run.py --state ohio georgia --dry-run
 ```
+
+## Hourly ExcessElite on DigitalOcean App Platform
+
+Use scheduled App Platform jobs (UTC hourly), one job per state, to run the ExcessElite middleware.
+
+Single-state command:
+
+```bash
+python sites/excesselite/run.py --state ohio --headless
+```
+
+Hourly one-state command (used by scheduler jobs):
+
+```bash
+bash scheduler/scripts/run_excesselite_hourly.sh ohio
+```
+
+App Platform template:
+
+- `.do/app.yaml` contains one `jobs` entry per state (for example `excesselite-ohio-hourly`) with:
+  - `kind: SCHEDULED`
+  - `schedule.cron: "0 * * * *"`
+  - `schedule.time_zone: UTC`
+  - `run_command: bash scheduler/scripts/run_excesselite_hourly.sh <state>`
+
+Logging and overlap behavior:
+
+- DigitalOcean captures stdout/stderr in the App Platform Logs dashboard.
+- File logs are written to `logs/excesselite_middleware.log`.
+- Overlapping runs are prevented with per-state lock files such as `logs/excesselite/excesselite_ohio.lock`.
+
+### doctl runbook (validate, deploy, verify)
+
+```bash
+# 1) Authenticate (if needed)
+doctl auth init
+
+# 2) Validate app spec
+doctl apps spec validate .do/app.yaml
+
+# 3) Create app from spec (first deployment)
+doctl apps create --spec .do/app.yaml
+
+# 4) Or update an existing app
+doctl apps list
+doctl apps update <APP_ID> --spec .do/app.yaml
+
+# 5) Check scheduled job runtime logs
+doctl apps logs <APP_ID> --type run --follow
+
+# 6) Optional: trigger a manual run for smoke test from app console
+# (run command)
+bash scheduler/scripts/run_excesselite_hourly.sh
+```
+
+Smoke-test checklist:
+
+- Confirm per-state job components (for example `excesselite-ohio-hourly`) appear in App Platform.
+- Confirm schedule is `0 * * * *` and timezone is `UTC`.
+- Confirm logs include `STATE_RESULT` lines per state.
+- Confirm overlap skip message appears if two runs collide.
