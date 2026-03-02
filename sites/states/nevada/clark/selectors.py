@@ -7,7 +7,7 @@ class Selectors:
     # --- SITE B: ASSESSOR (PROPERTY ENRICHMENT) ---
     SEARCH_INPUT = "#tbParcel"
     SEARCH_SUBMIT = "#btnSubmit"
-    
+
     # Detail Page - General Info
     LBL_OWNER = "#lblOwner1"
     LBL_ADDR1 = "#lblAddr1"
@@ -16,7 +16,7 @@ class Selectors:
     LBL_LOCATION = "#lblLocation"
     LBL_SALE_PRICE = "#lblSalePrice"
     LBL_SALE_DATE = "#lblSaleDate"
-    
+
     # Action Buttons
     BTN_OWNER_HISTORY = "#linkOwnerHistory"
 

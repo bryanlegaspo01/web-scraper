@@ -42,7 +42,9 @@ except ModuleNotFoundError:
 
 def _require_credentials() -> Tuple[str, str]:
     if not EMAIL or not PASSWORD:
-        raise ValueError("Missing SCRAPER_EMAIL or SCRAPER_PASSWORD environment variables.")
+        raise ValueError(
+            "Missing SCRAPER_EMAIL or SCRAPER_PASSWORD environment variables."
+        )
     return EMAIL, PASSWORD
 
 
@@ -50,7 +52,9 @@ def login(page, email: Optional[str] = None, password: Optional[str] = None) -> 
     user_email = email or EMAIL
     user_password = password or PASSWORD
     if not user_email or not user_password:
-        raise ValueError("Missing SCRAPER_EMAIL or SCRAPER_PASSWORD environment variables.")
+        raise ValueError(
+            "Missing SCRAPER_EMAIL or SCRAPER_PASSWORD environment variables."
+        )
 
     page.goto(LOGIN_URL, wait_until="domcontentloaded", timeout=90000)
     page.wait_for_load_state("networkidle")
@@ -81,18 +85,20 @@ def _collect_state_urls(page) -> List[str]:
     return list(dict.fromkeys(urls))
 
 
-def _filter_state_urls(state_urls: List[str], selected_states: Optional[List[str]]) -> List[str]:
+def _filter_state_urls(
+    state_urls: List[str], selected_states: Optional[List[str]]
+) -> List[str]:
     if not selected_states:
         return state_urls
     selected = {state.lower().strip() for state in selected_states}
     return [
-        url
-        for url in state_urls
-        if url.rstrip("/").split("/")[-1].lower() in selected
+        url for url in state_urls if url.rstrip("/").split("/")[-1].lower() in selected
     ]
 
 
-def collect_tax_records(page, selected_states: Optional[List[str]] = None) -> List[Dict]:
+def collect_tax_records(
+    page, selected_states: Optional[List[str]] = None
+) -> List[Dict]:
     page.set_default_timeout(DEFAULT_TIMEOUT)
     page.goto(NATION_REPORTS_URL, wait_until="domcontentloaded", timeout=90000)
     page.wait_for_selector("div.grid a", timeout=60000)
@@ -121,7 +127,9 @@ def collect_tax_records(page, selected_states: Optional[List[str]] = None) -> Li
             card = counties.nth(i)
             county_name = card.locator("h3").first.inner_text().strip()
 
-            lead_locator = card.locator("p:has-text('Lead List'), p:has-text('Lead Lists')")
+            lead_locator = card.locator(
+                "p:has-text('Lead List'), p:has-text('Lead Lists')"
+            )
             if lead_locator.count() == 0:
                 continue
             lead_text = lead_locator.first.inner_text().strip().lower()
@@ -136,7 +144,9 @@ def collect_tax_records(page, selected_states: Optional[List[str]] = None) -> Li
             lead_href = ""
             try:
                 if card.locator("a").count() > 0:
-                    lead_href = (card.locator("a").first.get_attribute("href") or "").strip()
+                    lead_href = (
+                        card.locator("a").first.get_attribute("href") or ""
+                    ).strip()
             except Exception:
                 lead_href = ""
             lead_link = urljoin(BASE_URL, lead_href) if lead_href else ""
@@ -155,10 +165,14 @@ def collect_tax_records(page, selected_states: Optional[List[str]] = None) -> Li
 
 
 class ExcessEliteScraper:
-    def __init__(self, selected_states: Optional[List[str]] = None, headless: bool = False):
+    def __init__(
+        self, selected_states: Optional[List[str]] = None, headless: bool = False
+    ):
         self.results: List[Dict] = []
         self.processed_records: Set[Tuple[str, str]] = set()
-        self.selected_states = [s.lower() for s in selected_states] if selected_states else None
+        self.selected_states = (
+            [s.lower() for s in selected_states] if selected_states else None
+        )
         self.headless = headless
 
         self.setup_logging()
@@ -206,14 +220,18 @@ class ExcessEliteScraper:
     def run(self) -> None:
         _require_credentials()
         with sync_playwright() as playwright:
-            browser = playwright.chromium.launch(headless=self.headless, slow_mo=SLOW_MO)
+            browser = playwright.chromium.launch(
+                headless=self.headless, slow_mo=SLOW_MO
+            )
             context = browser.new_context()
             context.set_default_navigation_timeout(180000)
             page = context.new_page()
 
             try:
                 login(page)
-                new_records = collect_tax_records(page, selected_states=self.selected_states)
+                new_records = collect_tax_records(
+                    page, selected_states=self.selected_states
+                )
                 for record in new_records:
                     self.add_result(record["state"], record["county"])
                 print("\nTax scraper completed successfully.")
@@ -228,7 +246,9 @@ class ExcessEliteScraper:
         os.makedirs(OUTPUT_DIR, exist_ok=True)
         filepath = os.path.join(OUTPUT_DIR, OUTPUT_FILE)
         with open(filepath, "w", newline="", encoding="utf-8") as file_handle:
-            writer = csv.DictWriter(file_handle, fieldnames=["state", "county", "lead_type"])
+            writer = csv.DictWriter(
+                file_handle, fieldnames=["state", "county", "lead_type"]
+            )
             writer.writeheader()
             writer.writerows(self.results)
         self.logger.info("Saved %s tax records.", len(self.results))

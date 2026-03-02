@@ -74,11 +74,11 @@ def _wait_for_content(page, selector: str, timeout: int = 30_000) -> bool:
 
 def _click_agree_button(page) -> bool:
     """Try to click an 'I Agree' or 'Accept' button if present (cookie consent/disclaimer).
-    
+
     Returns True if a button was found and clicked, False if no button was found.
     """
     from sites.states.ohio.montgomery.selectors import AGREE_BUTTON_SELECTORS
-    
+
     for selector in AGREE_BUTTON_SELECTORS:
         try:
             locator = page.locator(selector)
@@ -98,7 +98,9 @@ def _normalize_parcel_number(parcel: str) -> str:
     if len(stripped) == 12:
         normalized = f"{stripped[:3]} {stripped[3:8]} {stripped[8:]}"
         if normalized != parcel:
-            print(f"[scraper]   -> Parcel number normalized: '{parcel}' -> '{normalized}'")
+            print(
+                f"[scraper]   -> Parcel number normalized: '{parcel}' -> '{normalized}'"
+            )
         return normalized
     return parcel
 
@@ -119,6 +121,7 @@ class MontgomeryScraper(BaseScraper):
         # Run full scrape: PDF -> case numbers -> court portal -> records.
 
         from sites.states.ohio.montgomery.serializer import MontgomerySerializer
+
         complete_cases = MontgomerySerializer().load_complete_case_numbers(self.config)
 
         case_numbers = self._extract_case_numbers_from_pdf()
@@ -131,10 +134,14 @@ class MontgomeryScraper(BaseScraper):
 
             # Skip cases that are already fully scraped on disk
             if case_number in complete_cases:
-                print(f"[scraper] [{i + 1}/{len(case_numbers)}] Already complete, skipping: {case_number}")
+                print(
+                    f"[scraper] [{i + 1}/{len(case_numbers)}] Already complete, skipping: {case_number}"
+                )
                 continue
 
-            print(f"[scraper] [{i + 1}/{len(case_numbers)}] Starting case: {case_number} | Excess funds: {pdf_surplus or 'NOT FOUND IN PDF'}")
+            print(
+                f"[scraper] [{i + 1}/{len(case_numbers)}] Starting case: {case_number} | Excess funds: {pdf_surplus or 'NOT FOUND IN PDF'}"
+            )
 
             record = None
             try:
@@ -144,7 +151,7 @@ class MontgomeryScraper(BaseScraper):
 
             if record:
                 records.append(record)
-                self._records.append(record)   # also kept on self for Ctrl+C flush
+                self._records.append(record)  # also kept on self for Ctrl+C flush
                 print(f"[scraper] [{i + 1}/{len(case_numbers)}] Done: {case_number}")
             else:
                 print(f"[scraper] [{i + 1}/{len(case_numbers)}] Skipped: {case_number}")
@@ -152,7 +159,9 @@ class MontgomeryScraper(BaseScraper):
             if i < len(case_numbers) - 1:
                 if i > 0 and i % random.randint(4, 7) == 0:
                     pause = random.uniform(5.0, 10.0)
-                    print(f"[scraper] Taking a short break ({pause:.1f}s) before next case ...")
+                    print(
+                        f"[scraper] Taking a short break ({pause:.1f}s) before next case ..."
+                    )
                     time.sleep(pause)
                 else:
                     _jitter(2.0, 5.0)
@@ -165,7 +174,7 @@ class MontgomeryScraper(BaseScraper):
     # ------------------------------------------------------------------
 
     def _extract_case_numbers_from_pdf(self) -> list[dict]:
-        #Download the excess-funds PDF and extract case numbers + surplus amounts
+        # Download the excess-funds PDF and extract case numbers + surplus amounts
 
         pdf_url = self.config["pdf_url"]
         print(f"[scraper] Downloading PDF: {pdf_url}")
@@ -194,7 +203,7 @@ class MontgomeryScraper(BaseScraper):
                     case_number = None
                     for j in range(len(texts)):
                         if j + 2 < len(texts):
-                            candidate = f"{texts[j]} {texts[j+1]} {texts[j+2]}"
+                            candidate = f"{texts[j]} {texts[j + 1]} {texts[j + 2]}"
                             if case_pattern.match(candidate):
                                 case_number = candidate.upper()
                                 break
@@ -203,36 +212,41 @@ class MontgomeryScraper(BaseScraper):
                             break
 
                     surplus = None
-                    raw_tail = "".join(texts[max(0, len(texts) - 3):])
+                    raw_tail = "".join(texts[max(0, len(texts) - 3) :])
                     amt = re.search(r"\$[\d,]+\.\d{2}$", raw_tail)
                     if amt:
                         surplus = amt.group()
 
                     if case_number and case_number not in seen:
                         seen.add(case_number)
-                        entries.append({
-                            "case_number":         case_number,
-                            "surplus_fund_amount": surplus,
-                        })
+                        entries.append(
+                            {
+                                "case_number": case_number,
+                                "surplus_fund_amount": surplus,
+                            }
+                        )
 
         print(f"[pdf] Extracted {len(entries)} entries. First 3: {entries[:3]}")
         return entries
+
     # ------------------------------------------------------------------
     # Step 2 - Court portal search
     # ------------------------------------------------------------------
 
-    def _scrape_case(self, case_number: str, pdf_surplus: str | None = None) -> dict | None:
+    def _scrape_case(
+        self, case_number: str, pdf_surplus: str | None = None
+    ) -> dict | None:
         """Search one case number and return a parsed record dict."""
         page = self.driver.page
 
         # 1. Return to search tab
-        print(f"[scraper]   -> Returning to search tab ...")
+        print("[scraper]   -> Returning to search tab ...")
         search_nav = page.locator("#navHome a")
         if search_nav.count() > 0:
             _human_click(page, "#navHome a")
             page.wait_for_load_state("networkidle")
         else:
-            print(f"[scraper]   -> First load, navigating to portal ...")
+            print("[scraper]   -> First load, navigating to portal ...")
             page.goto(self.config["court_search_url"], wait_until="networkidle")
         _jitter(1.5, 3.0)
         _random_mouse_wander(page)
@@ -241,12 +255,12 @@ class MontgomeryScraper(BaseScraper):
         _click_agree_button(page)
 
         # 2. Type case number
-        print(f"[scraper]   -> Typing case number ...")
+        print("[scraper]   -> Typing case number ...")
         _human_type(page, CASE_NUMBER_INPUT, case_number)
         _jitter(0.8, 1.8)
 
         # 3. Submit search
-        print(f"[scraper]   -> Clicking search ...")
+        print("[scraper]   -> Clicking search ...")
         input_box = page.locator(CASE_NUMBER_INPUT).bounding_box()
         if input_box:
             page.mouse.move(
@@ -259,7 +273,7 @@ class MontgomeryScraper(BaseScraper):
         _jitter(0.5, 1.2)
 
         # 4. Wait for results
-        print(f"[scraper]   -> Waiting for results ...")
+        print("[scraper]   -> Waiting for results ...")
         try:
             page.wait_for_selector(RESULTS_ROWS, state="visible", timeout=20_000)
         except Exception:
@@ -270,20 +284,20 @@ class MontgomeryScraper(BaseScraper):
         _random_mouse_wander(page)
 
         # 5. Parse results
-        print(f"[scraper]   -> Parsing results ...")
+        print("[scraper]   -> Parsing results ...")
         html = page.content()
         record = self.parser.parse_first_row(html)
         if not record:
             print(f"[scraper]   -> Parser returned no data for {case_number}.")
             return None
-        
+
         if pdf_surplus:
             record["surplus_fund_amount"] = pdf_surplus
 
         # 6. Click first row and wait for Case tab to fully load
         first_row = page.locator(f"{RESULTS_ROWS}:first-child")
         if first_row.count() > 0:
-            print(f"[scraper]   -> Opening case detail ...")
+            print("[scraper]   -> Opening case detail ...")
             _jitter(0.8, 2.0)
 
             box = first_row.bounding_box()
@@ -297,17 +311,17 @@ class MontgomeryScraper(BaseScraper):
                 first_row.click()
 
             page.wait_for_selector("#active_case_id", state="attached", timeout=30_000)
- 
-            print(f"[scraper]   -> Waiting for summary data to load ...")
+
+            print("[scraper]   -> Waiting for summary data to load ...")
             loaded = _wait_for_content(page, "#divSummaryRow1", timeout=30_000)
             if not loaded:
-                print(f"[scraper]   -> WARNING: Summary data may not have loaded fully.")
-    
+                print("[scraper]   -> WARNING: Summary data may not have loaded fully.")
+
             _wait_for_content(page, "#tblSummaryAdditionalInfo", timeout=30_000)
 
             page.wait_for_load_state("networkidle")
             _jitter(1.5, 3.0)
-            print(f"[scraper]   -> Detail page loaded.")
+            print("[scraper]   -> Detail page loaded.")
 
             detail_html = page.content()
             detail_data = self.parser.parse_detail(detail_html)
@@ -318,18 +332,18 @@ class MontgomeryScraper(BaseScraper):
             print(f"[scraper]   -> Defendant name : {defendant or 'NOT FOUND'}")
 
             # 7. Click Service tab and wait for address to load
-            print(f"[scraper]   -> Clicking Service tab ...")
+            print("[scraper]   -> Clicking Service tab ...")
             _jitter(0.8, 1.5)
             _human_click(page, "#menu_CI_Service")
 
-            print(f"[scraper]   -> Waiting for Service data to load ...")
+            print("[scraper]   -> Waiting for Service data to load ...")
             loaded = _wait_for_content(page, "#tblServiceBody", timeout=30_000)
             if not loaded:
-                print(f"[scraper]   -> WARNING: Service data may not have loaded fully.")
+                print("[scraper]   -> WARNING: Service data may not have loaded fully.")
 
             page.wait_for_load_state("networkidle")
             _jitter(1.0, 2.0)
-            print(f"[scraper]   -> Service tab loaded.")
+            print("[scraper]   -> Service tab loaded.")
 
             service_html = page.content()
             service_data = self.parser.parse_detail(service_html)
@@ -337,18 +351,19 @@ class MontgomeryScraper(BaseScraper):
             address = record.get("address")
             print(f"[scraper]   -> Address        : {address or 'NOT FOUND'}")
 
-             # 8. Search parcel using the existing parcel tab from the driver
+            # 8. Search parcel using the existing parcel tab from the driver
             parcel_number = record.get("parcel_number")
             if parcel_number:
-
                 parcel_number = _normalize_parcel_number(parcel_number)
                 print(f"[scraper]   -> Searching parcel: {parcel_number} ...")
                 parcel_url = self.config.get("parcel_search_url", "")
                 parcel_page = self.driver.parcel_page
-            
+
                 current_url = parcel_page.url or ""
                 if "mcrealestate.org" not in current_url:
-                    print(f"[scraper]   -> Parcel tab not on correct URL, navigating ...")
+                    print(
+                        "[scraper]   -> Parcel tab not on correct URL, navigating ..."
+                    )
                     parcel_page.goto(parcel_url, wait_until="networkidle")
                     _jitter(1.5, 3.0)
                 else:
@@ -362,10 +377,10 @@ class MontgomeryScraper(BaseScraper):
                 parcel_page.keyboard.press("Enter")
                 parcel_page.wait_for_load_state("networkidle")
                 _jitter(1.5, 3.0)
-                print(f"[scraper]   -> Parcel search complete.")
+                print("[scraper]   -> Parcel search complete.")
 
                 # 8b. Wait for #searchResults table to appear, then click the first data row
-                print(f"[scraper]   -> Waiting for parcel search results table ...")
+                print("[scraper]   -> Waiting for parcel search results table ...")
                 try:
                     parcel_page.wait_for_selector(
                         "#searchResults tbody tr",
@@ -377,7 +392,7 @@ class MontgomeryScraper(BaseScraper):
 
                     first_result = parcel_page.locator("#searchResults tbody tr").first
                     if first_result.count() > 0:
-                        print(f"[scraper]   -> Clicking first parcel result row ...")
+                        print("[scraper]   -> Clicking first parcel result row ...")
                         box = first_result.bounding_box()
                         if box:
                             x = box["x"] + box["width"] * random.uniform(0.3, 0.7)
@@ -390,51 +405,82 @@ class MontgomeryScraper(BaseScraper):
 
                         parcel_page.wait_for_load_state("networkidle")
                         _jitter(1.5, 3.0)
-                        print(f"[scraper]   -> Parcel detail page loaded.")
+                        print("[scraper]   -> Parcel detail page loaded.")
 
                         # 8c. Extract mailing address and latest sale price from detail page
-                        print(f"[scraper]   -> Extracting parcel detail data ...")
+                        print("[scraper]   -> Extracting parcel detail data ...")
                         try:
                             _wait_for_content(parcel_page, "#Mailing", timeout=20_000)
                             _wait_for_content(parcel_page, "#Sales", timeout=20_000)
                             _jitter(0.5, 1.0)
 
-                            parcel_data = self.parser.parse_parcel_detail(parcel_page.content())
-                            record.update({k: v for k, v in parcel_data.items() if v is not None})
+                            parcel_data = self.parser.parse_parcel_detail(
+                                parcel_page.content()
+                            )
+                            record.update(
+                                {k: v for k, v in parcel_data.items() if v is not None}
+                            )
 
-                            print(f"[scraper]   -> Mailing address  : {parcel_data.get('mailing_address') or 'NOT FOUND'}")
-                            print(f"[scraper]   -> Latest sale date  : {parcel_data.get('latest_sale_date') or 'NOT FOUND'}")
-                            print(f"[scraper]   -> Latest sale price : {parcel_data.get('latest_sale_price') or 'NOT FOUND'}")
+                            print(
+                                f"[scraper]   -> Mailing address  : {parcel_data.get('mailing_address') or 'NOT FOUND'}"
+                            )
+                            print(
+                                f"[scraper]   -> Latest sale date  : {parcel_data.get('latest_sale_date') or 'NOT FOUND'}"
+                            )
+                            print(
+                                f"[scraper]   -> Latest sale price : {parcel_data.get('latest_sale_price') or 'NOT FOUND'}"
+                            )
 
                         except Exception as e:
-                            print(f"[scraper]   -> WARNING: Could not extract parcel detail data: {e}")
+                            print(
+                                f"[scraper]   -> WARNING: Could not extract parcel detail data: {e}"
+                            )
 
                         finally:
-                            print(f"[scraper]   -> Returning parcel tab to search page ...")
+                            print(
+                                "[scraper]   -> Returning parcel tab to search page ..."
+                            )
                             try:
                                 parcel_page.goto(parcel_url, wait_until="networkidle")
                                 _jitter(1.0, 2.0)
-                                print(f"[scraper]   -> Parcel tab reset to search page.")
+                                print("[scraper]   -> Parcel tab reset to search page.")
                             except Exception as nav_err:
-                                print(f"[scraper]   -> WARNING: Could not reset parcel tab: {nav_err}")
+                                print(
+                                    f"[scraper]   -> WARNING: Could not reset parcel tab: {nav_err}"
+                                )
 
                     else:
-                        print(f"[scraper]   -> WARNING: No rows found in #searchResults table.")
+                        print(
+                            "[scraper]   -> WARNING: No rows found in #searchResults table."
+                        )
 
                 except Exception as e:
-                    print(f"[scraper]   -> WARNING: Could not click parcel result row: {e}")
-
+                    print(
+                        f"[scraper]   -> WARNING: Could not click parcel result row: {e}"
+                    )
 
             # Print full summary before moving to next case
-            print(f"[scraper]   ------- RECORD SUMMARY -------")
-            print(f"[scraper]   -> Case number    : {record.get('case_number') or case_number}")
-            print(f"[scraper]   -> Excess funds   : {record.get('surplus_fund_amount') or 'NOT FOUND'}")
-            print(f"[scraper]   -> Parcel number  : {record.get('parcel_number') or 'NOT FOUND'}")
-            print(f"[scraper]   -> Defendant name : {record.get('defendant_name') or 'NOT FOUND'}")
+            print("[scraper]   ------- RECORD SUMMARY -------")
+            print(
+                f"[scraper]   -> Case number    : {record.get('case_number') or case_number}"
+            )
+            print(
+                f"[scraper]   -> Excess funds   : {record.get('surplus_fund_amount') or 'NOT FOUND'}"
+            )
+            print(
+                f"[scraper]   -> Parcel number  : {record.get('parcel_number') or 'NOT FOUND'}"
+            )
+            print(
+                f"[scraper]   -> Defendant name : {record.get('defendant_name') or 'NOT FOUND'}"
+            )
             print(f"[scraper]   -> Address        : {address or 'NOT FOUND'}")
-            print(f"[scraper]   -> Mailing address: {record.get('mailing_address') or 'NOT FOUND'}")
-            print(f"[scraper]   -> Latest sale    : {record.get('latest_sale_date') or 'NOT FOUND'} — {record.get('latest_sale_price') or 'NOT FOUND'}")
-            print(f"[scraper]   ----------------------------")
+            print(
+                f"[scraper]   -> Mailing address: {record.get('mailing_address') or 'NOT FOUND'}"
+            )
+            print(
+                f"[scraper]   -> Latest sale    : {record.get('latest_sale_date') or 'NOT FOUND'} — {record.get('latest_sale_price') or 'NOT FOUND'}"
+            )
+            print("[scraper]   ----------------------------")
 
         if not record.get("case_number"):
             record["case_number"] = case_number

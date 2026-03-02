@@ -10,7 +10,15 @@ from typing import Dict, List, Optional, Set, Tuple
 from playwright.sync_api import sync_playwright
 
 try:
-    from config import BASE_URL, DEFAULT_TIMEOUT, EMAIL, LOGIN_URL, OUTPUT_DIR, PASSWORD, SLOW_MO
+    from config import (
+        BASE_URL,
+        DEFAULT_TIMEOUT,
+        EMAIL,
+        LOGIN_URL,
+        OUTPUT_DIR,
+        PASSWORD,
+        SLOW_MO,
+    )
 except ModuleNotFoundError:
     project_dir = Path(__file__).resolve().parent.parent
     if str(project_dir) not in sys.path:
@@ -41,7 +49,9 @@ def human_delay(min_s: float = 1.0, max_s: float = 2.5) -> None:
 
 def _require_credentials() -> Tuple[str, str]:
     if not EMAIL or not PASSWORD:
-        raise ValueError("Missing SCRAPER_EMAIL or SCRAPER_PASSWORD environment variables.")
+        raise ValueError(
+            "Missing SCRAPER_EMAIL or SCRAPER_PASSWORD environment variables."
+        )
     return EMAIL, PASSWORD
 
 
@@ -72,8 +82,12 @@ def login(page) -> None:
         print("[mortgage] already logged in")
         return
 
-    page.wait_for_selector("input[name='user[email]'], input[type='email']", timeout=60000)
-    page.wait_for_selector("input[name='user[password]'], input[type='password']", timeout=60000)
+    page.wait_for_selector(
+        "input[name='user[email]'], input[type='email']", timeout=60000
+    )
+    page.wait_for_selector(
+        "input[name='user[password]'], input[type='password']", timeout=60000
+    )
 
     page.fill("input[name='user[email]'], input[type='email']", email)
     human_delay(0.2, 0.5)
@@ -126,7 +140,11 @@ def scrape_counties(page, state_name: str) -> List[Dict]:
             if "1 lead" not in lead_text:
                 continue
 
-            full_link = lead_link if lead_link and lead_link.startswith("http") else f"{BASE_URL.rstrip('/')}{lead_link or ''}"
+            full_link = (
+                lead_link
+                if lead_link and lead_link.startswith("http")
+                else f"{BASE_URL.rstrip('/')}{lead_link or ''}"
+            )
             results.append(
                 {
                     "state": state_name,
@@ -141,11 +159,17 @@ def scrape_counties(page, state_name: str) -> List[Dict]:
     return results
 
 
-def collect_mortgage_records(page, selected_states: Optional[List[str]] = None) -> List[Dict]:
+def collect_mortgage_records(
+    page, selected_states: Optional[List[str]] = None
+) -> List[Dict]:
     all_states = get_all_states(page)
     if selected_states:
         selected = {state.strip().lower() for state in selected_states}
-        states = [(name, link) for name, link in all_states if name.strip().lower() in selected]
+        states = [
+            (name, link)
+            for name, link in all_states
+            if name.strip().lower() in selected
+        ]
     else:
         states = all_states
 
@@ -162,7 +186,10 @@ def collect_mortgage_records(page, selected_states: Optional[List[str]] = None) 
             open_mortgage_category(page)
             state_data = scrape_counties(page, state_name=state_name)
             for item in state_data:
-                key = (item["state"].casefold().strip(), item["county"].casefold().strip())
+                key = (
+                    item["state"].casefold().strip(),
+                    item["county"].casefold().strip(),
+                )
                 if key in seen:
                     continue
                 seen.add(key)
@@ -200,7 +227,9 @@ def main():
     args = parse_args()
 
     with sync_playwright() as playwright:
-        browser = playwright.chromium.launch(headless=args.headless, slow_mo=SLOW_MO, channel="chrome")
+        browser = playwright.chromium.launch(
+            headless=args.headless, slow_mo=SLOW_MO, channel="chrome"
+        )
         context = browser.new_context(
             user_agent=CUSTOM_USER_AGENT,
             viewport={"width": 1280, "height": 800},
@@ -208,7 +237,9 @@ def main():
         page = context.new_page()
 
         login(page)
-        selected_states = None if args.all else [state.strip() for state in args.states.split(",")]
+        selected_states = (
+            None if args.all else [state.strip() for state in args.states.split(",")]
+        )
         all_data = collect_mortgage_records(page, selected_states=selected_states)
         save_to_csv(all_data)
         browser.close()

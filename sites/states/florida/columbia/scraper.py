@@ -8,14 +8,20 @@ from typing import Any
 
 logger = get_logger("columbia_scraper")
 
-def run_scraper(config: dict[str, Any], *, save_json: bool = False, json_file: str = "columbia_data.json") -> list[dict[str, Any]]:
+
+def run_scraper(
+    config: dict[str, Any],
+    *,
+    save_json: bool = False,
+    json_file: str = "columbia_data.json",
+) -> list[dict[str, Any]]:
     """
     Fetch webpage, parse table, return list of records.
     Optionally save results as JSON.
     """
     url = config["url"]
     headers = config.get("headers", {})
-    
+
     try:
         response = requests.get(url, headers=headers, timeout=(5, 15))
         response.raise_for_status()
@@ -27,8 +33,8 @@ def run_scraper(config: dict[str, Any], *, save_json: bool = False, json_file: s
         return []
     except RequestException:
         logger.exception("Request failed for %s", url)
-        return []    
-    
+        return []
+
     try:
         soup = BeautifulSoup(response.text, "lxml")
     except FeatureNotFound:

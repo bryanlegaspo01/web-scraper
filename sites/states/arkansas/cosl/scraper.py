@@ -7,6 +7,7 @@ from .serializer import CoslSerializer
 import yaml
 from time import sleep
 
+
 class CoslScraper:
     def __init__(self, config_file: str) -> None:
         with open(config_file) as f:

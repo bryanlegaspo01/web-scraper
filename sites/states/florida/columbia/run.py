@@ -29,10 +29,19 @@ def main():
         return
 
     output_path = config.get("output_path", "output")
-    Serializer.save_csv(records, output_path, "columbia_fl_unclaimed_tax_deed_funds.csv")
-    Serializer.save_json(records, output_path, "columbia_fl_unclaimed_tax_deed_funds.json")
+    Serializer.save_csv(
+        records, output_path, "columbia_fl_unclaimed_tax_deed_funds.csv"
+    )
+    Serializer.save_json(
+        records, output_path, "columbia_fl_unclaimed_tax_deed_funds.json"
+    )
 
-    logger.info("Scraper finished successfully. Scraped %d records. Saved to %s", len(records), output_path)
-    
+    logger.info(
+        "Scraper finished successfully. Scraped %d records. Saved to %s",
+        len(records),
+        output_path,
+    )
+
+
 if __name__ == "__main__":
     main()

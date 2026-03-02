@@ -13,6 +13,7 @@ def load_config():
     # Merge site + webdriver configs
     return raw_config["site"] | raw_config.get("webdriver", {})
 
+
 def main():
     config = load_config()
     scraper = Scraper(config)
@@ -22,6 +23,7 @@ def main():
     except Exception as e:
         print(f"Scraping failed: {e}")
         raise SystemExit(1) from e
+
 
 if __name__ == "__main__":
     main()

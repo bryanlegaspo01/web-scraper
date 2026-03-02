@@ -1,6 +1,7 @@
 import os
 import json
 
+
 class CoslSerializer:
     """Write each row to JSONL immediately"""
 
@@ -9,5 +10,5 @@ class CoslSerializer:
         os.makedirs(os.path.dirname(file_path), exist_ok=True)
 
     def write_row(self, row):
-        with open(self.file_path, 'a', encoding='utf-8') as f:
+        with open(self.file_path, "a", encoding="utf-8") as f:
             f.write(json.dumps(row) + "\n")
