@@ -1,7 +1,9 @@
 #!/usr/bin/env python
 """Quick test of the parser with sample data"""
+
 import sys
 from pathlib import Path
+
 sys.path.insert(0, str(Path(__file__).parent))
 
 from sites.states.arizona.yuma.parser import Parser
@@ -24,13 +26,13 @@ ATTORNEY,HOME OWNER & ADDRESS,CASE #,AMOUNT,TR #,DATE,AMOUNT PAID,CHECK#,BALANCE
 parser = Parser()
 
 print("\n=== Testing State Deeded CSV ===")
-state_deeded_items = parser._parse_csv(state_deeded_csv, 'state_deeded')
+state_deeded_items = parser._parse_csv(state_deeded_csv, "state_deeded")
 print(f"Parsed {len(state_deeded_items)} state deeded items")
 for item in state_deeded_items[:2]:
     print(f"  {item}")
 
 print("\n=== Testing Trustee Sale CSV ===")
-trustee_sale_items = parser._parse_csv(trustee_sale_csv, 'trustee_sale')
+trustee_sale_items = parser._parse_csv(trustee_sale_csv, "trustee_sale")
 print(f"Parsed {len(trustee_sale_items)} trustee sale items")
 for item in trustee_sale_items[:2]:
     print(f"  {item}")

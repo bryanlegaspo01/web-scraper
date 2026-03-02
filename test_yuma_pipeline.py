@@ -1,14 +1,9 @@
 #!/usr/bin/env python
 """Test the parser and serializer with sample data"""
-import sys
-from pathlib import Path
-
-# Add workspace root to path
-workspace_root = Path(__file__).parent.parent.parent
-sys.path.insert(0, str(workspace_root))
 
 from sites.states.arizona.yuma.parser import Parser
 from sites.states.arizona.yuma.serializer import Serializer
+
 
 def test_pipeline():
     """Test parsing and serialization with sample CSV data"""
@@ -28,9 +23,9 @@ def test_pipeline():
     print("Testing Parser...")
     parser = Parser()
     scraped_data = {
-        'affidavit_csv': affidavit_csv,
-        'state_deeded_csv': state_deeded_csv,
-        'trustee_sale_csv': trustee_sale_csv
+        "affidavit_csv": affidavit_csv,
+        "state_deeded_csv": state_deeded_csv,
+        "trustee_sale_csv": trustee_sale_csv,
     }
 
     parsed = parser.parse(scraped_data)
@@ -47,16 +42,17 @@ def test_pipeline():
     print(f"✓ Output county: {serialized['county']}")
     print(f"✓ Output state: {serialized['state']}")
     print(f"✓ Scrape date: {serialized['scrape_date'][:10]}")
-    
+
     # Verify first item structure
-    if serialized['items']:
-        first_item = serialized['items'][0]
-        print(f"\n✓ Sample item:")
+    if serialized["items"]:
+        first_item = serialized["items"][0]
+        print("\n✓ Sample item:")
         print(f"  - Sale Date: {first_item['sale_date']}")
         print(f"  - Tax Deed Number: {first_item['tax_deed_number']}")
         print(f"  - Property ID: {first_item['property_id']}")
-    
+
     print("\n✅ All pipeline tests PASSED!")
 
-if __name__ == '__main__':
+
+if __name__ == "__main__":
     test_pipeline()

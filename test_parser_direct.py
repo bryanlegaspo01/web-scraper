@@ -1,6 +1,8 @@
 """Debug script to test parser directly"""
+
 import sys
 from pathlib import Path
+
 sys.path.insert(0, str(Path.cwd()))
 
 from sites.states.arizona.yuma.parser import Parser
@@ -19,4 +21,5 @@ print(f"\nParsed {len(result)} records")
 if result:
     print("First record:")
     import json
+
     print(json.dumps(result[0], indent=2))
