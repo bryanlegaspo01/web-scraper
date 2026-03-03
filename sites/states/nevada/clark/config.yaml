@@ -5,7 +5,7 @@ site:
 # New settings block for the mentor's browser factory
 browser_settings:
   engine: "playwright"
-  headless: false
+  headless: true
   timeout: 60
   wait_until: "networkidle"
   
