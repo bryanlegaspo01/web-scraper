@@ -9,7 +9,6 @@ from .serializer import MarionSerializer
 
 
 class MarionScraper:
-
     def __init__(self, config):
         self.config = config
         self.parser = MarionParser()
@@ -36,26 +35,20 @@ class MarionScraper:
 
         # ⭐ OPEN PLAYWRIGHT ONLY ONCE (FAST)
         with sync_playwright() as p:
-
             browser = p.chromium.launch(headless=True)
             page = browser.new_page()
 
             page.goto(
-                "https://nvweb.marioncountyclerk.org/browserviewtd/",
-                timeout=60000
+                "https://nvweb.marioncountyclerk.org/browserviewtd/", timeout=60000
             )
 
             print("Property site opened")
 
             for idx, record in enumerate(pdf_records, start=1):
-
                 parcel_number = record["parcel_number"]
 
                 try:
-                    property_info = self.get_property_details(
-                        page,
-                        parcel_number
-                    )
+                    property_info = self.get_property_details(page, parcel_number)
                 except Exception as e:
                     print(f"[Warning] Failed property fetch {parcel_number}: {e}")
                     property_info = {}
@@ -102,10 +95,7 @@ class MarionScraper:
 
         url = self.config["urls"]["listing"]["surplus_pdf_page"]
 
-        res = requests.get(
-            url,
-            timeout=self.config["timeouts"]["request_seconds"]
-        )
+        res = requests.get(url, timeout=self.config["timeouts"]["request_seconds"])
         res.raise_for_status()
 
         soup = bs4.BeautifulSoup(res.text, "html.parser")
@@ -134,12 +124,10 @@ class MarionScraper:
 
         with pdfplumber.open(pdf_path) as pdf:
             for page in pdf.pages:
-
                 table = page.extract_table()
 
                 if table:
                     for row in table:
-
                         if not row:
                             continue
 
@@ -153,22 +141,22 @@ class MarionScraper:
                                 balance = self.clean_money(cell)
 
                         if parcel:
-                            records.append({
-                                "sale_number": row[0] if len(row) > 0 else None,
-                                "sale_date": row[1] if len(row) > 1 else None,
-                                "tax_number": row[2] if len(row) > 2 else None,
-                                "parcel_number": parcel,
-                                "current_balance": balance,
-                            })
+                            records.append(
+                                {
+                                    "sale_number": row[0] if len(row) > 0 else None,
+                                    "sale_date": row[1] if len(row) > 1 else None,
+                                    "tax_number": row[2] if len(row) > 2 else None,
+                                    "parcel_number": parcel,
+                                    "current_balance": balance,
+                                }
+                            )
 
                 else:
-
                     text = page.extract_text()
                     if not text:
                         continue
 
                     for line in text.splitlines():
-
                         cols = line.split()
 
                         parcel = None
@@ -181,13 +169,15 @@ class MarionScraper:
                                 balance = self.clean_money(col)
 
                         if parcel:
-                            records.append({
-                                "sale_number": cols[0] if len(cols) > 0 else None,
-                                "sale_date": cols[1] if len(cols) > 1 else None,
-                                "tax_number": cols[2] if len(cols) > 2 else None,
-                                "parcel_number": parcel,
-                                "current_balance": balance,
-                            })
+                            records.append(
+                                {
+                                    "sale_number": cols[0] if len(cols) > 0 else None,
+                                    "sale_date": cols[1] if len(cols) > 1 else None,
+                                    "tax_number": cols[2] if len(cols) > 2 else None,
+                                    "parcel_number": parcel,
+                                    "current_balance": balance,
+                                }
+                            )
 
         return records
 

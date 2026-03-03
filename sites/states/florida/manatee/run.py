@@ -24,27 +24,23 @@ def main():
     realtdm_cfg = config.get("realtdm", {})
 
     if realtdm_cfg.get("chrome_user_data_dir") == "${CHROME_USER_DATA_DIR}":
-        realtdm_cfg["chrome_user_data_dir"] = os.getenv(
-            "CHROME_USER_DATA_DIR", ""
-        )
+        realtdm_cfg["chrome_user_data_dir"] = os.getenv("CHROME_USER_DATA_DIR", "")
 
     if realtdm_cfg.get("chrome_profile") == "${CHROME_PROFILE}":
-        realtdm_cfg["chrome_profile"] = os.getenv(
-            "CHROME_PROFILE", "Default"
-        )
+        realtdm_cfg["chrome_profile"] = os.getenv("CHROME_PROFILE", "Default")
 
     try:
         # ── Phase 1: Static scrape ────────────────────────────────────────
         logger.info("Phase 1: fetching static Manatee County page")
-        scraper  = ManateeScraper(config)
+        scraper = ManateeScraper(config)
         raw_html = scraper.scrape()
-        parser   = ManateeParser()
-        parsed   = parser.parse(raw_html)
-        items    = parsed.get("items", [])
+        parser = ManateeParser()
+        parsed = parser.parse(raw_html)
+        items = parsed.get("items", [])
         logger.info(f"Phase 1 complete — {len(items)} records parsed")
 
         realtdm_enabled = config.get("realtdm", {}).get("enabled", False)
-        pao_enabled     = config.get("pao",     {}).get("enabled", False)
+        pao_enabled = config.get("pao", {}).get("enabled", False)
 
         # One Chrome session for both Phase 2 and Phase 3
         realtdm = RealTDMEnricher(config)
@@ -56,30 +52,31 @@ def main():
                 logger.info("Phase 2: scraping parcel IDs from RealTDM")
                 items = realtdm.enrich_items(items)
 
-                ok      = sum(1 for i in items if i.get("enrichment_status") == "ok")
-                failed  = sum(1 for i in items if i.get("enrichment_status") == "failed")
-                skipped = sum(1 for i in items if i.get("enrichment_status") == "skipped")
+                ok = sum(1 for i in items if i.get("enrichment_status") == "ok")
+                failed = sum(1 for i in items if i.get("enrichment_status") == "failed")
+                skipped = sum(
+                    1 for i in items if i.get("enrichment_status") == "skipped"
+                )
                 logger.info(
                     f"Phase 2 complete — ok={ok}, failed={failed}, skipped={skipped}"
                 )
             else:
                 logger.info("Phase 2: RealTDM disabled — skipping")
                 for item in items:
-                    item.setdefault("parcel_id",         "")
+                    item.setdefault("parcel_id", "")
                     item.setdefault("enrichment_status", "skipped")
 
             # ── Phase 3: PAO — open new tab, search each parcel ID ────────
             if pao_enabled:
                 logger.info(
-                    "Phase 3: opening PAO tab and scraping "
-                    "situs address + sale price"
+                    "Phase 3: opening PAO tab and scraping situs address + sale price"
                 )
                 # Reuse the exact same Chrome driver — no new browser
-                pao   = PAOEnricher(config, driver=realtdm.get_driver())
+                pao = PAOEnricher(config, driver=realtdm.get_driver())
                 items = pao.enrich_items(items)
 
-                ok      = sum(1 for i in items if i.get("pao_status") == "ok")
-                failed  = sum(1 for i in items if i.get("pao_status") == "failed")
+                ok = sum(1 for i in items if i.get("pao_status") == "ok")
+                failed = sum(1 for i in items if i.get("pao_status") == "failed")
                 skipped = sum(1 for i in items if i.get("pao_status") == "skipped")
                 logger.info(
                     f"Phase 3 complete — ok={ok}, failed={failed}, skipped={skipped}"
@@ -88,8 +85,8 @@ def main():
                 logger.info("Phase 3: PAO disabled — skipping")
                 for item in items:
                     item.setdefault("situs_address", "")
-                    item.setdefault("sale_price",    "")
-                    item.setdefault("pao_status",    "skipped")
+                    item.setdefault("sale_price", "")
+                    item.setdefault("pao_status", "skipped")
 
         finally:
             # Always quit Chrome after both phases are done
@@ -99,7 +96,7 @@ def main():
 
         # ── Serialize ─────────────────────────────────────────────────────
         serializer = ManateeSerializer()
-        final      = serializer.serialize(parsed)
+        final = serializer.serialize(parsed)
         logger.info(f"Serialized {len(final.get('items', []))} records")
 
         # ── Persist JSON ──────────────────────────────────────────────────
