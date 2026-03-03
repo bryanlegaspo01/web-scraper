@@ -94,7 +94,7 @@ python scrapers/mortgageLeadScraper.py --states Ohio,Georgia --no-headless
 
 Both standalone scripts continue to use Playwright and `SCRAPER_EMAIL` / `SCRAPER_PASSWORD`.
 
-## DigitalOcean hourly schedule
+## DigitalOcean schedule
 
 For App Platform scheduled jobs, run the repository helper:
 
@@ -103,6 +103,16 @@ bash scheduler/scripts/run_excesselite_hourly.sh ohio
 ```
 
 Use one scheduled job per state in DigitalOcean. This command runs a single state, writes to state-scoped output (`output/excesselite/<state>`), uses a state lock file (`logs/excesselite/excesselite_<state>.lock`), and writes `STATE_RESULT` log lines.
+
+Per-state schedule: `0 * * * *` (UTC).
+
+All-states scheduled job command:
+
+```bash
+bash scheduler/scripts/run_excesselite_hourly.sh
+```
+
+All-states schedule: `0 0 */4 * *` (UTC). This mode uses `logs/excesselite/excesselite_hourly.lock` and `output/excesselite_storage_state.json`.
 
 Single-state ad-hoc run:
 

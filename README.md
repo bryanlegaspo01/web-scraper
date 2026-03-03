@@ -78,7 +78,10 @@ python run.py --state ohio georgia --dry-run
 
 ## Hourly ExcessElite on DigitalOcean App Platform
 
-Use scheduled App Platform jobs (UTC hourly), one job per state, to run the ExcessElite middleware.
+Use scheduled App Platform jobs to run the ExcessElite middleware:
+
+- one hourly job per state (`0 * * * *`, UTC), and
+- one all-states job every 4 days at midnight UTC (`0 0 */4 * *`, UTC).
 
 Single-state command:
 
@@ -92,6 +95,12 @@ Hourly one-state command (used by scheduler jobs):
 bash scheduler/scripts/run_excesselite_hourly.sh ohio
 ```
 
+All-states command (used by `excesselite-all-states` job):
+
+```bash
+bash scheduler/scripts/run_excesselite_hourly.sh
+```
+
 App Platform template:
 
 - `.do/app.yaml` contains one `jobs` entry per state (for example `excesselite-ohio-hourly`) with:
@@ -99,12 +108,18 @@ App Platform template:
   - `schedule.cron: "0 * * * *"`
   - `schedule.time_zone: UTC`
   - `run_command: bash scheduler/scripts/run_excesselite_hourly.sh <state>`
+- `.do/app.yaml` also contains `excesselite-all-states` with:
+  - `kind: SCHEDULED`
+  - `schedule.cron: "0 0 */4 * *"`
+  - `schedule.time_zone: UTC`
+  - `run_command: bash scheduler/scripts/run_excesselite_hourly.sh`
 
 Logging and overlap behavior:
 
 - DigitalOcean captures stdout/stderr in the App Platform Logs dashboard.
 - File logs are written to `logs/excesselite_middleware.log`.
 - Overlapping runs are prevented with per-state lock files such as `logs/excesselite/excesselite_ohio.lock`.
+- The all-states run uses `logs/excesselite/excesselite_hourly.lock`.
 
 ### doctl runbook (validate, deploy, verify)
 
@@ -133,6 +148,7 @@ bash scheduler/scripts/run_excesselite_hourly.sh
 Smoke-test checklist:
 
 - Confirm per-state job components (for example `excesselite-ohio-hourly`) appear in App Platform.
-- Confirm schedule is `0 * * * *` and timezone is `UTC`.
+- Confirm per-state schedule is `0 * * * *` and timezone is `UTC`.
+- Confirm `excesselite-all-states` schedule is `0 0 */4 * *` and timezone is `UTC`.
 - Confirm logs include `STATE_RESULT` lines per state.
 - Confirm overlap skip message appears if two runs collide.
