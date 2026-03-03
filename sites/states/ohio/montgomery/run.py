@@ -33,7 +33,11 @@ def _launch_edge(config: dict) -> subprocess.Popen:
     )
     user_data_dir = config.get("user_data_dir", "")
     # Expand environment variables like %LOCALAPPDATA%
-    user_data_dir = os.path.expandvars(user_data_dir) if user_data_dir else os.path.expandvars(r"%LOCALAPPDATA%\Microsoft\Edge\User Data")
+    user_data_dir = (
+        os.path.expandvars(user_data_dir)
+        if user_data_dir
+        else os.path.expandvars(r"%LOCALAPPDATA%\Microsoft\Edge\User Data")
+    )
     cdp_port = config.get("cdp_url", "http://localhost:9222").split(":")[-1]
 
     cmd = [
@@ -42,7 +46,7 @@ def _launch_edge(config: dict) -> subprocess.Popen:
         f"--user-data-dir={user_data_dir}",
     ]
 
-    print(f"[driver] Launching Edge with your profile ...")
+    print("[driver] Launching Edge with your profile ...")
     print(f"[driver]   executable : {edge_path}")
     print(f"[driver]   profile    : {user_data_dir}")
     print(f"[driver]   CDP port   : {cdp_port}")
@@ -83,21 +87,21 @@ def _connect_to_edge(config: dict):
     contexts = browser.contexts
     if contexts:
         context = contexts[0]
-        print(f"[driver] Attached to existing browser context.")
+        print("[driver] Attached to existing browser context.")
     else:
         context = browser.new_context()
-        print(f"[driver] No existing context found, created a new one.")
+        print("[driver] No existing context found, created a new one.")
 
     return pw, browser, context
 
 
 def _open_portal_tabs(context, config):
     """Open the court and parcel search tabs (call this AFTER VPN is enabled)."""
-    court_url  = config.get("court_search_url", "https://pro.mcohio.org/")
+    court_url = config.get("court_search_url", "https://pro.mcohio.org/")
     parcel_url = config.get("parcel_search_url", "")
 
-    page        = None   # court search tab
-    parcel_page = None   # parcel search tab
+    page = None  # court search tab
+    parcel_page = None  # parcel search tab
 
     # Check if any existing tabs already have the portals open
     for p in context.pages:
@@ -205,7 +209,7 @@ def main() -> None:
     _kill_edge()
 
     # 2. Launch Edge with the user's profile + CDP
-    edge_proc = _launch_edge(browser_cfg)
+    _ = _launch_edge(browser_cfg)
 
     try:
         # 3. Connect via CDP (but DON'T open tabs yet)
@@ -221,24 +225,26 @@ def main() -> None:
         driver = _EdgeProfileDriver(browser_cfg, pw, browser, context)
         driver.set_pages(page, parcel_page)
 
-        scraper    = MontgomeryScraper(config=config, driver=driver)
+        scraper = MontgomeryScraper(config=config, driver=driver)
         serializer = MontgomerySerializer()
 
         def _flush_and_exit(label: str) -> None:
             partial = scraper._records
             if partial:
-                print(f"\n[run] {label} — saving {len(partial)} record(s) collected so far ...")
+                print(
+                    f"\n[run] {label} — saving {len(partial)} record(s) collected so far ..."
+                )
                 try:
                     serial_records = serializer.serialize(partial)
                     serializer.save(serial_records, config)
-                    print(f"[run] Partial results saved successfully.")
+                    print("[run] Partial results saved successfully.")
                 except Exception as save_err:
                     print(f"[run] WARNING: Could not save partial results: {save_err}")
             else:
                 print(f"\n[run] {label} — no records collected yet, nothing to save.")
 
         try:
-            raw_records    = scraper.scrape()
+            raw_records = scraper.scrape()
             serial_records = serializer.serialize(raw_records)
             serializer.save(serial_records, config)
             print(f"\n[run] Finished. {len(serial_records)} saved.")

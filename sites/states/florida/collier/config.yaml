@@ -5,6 +5,13 @@ site:
   url: https://app.collierclerk.com/LFOfficialRecords/edoc/6476/Tax%20Deed%20Sales%20Excess%20Proceeds%20List.pdf?dbid=0&repo=OFFICIALRECORDSPROD
   enabled: true
 
+appraiser:
+  enabled: true
+  url: https://www.collierappraiser.com/index.html?page=Main_Search/search_rp.html
+  headless: false
+  timeout: 25
+  sleep_after_search_seconds: 0.3
+
 output:
   data_dir: data/florida/collier
   log_dir: logs/florida/collier

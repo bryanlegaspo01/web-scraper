@@ -1,7 +1,36 @@
+import pandas as pd
 from bs4 import BeautifulSoup
+
 
 class CoslParser:
     """Parse HTML for COSL pages"""
+
+    def parse_excel_bytes(self, file_like) -> list[dict]:
+        """
+        Parse an Excel file (as a BytesIO object) into a list of row dicts using pandas.
+        Adds 'foreclosure_type': 'Tax Lien' if a lien holder name is present,
+        otherwise 'Other'.
+        """
+        df = pd.read_excel(file_like, dtype=str)
+
+        # Normalize column names: lowercase + strip whitespace
+        df.columns = [col.strip().lower() for col in df.columns]
+
+        # Drop fully empty rows
+        df.dropna(how="all", inplace=True)
+        df.fillna("", inplace=True)
+
+        rows = []
+        for _, series in df.iterrows():
+            entry = series.to_dict()
+
+            # Determine foreclosure_type based on presence of a lien holder name
+            lien = (entry.get("liens", "")).strip()
+
+            entry["foreclosure_type"] = "Tax Lien" if lien else "Tax Sale"
+            rows.append(entry)
+
+        return rows
 
     def parse_list_page(self, html):
         """Return list of rows as dicts from list page"""
@@ -21,13 +50,15 @@ class CoslParser:
             if view_link:
                 view_link = view_link.get("href")
 
-            rows.append({
-                "owner": owner,
-                "parcel": parcel,
-                "county": county,
-                "amount": amount,
-                "view_link": view_link
-            })
+            rows.append(
+                {
+                    "owner": owner,
+                    "parcel": parcel,
+                    "county": county,
+                    "amount": amount,
+                    "view_link": view_link,
+                }
+            )
         return rows
 
     def parse_view_page(self, html):

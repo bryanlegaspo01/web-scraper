@@ -2,8 +2,25 @@ site:
   name: Manatee County
   state: florida
   county: manatee
-  url: https://www.manateeclerk.com/departments/tax-deeds/list-of-unclaimed-funds/
+  url: "https://www.manateeclerk.com/departments/tax-deeds/list-of-unclaimed-funds/"
   enabled: true
+
+realtdm:
+  enabled: true
+  base_url: "https://manatee.realtdm.com/public/cases/list"
+  chrome_user_data_dir: ${CHROME_USER_DATA_DIR}
+  chrome_profile: ${CHROME_PROFILE}
+  delay_between_cases_sec: 2
+  page_load_timeout: 30
+  element_wait_timeout: 15
+
+pao:
+  enabled: true
+  # Direct parcel page — parcel_id is substituted into the URL
+  parcel_url_template: "https://www.manateepao.gov/parcel/?parid={parcel_id}"
+  delay_between_cases_sec: 2
+  page_load_timeout: 30
+  element_wait_timeout: 15
 
 output:
   data_dir: data/florida/manatee

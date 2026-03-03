@@ -1,4 +1,5 @@
 """Richland County serializer - formats parsed data for output"""
+
 from typing import Dict, List, Any
 from datetime import datetime
 

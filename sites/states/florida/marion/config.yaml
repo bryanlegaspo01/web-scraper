@@ -1,12 +1,19 @@
 site:
-  name: Marion County
-  state: Florida
-  county: Marion
-  pdf_url: "https://www.marioncountyclerk.org/uploads/2026/01/Copy-of-Tax-Deeds-Surplus-Funds-2026-01-23.pdf"
-  enabled: true
-  data_dir: "data/raw/marion"
-  enriched_dir: "data/enriched"
-webdriver:
-  headless: true
-  window_size: "1920,1080"
-  timeout: 10
+  state: florida
+  county: marion
+  name: Marion County Surplus Funds
+
+urls:
+  listing:
+    surplus_pdf_page: "https://www.marioncountyclerk.org/departments/records-recording/tax-deeds-and-lands-available-for-taxes/unclaimed-funds/"
+
+  clerk_records:
+    search: "(https://nvweb.marioncountyclerk.org/browserviewtd/)"
+
+timeouts:
+  request_seconds: 60
+
+output:
+  dataset_json: "data/florida/marion/marion_unclaimed_surplus.json"
+  dataset_csv: "data/florida/marion/marion_unclaimed_surplus.csv"
+  dataset_pdf: "data/florida/marion/taxdeedsurpluslist.pdf"

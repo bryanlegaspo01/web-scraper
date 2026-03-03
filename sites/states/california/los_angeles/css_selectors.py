@@ -1,5 +1,6 @@
 """CSS/XPath selectors for Los Angeles County"""
 
+
 class Selectors:
     """Selectors for LA County surplus site"""
 

@@ -1,5 +1,6 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Collier County Excess Proceeds with Appraiser Enrichment",
   "type": "object",
   "properties": {
     "county": {
@@ -11,48 +12,46 @@
       "const": "florida"
     },
     "source": {
-      "type": "string"
+      "type": "string",
+      "description": "Primary source of the excess proceeds data"
     },
     "items": {
       "type": "array",
+      "description": "Excess proceeds records enriched with property appraiser data",
       "items": {
         "type": "object",
         "properties": {
           "sale_date": {
             "type": "string",
-            "description": "Date of tax deed sale"
-          },
-          "tda_number": {
-            "type": "string",
-            "description": "Tax Deed Application number"
+            "description": "Date of the tax deed sale (MM/DD/YYYY)"
           },
           "unclaimed_surplus": {
             "type": "string",
-            "description": "Amount of unclaimed surplus funds"
+            "description": "Unclaimed surplus amount in USD (e.g. $72,692.81)"
           },
-          "deadline_120_days": {
+          "legal_titleholder": {
             "type": "string",
-            "description": "120-day deadline to file claim"
-          },
-          "owner_and_address": {
-            "type": "string",
-            "description": "Legal titleholder name and address combined"
+            "description": "Legal titleholder name extracted from the excess proceeds PDF"
           },
           "property_id": {
             "type": "string",
-            "description": "Property identification number"
+            "description": "Collier County Parcel / Property ID (10–11 digits)"
           },
-          "legal_description": {
+          "owner_name": {
             "type": "string",
-            "description": "Legal property description"
+            "description": "Owner name from Collier Property Appraiser (#OwnerLine1)"
+          },
+          "owner_address": {
+            "type": "string",
+            "description": "Owner street address from Collier Property Appraiser (#OwnerLine2)"
+          },
+          "latest_sale_price": {
+            "type": "string",
+            "description": "Most recent recorded sale price from Collier Property Appraiser (#SaleAmount1)"
           }
         },
-        "required": [
-          "sale_date",
-          "tda_number",
-          "unclaimed_surplus",
-          "deadline_120_days"
-        ]
+        "required": ["sale_date", "unclaimed_surplus", "property_id"],
+        "additionalProperties": false
       }
     },
     "metadata": {
@@ -62,16 +61,22 @@
           "type": "string"
         },
         "county": {
-          "type": "string"
+          "type": "string",
+          "const": "collier"
         },
         "state": {
-          "type": "string"
+          "type": "string",
+          "const": "florida"
         },
         "total_records": {
-          "type": "integer"
+          "type": "integer",
+          "minimum": 0
         }
-      }
+      },
+      "required": ["source", "county", "state", "total_records"],
+      "additionalProperties": false
     }
   },
-  "required": ["county", "state", "source", "items"]
+  "required": ["county", "state", "source", "items"],
+  "additionalProperties": false
 }

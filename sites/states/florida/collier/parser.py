@@ -1,106 +1,211 @@
 from core.base.parser import BaseParser
+import io
 import re
+import pdfplumber
 
 
 class CollierParser(BaseParser):
-    """Parse Collier County excess proceeds PDF text"""
-    
-    def parse(self, pdf_text):
-        """Parse extracted PDF text into structured data"""
-        items = []
-        lines = pdf_text.split('\n')
-        
-        # Find where the data table starts
-        data_start_idx = 0
-        for i, line in enumerate(lines):
-            if 'Sale Date' in line and 'TDA #' in line:
-                data_start_idx = i + 1
-                break
-        
-        # Process each line
-        for i in range(data_start_idx, len(lines)):
-            line = lines[i].strip()
-            
-            # Skip empty lines
+    STRICT_DATE_RE = re.compile(r"^\d{2}/\d{2}/\d{4}$")
+    DATE_RE = re.compile(r"^\d{1,2}/\d{1,2}/\d{4}$")
+    MONEY_RE = re.compile(r"\$\s*[\d,]+\.\d{2}")
+    PROP_RE = re.compile(r"^\d{10,11}$")
+    ADDR_START_RE = re.compile(r"^(?:\d{1,6}|P\.?O\.?)$", re.IGNORECASE)
+    ZIP_RE = re.compile(r"^\d{5}(?:-\d{4})?$")
+
+    _US_STATES = {
+        "AL",
+        "AK",
+        "AZ",
+        "AR",
+        "CA",
+        "CO",
+        "CT",
+        "DE",
+        "FL",
+        "GA",
+        "HI",
+        "ID",
+        "IL",
+        "IN",
+        "IA",
+        "KS",
+        "KY",
+        "LA",
+        "ME",
+        "MD",
+        "MA",
+        "MI",
+        "MN",
+        "MS",
+        "MO",
+        "MT",
+        "NE",
+        "NV",
+        "NH",
+        "NJ",
+        "NM",
+        "NY",
+        "NC",
+        "ND",
+        "OH",
+        "OK",
+        "OR",
+        "PA",
+        "RI",
+        "SC",
+        "SD",
+        "TN",
+        "TX",
+        "UT",
+        "VT",
+        "VA",
+        "WA",
+        "WV",
+        "WI",
+        "WY",
+        "DC",
+    }
+
+    def _is_us_state(self, tok: str) -> bool:
+        return tok.upper() in self._US_STATES
+
+    def _extract_page_text(self, page) -> str:
+        return page.extract_text(x_tolerance=2, y_tolerance=3) or ""
+
+    def _split_into_records(self, text: str) -> list:
+        text = re.sub(r"[^\S\n]+", " ", text)
+        records = []
+        current = []
+
+        for line in text.splitlines():
+            line = line.strip()
             if not line:
                 continue
-            
-            # Stop at footer
-            if 'Abbreviated list provided' in line or line.startswith('$ '):
+            first = line.split()[0]
+            if self.STRICT_DATE_RE.match(first):
+                if current:
+                    records.append(" ".join(current))
+                current = [line]
+            elif current:
+                current.append(line)
+
+        if current:
+            records.append(" ".join(current))
+        return records
+
+    def _parse_record(self, record: str):
+        tokens = record.split()
+        if not tokens:
+            return None
+
+        sale_date = tokens[0]
+        if not self.STRICT_DATE_RE.match(sale_date):
+            return None
+
+        property_id = ""
+        prop_idx = None
+        for i in range(len(tokens) - 1, -1, -1):
+            if self.PROP_RE.match(tokens[i]):
+                property_id = tokens[i]
+                prop_idx = i
                 break
-            
-            # Check if line starts with a date (new record)
-            if re.match(r'^\d{2}/\d{2}/\d{4}', line):
-                # Split the line into components
-                parts = line.split()
-                
-                if len(parts) < 3:
+
+        unclaimed_surplus = ""
+        surplus_end_idx = None
+        full_text = " ".join(tokens)
+        m = self.MONEY_RE.search(full_text)
+        if m:
+            unclaimed_surplus = re.sub(r"\$\s+", "$", m.group(0))
+            pos = 0
+            for i, tok in enumerate(tokens):
+                tok_start = full_text.index(tok, pos)
+                tok_end = tok_start + len(tok)
+                if tok_end >= m.end():
+                    surplus_end_idx = i
+                    break
+                pos = tok_end
+
+        start_idx = (surplus_end_idx + 1) if surplus_end_idx is not None else 2
+        end_idx = prop_idx if prop_idx is not None else len(tokens)
+        window = tokens[start_idx:end_idx]
+
+        titleholder_tokens = []
+        addr_seen = False
+        i = 0
+
+        while i < len(window):
+            tok = window[i]
+
+            if self.DATE_RE.match(tok):
+                i += 1
+                continue
+
+            if re.match(r"^\d{1,2}(?:st|nd|rd|th)$", tok, re.IGNORECASE):
+                if i + 1 < len(window) and re.match(r"^[Cc]laim$", window[i + 1]):
+                    i += 2
+                    while i < len(window):
+                        w = window[i]
+                        if (
+                            w.isupper()
+                            and len(w) > 1
+                            and not self.ADDR_START_RE.match(w)
+                        ):
+                            break
+                        if self.ADDR_START_RE.match(w):
+                            break
+                        i += 1
                     continue
-                
-                # Extract sale date and TDA number
-                sale_date = parts[0]
-                tda_number = parts[1]
-                
-                # Extract unclaimed surplus (has $ sign)
-                unclaimed_surplus = ''
-                for part in parts:
-                    if '$' in part:
-                        # Get the full currency value (may span multiple parts)
-                        idx = parts.index(part)
-                        unclaimed_surplus = part
-                        # Check if next part is part of the amount
-                        if idx + 1 < len(parts) and re.match(r'[\d,]+\.\d{2}', parts[idx + 1]):
-                            unclaimed_surplus += ' ' + parts[idx + 1]
-                        unclaimed_surplus = unclaimed_surplus.replace(' ', '')
-                        break
-                
-                # Find all dates in the line (sale date + deadline)
-                dates = re.findall(r'\d{2}/\d{2}/\d{4}', line)
-                deadline_120_days = dates[1] if len(dates) > 1 else ''
-                
-                # Extract the rest as combined text (will parse in post-processing if needed)
-                # Remove dates, TDA, and surplus to get remaining info
-                remaining = line
-                for date in dates:
-                    remaining = remaining.replace(date, '', 1)
-                remaining = remaining.replace(tda_number, '', 1)
-                if unclaimed_surplus:
-                    remaining = remaining.replace(unclaimed_surplus, '', 1)
-                
-                # Clean up remaining text
-                remaining = re.sub(r'\s+', ' ', remaining).strip()
-                
-                # Try to extract property ID (11 digits)
-                property_id = ''
-                property_id_match = re.search(r'\b\d{11}\b', remaining)
-                if property_id_match:
-                    property_id = property_id_match.group(0)
-                    # Split remaining at property ID
-                    parts_split = remaining.split(property_id)
-                    owner_address = parts_split[0].strip() if parts_split else remaining
-                    legal_desc = parts_split[1].strip() if len(parts_split) > 1 else ''
-                else:
-                    owner_address = remaining
-                    legal_desc = ''
-                
-                item = {
-                    'sale_date': sale_date,
-                    'tda_number': tda_number,
-                    'unclaimed_surplus': unclaimed_surplus,
-                    'deadline_120_days': deadline_120_days,
-                    'owner_and_address': owner_address,
-                    'property_id': property_id,
-                    'legal_description': legal_desc
-                }
-                
-                items.append(item)
-        
+
+            # FIX: if address-start appears, mark addr_seen then stop
+            if titleholder_tokens and self.ADDR_START_RE.match(tok):
+                addr_seen = True
+                break
+
+            # Stop when we hit STATE + ZIP after address has started (usually end of address)
+            if (
+                titleholder_tokens
+                and addr_seen
+                and re.match(r"^[A-Z]{2}$", tok)
+                and self._is_us_state(tok)
+            ):
+                next_tok = window[i + 1] if i + 1 < len(window) else ""
+                if self.ZIP_RE.match(next_tok):
+                    break
+
+            titleholder_tokens.append(tok)
+            i += 1
+
+        legal_titleholder = " ".join(titleholder_tokens).strip()
+        if not legal_titleholder or not re.search(r"[A-Za-z]", legal_titleholder):
+            legal_titleholder = ""
+
         return {
-            'items': items,
-            'metadata': {
-                'source': 'Collier County Clerk',
-                'county': 'collier',
-                'state': 'florida',
-                'total_records': len(items)
-            }
+            "sale_date": sale_date,
+            "unclaimed_surplus": unclaimed_surplus,
+            "legal_titleholder": legal_titleholder,
+            "property_id": property_id,
+        }
+
+    def parse(self, pdf_bytes: bytes) -> dict:
+        items = []
+
+        with pdfplumber.open(io.BytesIO(pdf_bytes)) as pdf:
+            for page in pdf.pages:
+                text = self._extract_page_text(page)
+                if not text:
+                    continue
+
+                for record in self._split_into_records(text):
+                    parsed = self._parse_record(record)
+                    if parsed and parsed["sale_date"]:
+                        items.append(parsed)
+
+        return {
+            "items": items,
+            "metadata": {
+                "source": "Collier County Clerk",
+                "county": "collier",
+                "state": "florida",
+                "total_records": len(items),
+            },
         }

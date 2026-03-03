@@ -1,0 +1,24 @@
+site:
+  name: Citrus County
+  state: florida
+  county: citrus
+  url: https://search.citrusclerk.org/TaxSmartWeb/
+  enabled: true
+
+
+scraping:
+  wait_timeout: 20
+  page_load_timeout: 30
+  retry_attempts: 3
+
+  
+  # Citrus County specific settings
+  surplus_funds_button_wait: 10
+  search_button_wait: 10
+  table_load_wait: 10
+  pagination_wait: 5
+
+output:
+  data_dir: data/florida/citrus
+  log_dir: logs/florida/citrus
+  save_raw: true

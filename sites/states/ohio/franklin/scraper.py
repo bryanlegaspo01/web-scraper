@@ -1,4 +1,5 @@
 """Franklin County Unclaimed Sales Proceeds scraper implementation"""
+
 import logging
 from selenium.webdriver.common.by import By
 from selenium.webdriver.support.ui import WebDriverWait
@@ -16,33 +17,33 @@ class FranklinScraper(BaseScraper):
         """Initialize the scraper"""
         super().__init__(config, driver)
         self.logger = logging.getLogger(__name__)
-        self.timeout = config.get('scraping', {}).get('wait_timeout', 15)
+        self.timeout = config.get("scraping", {}).get("wait_timeout", 15)
 
     def scrape(self):
         """
         Scrape Franklin County Unclaimed Sales Proceeds data
-        
+
         Returns:
             str: Raw HTML page source containing the data table
         """
         try:
             # Navigate to the target URL
-            url = self.config['site']['url']
+            url = self.config["site"]["url"]
             self.logger.info(f"Navigating to: {url}")
             self.driver.get(url)
-            
+
             # Wait for the data table to load
             self.logger.info("Waiting for data table to load...")
             self._wait_for_table()
-            
+
             self.logger.info("Table loaded successfully")
-            
+
             # Get the page source
             page_source = self.driver.page_source
-            
+
             self.logger.info("Page source retrieved successfully")
             return page_source
-            
+
         except TimeoutException:
             self.logger.error("Timeout waiting for table to load")
             raise

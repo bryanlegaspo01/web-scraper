@@ -4,6 +4,10 @@
   "properties": {
     "Parcel Number": {"type": "string"},
     "Owner Name": {"type": "string"},
+    "sales_amount": { "type": "string" },
+    "amount_owed": { "type": "string" },
+    "sale_date": { "type": "string" },
+    "status": { "type": "string" },
     "County": {"type": "string"},
     "State": {"type": "string"},
     "Source PDF": {"type": "string"},

@@ -7,24 +7,29 @@ from typing import Any
 
 logger = get_logger("columbia_serializer")
 
+
 class Serializer:
     @staticmethod
-    def save_csv(records: list[dict[str, Any]], output_path: str | Path, filename: str) -> None:
+    def save_csv(
+        records: list[dict[str, Any]], output_path: str | Path, filename: str
+    ) -> None:
         if not records:
             logger.warning("No records to save to CSV.")
             return
 
         output_path = Path(output_path)
         output_path.mkdir(parents=True, exist_ok=True)
-        output_file = output_path / filename        
-        
+        output_file = output_path / filename
+
         df = pd.DataFrame(records)
         df.to_csv(output_file, index=False)
         logger.info("Saved CSV with %d records to %s", len(df), output_file)
         logger.debug("CSV columns: %s", list(df.columns))
 
     @staticmethod
-    def save_json(records: list[dict[str, Any]], output_path: str | Path, filename: str) -> None:
+    def save_json(
+        records: list[dict[str, Any]], output_path: str | Path, filename: str
+    ) -> None:
         """
         Save a list of dictionaries to a JSON file.
         """

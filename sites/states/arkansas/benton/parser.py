@@ -1,13 +1,14 @@
 import re
 from datetime import datetime
 
+
 class BentonParser:
     @staticmethod
     def clean_currency(amount_str):
         """Converts string currency '$ 1,200.00' to float 1200.00"""
         if not amount_str:
             return 0.0
-        clean = re.sub(r'[^\d.]', '', amount_str)
+        clean = re.sub(r"[^\d.]", "", amount_str)
         try:
             return float(clean)
         except ValueError:
