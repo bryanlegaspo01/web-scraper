@@ -1,0 +1,1985 @@
+{
+  "county": "Yuma County",
+  "state": "Arizona",
+  "scrape_date": "2026-02-09T08:51:52.358639",
+  "items": [
+    {
+      "property_id": "165-31-011",
+      "sale_date": "2022-07-01 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "",
+      "amount_available": "2622.2",
+      "previous_owner": "Lugo Antonio Cruz 1150 S 9TH AVE YUMA, AZ 85364"
+    },
+    {
+      "property_id": "166-24-006",
+      "sale_date": "2022-07-01 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "",
+      "amount_available": "1010.9",
+      "previous_owner": "Donald Stewart RT 2 BOX 292-H GLADSTONE, VA 24553"
+    },
+    {
+      "property_id": "166-26-004",
+      "sale_date": "2022-07-01 00:00:00",
+      "tax_deed_number": "166339 & 375",
+      "certificate_number": "",
+      "amount_available": "3119.59",
+      "previous_owner": "INVESTOR SYNDICATE 14403 MARTA DE FORTUNA, YUMA 85367"
+    },
+    {
+      "property_id": "166-31-006",
+      "sale_date": "2022-07-01 00:00:00",
+      "tax_deed_number": "146910",
+      "certificate_number": "",
+      "amount_available": "370.23",
+      "previous_owner": "ALBERT & CECELIA FITZGERALD PO BOX 37 NIPOMO, CA 93444"
+    },
+    {
+      "property_id": "166-31-012",
+      "sale_date": "2022-07-01 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "",
+      "amount_available": "417.85",
+      "previous_owner": "Albert & Cecelia L Fitzgerald PO BOX 37 NIPOMO, CA 93444"
+    },
+    {
+      "property_id": "173-23-002",
+      "sale_date": "2022-07-01 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "",
+      "amount_available": "14807.09",
+      "previous_owner": "Donald W Kelland 2920 S ARIZONA AVE YUMA, AZ 85364"
+    },
+    {
+      "property_id": "174-17-006",
+      "sale_date": "2022-07-01 00:00:00",
+      "tax_deed_number": "166339 & 375",
+      "certificate_number": "",
+      "amount_available": "2296.71",
+      "previous_owner": "JAMES & SARAH CUMMINGS 9260 HIGHWAY 283 N, EPHRATA, WA 98823"
+    },
+    {
+      "property_id": "175-21-032",
+      "sale_date": "2022-07-05 00:00:00",
+      "tax_deed_number": "166339 & 375",
+      "certificate_number": "",
+      "amount_available": "4063.52",
+      "previous_owner": "WILMA SCHOFIELD & RAYMOND & MARGARET CLARK 1133 FLAG HOLLOW RD, LAKESIDE, AZ 85929"
+    },
+    {
+      "property_id": "176-36-005",
+      "sale_date": "2022-07-05 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "",
+      "amount_available": "1935.26",
+      "previous_owner": "Oscar Erickson 17240 GARLEN CT PRUNEDALE, CA 93907-9019"
+    },
+    {
+      "property_id": "176-36-006",
+      "sale_date": "2022-07-05 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "",
+      "amount_available": "2124.52",
+      "previous_owner": "George A Baber 3718 BUCKINGHAM RD LOS ANGELES, CA 90016"
+    },
+    {
+      "property_id": "176-36-018",
+      "sale_date": "2022-07-05 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "",
+      "amount_available": "1787.73",
+      "previous_owner": "Ann Goodman 5861 W BEVERLY LN SP 5 GLENDALE, AZ 85306"
+    },
+    {
+      "property_id": "176-36-025",
+      "sale_date": "2022-07-05 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "",
+      "amount_available": "1337.01",
+      "previous_owner": "Bernard & Donna J Harland 115 GREELEY AVE KANSAS CITY, KS 66101"
+    },
+    {
+      "property_id": "177-13-002",
+      "sale_date": "2022-07-05 00:00:00",
+      "tax_deed_number": "166339 & 375",
+      "certificate_number": "",
+      "amount_available": "6954.97",
+      "previous_owner": "GREEN REVOCABLE LIVING TRUST 6387 MOTHER LODE DR DTE 78, PLACERVILLE, CA  95667"
+    },
+    {
+      "property_id": "177-35-002",
+      "sale_date": "2022-07-05 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "",
+      "amount_available": "1958.89",
+      "previous_owner": "James M Nudo Trust 9026 E FAIRWAY BLVD SUN LAKES, AZ 85248"
+    },
+    {
+      "property_id": "177-35-004",
+      "sale_date": "2022-07-05 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "",
+      "amount_available": "2196.2200000000003",
+      "previous_owner": "James M Nudo Trust 9026 E FAIRWAY BLVD SUN LAKES, AZ 85248"
+    },
+    {
+      "property_id": "183-24-004",
+      "sale_date": "2022-07-05 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "",
+      "amount_available": "3760.45",
+      "previous_owner": "John E & Gloria L Hawks PO BOX 3162 MISSION VIEJO, CA 92690"
+    },
+    {
+      "property_id": "186-36-009",
+      "sale_date": "2022-07-05 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "60931",
+      "amount_available": "20957.77",
+      "previous_owner": "J Rodney & Patricia L Walker 11011 EDDINGTON RD SANTEE, CA 92071"
+    },
+    {
+      "property_id": "187-30-008",
+      "sale_date": "2022-07-05 00:00:00",
+      "tax_deed_number": "142368",
+      "certificate_number": "",
+      "amount_available": "1175.66",
+      "previous_owner": "Southwestern Investments Partnership  PO BOX 1388 YUMA, AZ 85366"
+    },
+    {
+      "property_id": "188-25-006",
+      "sale_date": "2022-07-05 00:00:00",
+      "tax_deed_number": "142368",
+      "certificate_number": "",
+      "amount_available": "506.39",
+      "previous_owner": "Joel M Markham PO BOX 61 SISAKET 33000 THAILAND"
+    },
+    {
+      "property_id": "188-27-010",
+      "sale_date": "2022-07-05 00:00:00",
+      "tax_deed_number": "166339 & 375",
+      "certificate_number": "",
+      "amount_available": "26468.71",
+      "previous_owner": "MOHAWK TRIPLE M LLC. PO BOX 280, WELLTON 85356"
+    },
+    {
+      "property_id": "197-01-001",
+      "sale_date": "2022-07-05 00:00:00",
+      "tax_deed_number": "137958",
+      "certificate_number": "",
+      "amount_available": "79.86000000000001",
+      "previous_owner": "Phillip & Irene M Henry PO BOX 282 FRENCH CAMP, CA 95231"
+    },
+    {
+      "property_id": "517-08-007",
+      "sale_date": "2022-07-05 00:00:00",
+      "tax_deed_number": "166339 & 375",
+      "certificate_number": "",
+      "amount_available": "1042.8400000000001",
+      "previous_owner": "BOBBY & JACQUELINE WEBSTER 8703 MEADOW LN, LEEWOOD, KS 66206"
+    },
+    {
+      "property_id": "539-35-054",
+      "sale_date": "2022-07-05 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "",
+      "amount_available": "253.73000000000002",
+      "previous_owner": "Jesse Stone & Gladys Blevins & Ellen Wood & Opal Jackson 7774 MONO RD HAGERMAN, NM 88332"
+    },
+    {
+      "property_id": "539-35-057",
+      "sale_date": "2022-07-05 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "",
+      "amount_available": "335.58000000000004",
+      "previous_owner": "Bernice P Jensen 173 MCKNIGHT RD ST PAUL, MN 55119"
+    },
+    {
+      "property_id": "539-35-313",
+      "sale_date": "2022-07-05 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "",
+      "amount_available": "522.69",
+      "previous_owner": "Wilburn C & Eva H Roberts 1223 W 13TH ST BUSBY, ID 83318"
+    },
+    {
+      "property_id": "539-36-006",
+      "sale_date": "2022-07-05 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "",
+      "amount_available": "296.67999999999995",
+      "previous_owner": "Eusebio T Lopez 4940 SUNNYSIDE RD SE UNIT C1 SALEM, OR 97302"
+    },
+    {
+      "property_id": "539-36-007",
+      "sale_date": "2022-07-05 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "",
+      "amount_available": "247.51",
+      "previous_owner": "Donald E & Wanda J Palmer PO BOX 363 MERIDIAN, ID 83642"
+    },
+    {
+      "property_id": "539-36-425",
+      "sale_date": "2022-07-05 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "",
+      "amount_available": "304.69000000000005",
+      "previous_owner": "Harvey J & Dolores C Montgomery PO BOX 3250 DATELAND, AZ 85333"
+    },
+    {
+      "property_id": "539-36-440",
+      "sale_date": "2022-07-05 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "",
+      "amount_available": "909.69",
+      "previous_owner": "Harvey J & Dolores C Montgomery PO BOX 3250 DATELAND, AZ 85333"
+    },
+    {
+      "property_id": "539-37-010",
+      "sale_date": "2022-07-05 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "",
+      "amount_available": "225.08999999999992",
+      "previous_owner": "Francisco & Regina Uy 8509 DALLAS ST LA MESA, CA 91942"
+    },
+    {
+      "property_id": "539-37-039",
+      "sale_date": "2022-07-05 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "",
+      "amount_available": "437.0899999999999",
+      "previous_owner": "Stanley D Elder 2627 E THOMAS PHOENIX, AZ 85016"
+    },
+    {
+      "property_id": "539-38-123",
+      "sale_date": "2022-07-05 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "",
+      "amount_available": "632.24",
+      "previous_owner": "Sarah Grant & Michael Greig BOX 91093 319 8888 COUNTRY HILLS BLVD NW CALGARY, AB T3G 5W6 CANADA"
+    },
+    {
+      "property_id": "539-40-257",
+      "sale_date": "2022-07-05 00:00:00",
+      "tax_deed_number": "166339 & 375",
+      "certificate_number": "",
+      "amount_available": "1253.28",
+      "previous_owner": "RICHARD & MARY ESTEP 6108 RUE FRANCOIS, SAN ANTONIO, TX 78238"
+    },
+    {
+      "property_id": "539-40-258",
+      "sale_date": "2022-07-05 00:00:00",
+      "tax_deed_number": "166339 & 375",
+      "certificate_number": "",
+      "amount_available": "1728.28",
+      "previous_owner": "RICHARD & MARY ESTEP 6108 RUE FRANCOIS, SAN ANTONIO, TX 78238"
+    },
+    {
+      "property_id": "539-40-260",
+      "sale_date": "2022-07-05 00:00:00",
+      "tax_deed_number": "166339 & 375",
+      "certificate_number": "",
+      "amount_available": "3728.2799999999997",
+      "previous_owner": "RICHARD & MARY ESTEP 6108 RUE FRANCOIS, SAN ANTONIO, TX 78238"
+    },
+    {
+      "property_id": "539-40-262",
+      "sale_date": "2022-07-05 00:00:00",
+      "tax_deed_number": "166339 & 375",
+      "certificate_number": "",
+      "amount_available": "2228.2799999999997",
+      "previous_owner": "RICHARD & MARY ESTEP 6108 RUE FRANCOIS, SAN ANTONIO, TX 78238"
+    },
+    {
+      "property_id": "539-40-264",
+      "sale_date": "2022-07-05 00:00:00",
+      "tax_deed_number": "166339 & 375",
+      "certificate_number": "",
+      "amount_available": "1503.28",
+      "previous_owner": "RICHARD & MARY ESTEP 6108 RUE FRANCOIS, SAN ANTONIO, TX 78238"
+    },
+    {
+      "property_id": "539-41-199",
+      "sale_date": "2022-07-05 00:00:00",
+      "tax_deed_number": "166339 & 375",
+      "certificate_number": "",
+      "amount_available": "3247.6099999999997",
+      "previous_owner": "CLARA MAE SAWYER & CL &MARY HARRIS PO BOX 3250, DATELAND 85333"
+    },
+    {
+      "property_id": "539-41-200",
+      "sale_date": "2022-07-06 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "",
+      "amount_available": "806.27",
+      "previous_owner": "Marion Weickum & CL Harris & Mary Harris PO BOX 3250 DATELAND, AZ 85333"
+    },
+    {
+      "property_id": "539-42-277",
+      "sale_date": "2022-07-06 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "",
+      "amount_available": "787.69",
+      "previous_owner": "Ernest R & Ottilia C Hafner 3003 NO CENTRAL AVE PHOENIX, AZ 85012"
+    },
+    {
+      "property_id": "539-42-280",
+      "sale_date": "2022-07-06 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "",
+      "amount_available": "787.69",
+      "previous_owner": "Lydia I Schumacher PO BOX 305 STREETER, ND 58483"
+    },
+    {
+      "property_id": "539-50-370",
+      "sale_date": "2022-07-06 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "",
+      "amount_available": "223.46000000000004",
+      "previous_owner": "Steppe Family Trust 11762 DE PALMA RD SPC 1C39 CORONA, CA 92883"
+    },
+    {
+      "property_id": "539-60-765",
+      "sale_date": "2022-07-06 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "",
+      "amount_available": "948.8",
+      "previous_owner": "Kiana R Crawford 7915 S EMERSON AVE STE B BOX 128 INDIANAPOLIS, IN 46237"
+    },
+    {
+      "property_id": "539-60-766",
+      "sale_date": "2022-07-06 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "",
+      "amount_available": "963.8",
+      "previous_owner": "Kiana R Crawford 7915 S EMERSON AVE STE B BOX 128 INDIANAPOLIS, IN 46237"
+    },
+    {
+      "property_id": "539-61-350",
+      "sale_date": "2022-07-06 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "",
+      "amount_available": "829.21",
+      "previous_owner": "Frieda Keller Ball 15888 S FOREST HAVEN RD MOLALLA, OR 97038"
+    },
+    {
+      "property_id": "539-63-440",
+      "sale_date": "2022-07-06 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "",
+      "amount_available": "1494.24",
+      "previous_owner": "Wilson D Miller 1011 S IRONTON SP 111 AURORA, CO 80012"
+    },
+    {
+      "property_id": "539-63-558",
+      "sale_date": "2022-07-06 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "",
+      "amount_available": "1443.24",
+      "previous_owner": "Samuel W & Lois I Rymill PO BOX 399 SPRING HILL, KS 66083"
+    },
+    {
+      "property_id": "555-33-022",
+      "sale_date": "2022-07-06 00:00:00",
+      "tax_deed_number": "166339 & 375",
+      "certificate_number": "",
+      "amount_available": "2861.85",
+      "previous_owner": "RHEA JEAN HARGROVE 2874 E ADMIRAL CT, TULSA, OK 74110"
+    },
+    {
+      "property_id": "555-34-090",
+      "sale_date": "2022-07-06 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "",
+      "amount_available": "315.95",
+      "previous_owner": "Donald G & Rhonda Haumann 211 SILVER CITY DR BOISE, ID 83713"
+    },
+    {
+      "property_id": "555-34-091",
+      "sale_date": "2022-07-06 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "",
+      "amount_available": "464.79",
+      "previous_owner": "Donald G & Rhonda Haumann 211 SILVER CITY DR BOISE, ID 83713"
+    },
+    {
+      "property_id": "559-05-266",
+      "sale_date": "2022-07-06 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "",
+      "amount_available": "480.51",
+      "previous_owner": "Javier & Nora T Desantiago 11163 S HAVANA AVE YUMA, AZ 85365"
+    },
+    {
+      "property_id": "559-05-267",
+      "sale_date": "2022-07-06 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "",
+      "amount_available": "480.51",
+      "previous_owner": "Javier & Nora T Desantiago 11163 S HAVANA AVE YUMA, AZ 85365"
+    },
+    {
+      "property_id": "559-06-386",
+      "sale_date": "2022-07-06 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "",
+      "amount_available": "443.24",
+      "previous_owner": "Alvin K Bjornstad Trust 15818 136TH AVENUE CT E PUYALLUP, WA 98374"
+    },
+    {
+      "property_id": "559-06-425",
+      "sale_date": "2022-07-06 00:00:00",
+      "tax_deed_number": "166339 & 375",
+      "certificate_number": "",
+      "amount_available": "4349.27",
+      "previous_owner": "LINDA SWANSON C/O DORIS ASH 210 CEDAR, CANBY, OR 97013"
+    },
+    {
+      "property_id": "559-13-250",
+      "sale_date": "2022-07-07 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "",
+      "amount_available": "545.06",
+      "previous_owner": "June R Busse 628 S 65TH ST # 1 MILWAUKEE, WI 53214"
+    },
+    {
+      "property_id": "559-14-208",
+      "sale_date": "2022-07-07 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "",
+      "amount_available": "649.21",
+      "previous_owner": "Lillian S Herley 1506 N DEFIANCE R-101 TACOMA, WA 98406"
+    },
+    {
+      "property_id": "559-14-288",
+      "sale_date": "2022-07-07 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "",
+      "amount_available": "425.0899999999999",
+      "previous_owner": "Joseph & Melody Reisert 9555 GRAPE LAND AVE LAS VEGAS, NV 89148"
+    },
+    {
+      "property_id": "559-16-110",
+      "sale_date": "2022-07-07 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "",
+      "amount_available": "418.28999999999996",
+      "previous_owner": "Cody M & Emma L O'briant 6132 144TH PLACE SE BELLEVUE, WA 98006"
+    },
+    {
+      "property_id": "559-23-205",
+      "sale_date": "2022-07-07 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "",
+      "amount_available": "380.24",
+      "previous_owner": "Beltran & Aileen Trumbo PO BOX 1566 MUKILTEO, WA 98275"
+    },
+    {
+      "property_id": "559-24-015",
+      "sale_date": "2022-07-07 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "",
+      "amount_available": "378.24",
+      "previous_owner": "Edward F & Elizabeth Risk 12325 PINECREST DR PLYMOUTH , MI 48170"
+    },
+    {
+      "property_id": "559-31-182",
+      "sale_date": "2022-07-07 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "",
+      "amount_available": "392.53",
+      "previous_owner": "Kevin Zhai 1908 MORSE STREET SANTA CLARA, CA 95050"
+    },
+    {
+      "property_id": "559-32-066",
+      "sale_date": "2022-07-07 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "",
+      "amount_available": "400.0899999999999",
+      "previous_owner": "Henry Talbert Fallaw 531 WILLIAMS CT TYLER, TX 75702"
+    },
+    {
+      "property_id": "596-14-003",
+      "sale_date": "2022-07-07 00:00:00",
+      "tax_deed_number": "146910",
+      "certificate_number": "",
+      "amount_available": "1090.8400000000001",
+      "previous_owner": "Les Peterson 708 HILL BRK QUINCY, IL 62305"
+    },
+    {
+      "property_id": "664-47-903",
+      "sale_date": "2022-07-07 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "",
+      "amount_available": "364.97",
+      "previous_owner": "Sundance Village HOA 1706 S 4TH AVE YUMA, AZ 85364"
+    },
+    {
+      "property_id": "683-54-152",
+      "sale_date": "2022-07-07 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "",
+      "amount_available": "427.18000000000006",
+      "previous_owner": "Joel M Markham PO BOX 61 SISAKET 33000 THAILAND"
+    },
+    {
+      "property_id": "683-62-064",
+      "sale_date": "2022-07-07 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "",
+      "amount_available": "2321.05",
+      "previous_owner": "Dorothy Bonsall 136 E MERRILL ST PRESCOTT, AZ 86301"
+    },
+    {
+      "property_id": "683-64-011",
+      "sale_date": "2022-07-07 00:00:00",
+      "tax_deed_number": "151614",
+      "certificate_number": "",
+      "amount_available": "45.799999999999955",
+      "previous_owner": "Eddie Westeroff 463 CUMBERLAND ST NEW WESTMINSTER, BC V3L 3G7 CANADA"
+    },
+    {
+      "property_id": "684-33-024",
+      "sale_date": "2022-07-07 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "",
+      "amount_available": "116.54999999999995",
+      "previous_owner": "Verna Leigh 5205 MONUMENT DR GRANTS PASS, OR 97526"
+    },
+    {
+      "property_id": "684-41-008",
+      "sale_date": "2022-07-07 00:00:00",
+      "tax_deed_number": "166339 & 375",
+      "certificate_number": "62058",
+      "amount_available": "2099.3500000000004",
+      "previous_owner": "CHANCE TUTTLE 13613 S AVE 28E, WELLTON 85356"
+    },
+    {
+      "property_id": "684-41-017",
+      "sale_date": "2022-07-07 00:00:00",
+      "tax_deed_number": "166339 & 375",
+      "certificate_number": "62058",
+      "amount_available": "2656.0200000000004",
+      "previous_owner": "CHANCE TUTTLE 13613 S AVE 28E, WELLTON 85356"
+    },
+    {
+      "property_id": "684-41-018",
+      "sale_date": "2022-07-07 00:00:00",
+      "tax_deed_number": "166339 & 375",
+      "certificate_number": "62058",
+      "amount_available": "2619.0600000000004",
+      "previous_owner": "CHANCE TUTTLE 13613 S AVE 28E, WELLTON 85356"
+    },
+    {
+      "property_id": "684-42-001",
+      "sale_date": "2022-07-07 00:00:00",
+      "tax_deed_number": "166339 & 375",
+      "certificate_number": "62058",
+      "amount_available": "2216.0200000000004",
+      "previous_owner": "CHANCE TUTTLE 13613 S AVE 28E, WELLTON 85356"
+    },
+    {
+      "property_id": "684-42-002",
+      "sale_date": "2022-07-07 00:00:00",
+      "tax_deed_number": "166339 & 375",
+      "certificate_number": "60968",
+      "amount_available": "2291.3999999999996",
+      "previous_owner": "MARCUS DONALD JENKINS PO BOX 141 WELLTON 85356"
+    },
+    {
+      "property_id": "684-42-003",
+      "sale_date": "2022-07-07 00:00:00",
+      "tax_deed_number": "166339 & 375",
+      "certificate_number": "62058",
+      "amount_available": "2011.5900000000001",
+      "previous_owner": "CHANCE TUTTLE 13613 S AVE 28E, WELLTON 85356"
+    },
+    {
+      "property_id": "684-42-004",
+      "sale_date": "2022-07-07 00:00:00",
+      "tax_deed_number": "166339 & 375",
+      "certificate_number": "62058",
+      "amount_available": "2061.59",
+      "previous_owner": "CHANCE TUTTLE 13613 S AVE 28E, WELLTON 85356"
+    },
+    {
+      "property_id": "684-42-005",
+      "sale_date": "2022-07-07 00:00:00",
+      "tax_deed_number": "166339 & 375",
+      "certificate_number": "62058",
+      "amount_available": "2861.03",
+      "previous_owner": "CHANCE TUTTLE 13613 S AVE 28E, WELLTON 85356"
+    },
+    {
+      "property_id": "684-42-006",
+      "sale_date": "2022-07-07 00:00:00",
+      "tax_deed_number": "166339 & 375",
+      "certificate_number": "62058",
+      "amount_available": "4010.59",
+      "previous_owner": "CHANCE TUTTLE 13613 S AVE 28E, WELLTON 85356"
+    },
+    {
+      "property_id": "684-42-007",
+      "sale_date": "2022-07-07 00:00:00",
+      "tax_deed_number": "166339 & 375",
+      "certificate_number": "62058",
+      "amount_available": "2631.75",
+      "previous_owner": "CHANCE TUTTLE 13613 S AVE 28E, WELLTON 85356"
+    },
+    {
+      "property_id": "684-42-008",
+      "sale_date": "2022-07-07 00:00:00",
+      "tax_deed_number": "166339 & 375",
+      "certificate_number": "62058",
+      "amount_available": "2366",
+      "previous_owner": "CHANCE TUTTLE 13613 S AVE 28E, WELLTON 85356"
+    },
+    {
+      "property_id": "684-42-013",
+      "sale_date": "2022-07-07 00:00:00",
+      "tax_deed_number": "166339 & 375",
+      "certificate_number": "62058",
+      "amount_available": "2652.3199999999997",
+      "previous_owner": "CHANCE TUTTLE 13613 S AVE 28E, WELLTON 85356"
+    },
+    {
+      "property_id": "684-50-011",
+      "sale_date": "2022-07-07 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "",
+      "amount_available": "4497.93",
+      "previous_owner": "Harold R & Mary M Wolfer 38402 TURQUIOSE DR TACNA, AZ 85352"
+    },
+    {
+      "property_id": "684-50-024",
+      "sale_date": "2022-07-07 00:00:00",
+      "tax_deed_number": "166339 & 375",
+      "certificate_number": "",
+      "amount_available": "2957.4900000000002",
+      "previous_owner": "JESUS & MARIA SERNA DORAME 9601 N 83RD DR, PEORIA, AZ 85345"
+    },
+    {
+      "property_id": "684-50-033",
+      "sale_date": "2022-07-07 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "",
+      "amount_available": "4459.46",
+      "previous_owner": "Arthur E & Virginia J Siewert 5409 PONDEROSA DR NORTH STREET, MI 48049"
+    },
+    {
+      "property_id": "685-17-032",
+      "sale_date": "2022-07-01 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "",
+      "amount_available": "3305.3500000000004",
+      "previous_owner": "Donald W Kelland 2920 S ARIZONA AVE YUMA, AZ 85364"
+    },
+    {
+      "property_id": "685-35-044",
+      "sale_date": "2022-07-07 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "",
+      "amount_available": "2202.46",
+      "previous_owner": "Donna Keefauver PO BOX 1593 YUMA, AZ 85364"
+    },
+    {
+      "property_id": "685-35-090",
+      "sale_date": "2022-07-07 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "",
+      "amount_available": "270.6099999999999",
+      "previous_owner": "EDWARD & CECILA LYONAIS 345 SIRUCEK LN, KALISPELL, MT 59901"
+    },
+    {
+      "property_id": "685-35-106",
+      "sale_date": "2022-07-07 00:00:00",
+      "tax_deed_number": "166339 & 375",
+      "certificate_number": "60962",
+      "amount_available": "2741.1",
+      "previous_owner": "ROBERT COOK 521 S 115TH DR, AVONDALE, AZ 85323"
+    },
+    {
+      "property_id": "685-35-108",
+      "sale_date": "2022-07-07 00:00:00",
+      "tax_deed_number": "166339 & 375",
+      "certificate_number": "",
+      "amount_available": "542.56",
+      "previous_owner": "BREANNA COOK 521 S 115TH DR, AVONDALE, AZ 85323"
+    },
+    {
+      "property_id": "685-35-116",
+      "sale_date": "2022-07-07 00:00:00",
+      "tax_deed_number": "166339 & 375",
+      "certificate_number": "",
+      "amount_available": "473.1700000000001",
+      "previous_owner": "JO KATHLEEN HEMMERT 13846 E 49TH ST YUMA 85367"
+    },
+    {
+      "property_id": "685-43-144",
+      "sale_date": "2022-07-07 00:00:00",
+      "tax_deed_number": "166339 & 375",
+      "certificate_number": "64714",
+      "amount_available": "2696.41",
+      "previous_owner": "EDD J MURRAY 34720 MOUNTAIN LOOP HWY, GRANITE FALLS, WA 98252"
+    },
+    {
+      "property_id": "685-43-145",
+      "sale_date": "2022-07-07 00:00:00",
+      "tax_deed_number": "166339 & 375",
+      "certificate_number": "64714",
+      "amount_available": "2346.41",
+      "previous_owner": "EDD J MURRAY 34720 MOUNTAIN LOOP HWY, GRANITE FALLS, WA 98252"
+    },
+    {
+      "property_id": "685-43-146",
+      "sale_date": "2022-07-07 00:00:00",
+      "tax_deed_number": "166339 & 375",
+      "certificate_number": "64714",
+      "amount_available": "2596.42",
+      "previous_owner": "EDD J MURRAY 34720 MOUNTAIN LOOP HWY, GRANITE FALLS, WA 98252"
+    },
+    {
+      "property_id": "685-44-029",
+      "sale_date": "2022-07-08 00:00:00",
+      "tax_deed_number": "166339 & 375",
+      "certificate_number": "64920",
+      "amount_available": "2250.34",
+      "previous_owner": "NORMA GOMEZ PO BOX 128, COLUMBUS, NM 88029"
+    },
+    {
+      "property_id": "685-44-030",
+      "sale_date": "2022-07-08 00:00:00",
+      "tax_deed_number": "166339 & 375",
+      "certificate_number": "64920",
+      "amount_available": "1650.34",
+      "previous_owner": "NORMA GOMEZ PO BOX 128, COLUMBUS, NM 88029"
+    },
+    {
+      "property_id": "685-44-055",
+      "sale_date": "2022-07-08 00:00:00",
+      "tax_deed_number": "166339 & 375",
+      "certificate_number": "64920",
+      "amount_available": "1925.35",
+      "previous_owner": "NORMA GOMEZ PO BOX 128, COLUMBUS, NM 88029"
+    },
+    {
+      "property_id": "685-44-061",
+      "sale_date": "2022-07-08 00:00:00",
+      "tax_deed_number": "166339 & 375",
+      "certificate_number": "",
+      "amount_available": "2435.43",
+      "previous_owner": "CHATFIELD TRUST C/O R & A CHATFIELD & M GJERDE PO BOX 382, BROOTEN, MN 56316"
+    },
+    {
+      "property_id": "685-44-067",
+      "sale_date": "2022-07-08 00:00:00",
+      "tax_deed_number": "166339 & 375",
+      "certificate_number": "",
+      "amount_available": "1869.4299999999998",
+      "previous_owner": "ROBERT & ARLENE CHATFIELD TRS PO BOX 382, BROOTEN, MN 56316"
+    },
+    {
+      "property_id": "685-44-077",
+      "sale_date": "2022-07-08 00:00:00",
+      "tax_deed_number": "166339 & 375",
+      "certificate_number": "",
+      "amount_available": "1769.4299999999998",
+      "previous_owner": "CHATFIELD TRUST C/O R & A CHATFIELD & M GJERDE PO BOX 382, BROOTEN, MN 56316"
+    },
+    {
+      "property_id": "736-58-017",
+      "sale_date": "2022-07-08 00:00:00",
+      "tax_deed_number": "162157",
+      "certificate_number": "",
+      "amount_available": "16388.7",
+      "previous_owner": "Rodrigo S Munoz PO BOX 884 WELLTON, AZ 85356"
+    },
+    {
+      "property_id": "777-51-154",
+      "sale_date": "2022-07-08 00:00:00",
+      "tax_deed_number": "166339 & 375",
+      "certificate_number": "",
+      "amount_available": "20769.54",
+      "previous_owner": "COMITE DE BIEN ESTAR INC AZ CORP, PO BOX 7170 SAN LUIS 85349"
+    },
+    {
+      "property_id": "TOTAL AMT",
+      "sale_date": "",
+      "tax_deed_number": "",
+      "certificate_number": "",
+      "amount_available": "=SUM(C3:C102)",
+      "previous_owner": ""
+    },
+    {
+      "property_id": "S1400CV201201103",
+      "sale_date": "2012-10-04 00:00:00",
+      "tax_deed_number": "124138",
+      "certificate_number": "44045",
+      "amount_available": "32152.79",
+      "previous_owner": "Wilbur/3599W 20th Ln, Yuma, AZ 85364"
+    },
+    {
+      "property_id": "S1400CV201201147",
+      "sale_date": "2012-10-17 00:00:00",
+      "tax_deed_number": "124293",
+      "certificate_number": "44304",
+      "amount_available": "16446.15",
+      "previous_owner": "Godoy/1107 S 9th Ave, Yuma, AZ 85364"
+    },
+    {
+      "property_id": "S1400CV201201158",
+      "sale_date": "2013-01-02 00:00:00",
+      "tax_deed_number": "125112",
+      "certificate_number": "44419",
+      "amount_available": "28348.05",
+      "previous_owner": "Moreno & Pinela/2929 S 4th E, Yuma, AZ"
+    },
+    {
+      "property_id": "S1400CV201300511",
+      "sale_date": "2013-06-03 00:00:00",
+      "tax_deed_number": "126776",
+      "certificate_number": "46590",
+      "amount_available": "89555.84",
+      "previous_owner": "Does/2864 W 12th Ln, Yuma, AZ 85364"
+    },
+    {
+      "property_id": "S1400CV201300433",
+      "sale_date": "2013-05-08 00:00:00",
+      "tax_deed_number": "126494",
+      "certificate_number": "48691",
+      "amount_available": "248.13",
+      "previous_owner": "Minard/11269 S Hummingbird Ln, Yuma, AZ 85365"
+    },
+    {
+      "property_id": "S1400CV201301193",
+      "sale_date": "2013-12-19 00:00:00",
+      "tax_deed_number": "128910",
+      "certificate_number": "46131 & 46491",
+      "amount_available": "37001.62",
+      "previous_owner": "Echandia/11429 E Via Salida, Yuma, AZ 85367"
+    },
+    {
+      "property_id": "S1400CV201301197",
+      "sale_date": "2013-12-20 00:00:00",
+      "tax_deed_number": "128937",
+      "certificate_number": "46051",
+      "amount_available": "60903.42",
+      "previous_owner": "Farnsworth/7410 E 24th Place, Yuma, AZ 85364"
+    },
+    {
+      "property_id": "S1400CV201400207",
+      "sale_date": "2014-02-20 00:00:00",
+      "tax_deed_number": "129543",
+      "certificate_number": "50476",
+      "amount_available": "21981.77",
+      "previous_owner": "Parras/1179 S 14th Ave, Yuma, AZ 85364"
+    },
+    {
+      "property_id": "S1400CV201400842",
+      "sale_date": "2014-07-29 00:00:00",
+      "tax_deed_number": "131318",
+      "certificate_number": "50617",
+      "amount_available": "18820.11",
+      "previous_owner": "Montgomery/13369 E 43rd Ln, Yuma, AZ 85367"
+    },
+    {
+      "property_id": "S1400CV201401072",
+      "sale_date": "2014-10-03 00:00:00",
+      "tax_deed_number": "132066",
+      "certificate_number": "48224",
+      "amount_available": "41870.92",
+      "previous_owner": "Natt/905 E Estrella Lane, Yuma, AZ 85365"
+    },
+    {
+      "property_id": "S1400CV201401110",
+      "sale_date": "2014-10-16 00:00:00",
+      "tax_deed_number": "132210",
+      "certificate_number": "48420",
+      "amount_available": "17019.56",
+      "previous_owner": "Owens/1493 S 43rd Ave, Yuma, AZ 85364"
+    },
+    {
+      "property_id": "S1400CV201401109",
+      "sale_date": "2014-10-16 00:00:00",
+      "tax_deed_number": "132211",
+      "certificate_number": "49001",
+      "amount_available": "28616.03",
+      "previous_owner": "Smith/2950 W 21st Ln, Yuma, AZ 85364"
+    },
+    {
+      "property_id": "S1400CV201401214",
+      "sale_date": "2014-11-25 00:00:00",
+      "tax_deed_number": "132688",
+      "certificate_number": "47295",
+      "amount_available": "49981.81",
+      "previous_owner": "Myers/3186 S 47th Ave, Yuma, AZ 85364"
+    },
+    {
+      "property_id": "S1400CV201401232",
+      "sale_date": "2014-12-09 00:00:00",
+      "tax_deed_number": "132808",
+      "certificate_number": "50617",
+      "amount_available": "2784.46",
+      "previous_owner": "Dorries/760 W 1st St, Yuma, AZ 85364"
+    },
+    {
+      "property_id": "S1400CV201500122",
+      "sale_date": "2015-02-17 00:00:00",
+      "tax_deed_number": "133569",
+      "certificate_number": "52741",
+      "amount_available": "42039.02",
+      "previous_owner": "Rodriguez/2536 W 22nd St, Yuma, AZ 85364"
+    },
+    {
+      "property_id": "S1400CV201500143",
+      "sale_date": "2015-02-23 00:00:00",
+      "tax_deed_number": "133622",
+      "certificate_number": "47987",
+      "amount_available": "24709.34",
+      "previous_owner": "Winters/11817 E Via Loma Vista,Yuma, AZ 85367"
+    },
+    {
+      "property_id": "S1400CV201500159",
+      "sale_date": "2015-02-25 00:00:00",
+      "tax_deed_number": "133672",
+      "certificate_number": "52366",
+      "amount_available": "17926.17",
+      "previous_owner": "Mendez/1922 W Del Oro Ln, Yuma, AZ 85364"
+    },
+    {
+      "property_id": "S1400CV201500551",
+      "sale_date": "2015-06-26 00:00:00",
+      "tax_deed_number": "135120",
+      "certificate_number": "51689",
+      "amount_available": "41163.24",
+      "previous_owner": "Hinds/1281 W 18th St, Yuma, AZ 85364"
+    },
+    {
+      "property_id": "S1400CV201500936",
+      "sale_date": "2015-10-22 00:00:00",
+      "tax_deed_number": "136435",
+      "certificate_number": "51970",
+      "amount_available": "5194.24",
+      "previous_owner": "Navarro/1685 W America St, San Luis, AZ 85349"
+    },
+    {
+      "property_id": "S1400CV201501017",
+      "sale_date": "2015-11-17 00:00:00",
+      "tax_deed_number": "136764",
+      "certificate_number": "49139",
+      "amount_available": "22334.03",
+      "previous_owner": "Zendejas/4558 W17th Ln, Yuma, AZ 85364"
+    },
+    {
+      "property_id": "S1400CV201501064",
+      "sale_date": "2015-12-04 00:00:00",
+      "tax_deed_number": "136969",
+      "certificate_number": "53689",
+      "amount_available": "9265.03",
+      "previous_owner": "Ivey/192 N 17th Ave, Yuma, AZ 85364"
+    },
+    {
+      "property_id": "S1400CV201600143",
+      "sale_date": "2016-03-07 00:00:00",
+      "tax_deed_number": "137943",
+      "certificate_number": "50016",
+      "amount_available": "6480.42",
+      "previous_owner": "Tarango/ 8053 E 27th St, Yuma, AZ 85365"
+    },
+    {
+      "property_id": "S1400CV201600240",
+      "sale_date": "2016-04-15 00:00:00",
+      "tax_deed_number": "138372",
+      "certificate_number": "53689",
+      "amount_available": "16958.51",
+      "previous_owner": "Aguirre/ 922 W Yucca St, Somerton,AZ 85350"
+    },
+    {
+      "property_id": "S1400CV201600082",
+      "sale_date": "2016-02-08 00:00:00",
+      "tax_deed_number": "137646",
+      "certificate_number": "50069",
+      "amount_available": "16212.89",
+      "previous_owner": "Owen/2744 S Nogales Ave, Yuma, AZ 85364"
+    },
+    {
+      "property_id": "S1400CV201600127",
+      "sale_date": "2016-03-03 00:00:00",
+      "tax_deed_number": "137913",
+      "certificate_number": "53059 & 53500",
+      "amount_available": "10991.45",
+      "previous_owner": "Cano/1594 E C St, San Luis, AZ 85349"
+    },
+    {
+      "property_id": "S1400CV201600542",
+      "sale_date": "2016-08-09 00:00:00",
+      "tax_deed_number": "139748",
+      "certificate_number": "52067 & 52072",
+      "amount_available": "6684.05",
+      "previous_owner": "Jaime/4143 W 21st Street, Yuma, AZ, 85364"
+    },
+    {
+      "property_id": "S1400CV201600691",
+      "sale_date": "2016-09-30 00:00:00",
+      "tax_deed_number": "133836",
+      "certificate_number": "50607",
+      "amount_available": "54661.09",
+      "previous_owner": "Ray/8772 East 24th Lane, Yuma, AZ, 85365"
+    },
+    {
+      "property_id": "S1400CV201600751",
+      "sale_date": "2016-10-24 00:00:00",
+      "tax_deed_number": "140634",
+      "certificate_number": "52397 & 52425",
+      "amount_available": "6561.02",
+      "previous_owner": "Black/11282 E 39th Ln, Yuma,AZ 85367"
+    },
+    {
+      "property_id": "S1400CV201600900",
+      "sale_date": "2016-12-30 00:00:00",
+      "tax_deed_number": "141443",
+      "certificate_number": "53373",
+      "amount_available": "52535.89",
+      "previous_owner": "Hamilton/1415 E Sunset Ct,Yuma,AZ 85365"
+    },
+    {
+      "property_id": "S1400CV201700099",
+      "sale_date": "2017-02-13 00:00:00",
+      "tax_deed_number": "141986",
+      "certificate_number": "52739 & 52740",
+      "amount_available": "2998.21",
+      "previous_owner": "Miranda/2726 South Mesa Ave,Yuma,AZ 85364"
+    },
+    {
+      "property_id": "S1400CV201700128",
+      "sale_date": "2017-03-06 00:00:00",
+      "tax_deed_number": "142252",
+      "certificate_number": "55373",
+      "amount_available": "29074.06",
+      "previous_owner": "Charlebois/11406 E 26th St,Yuma,AZ 85367"
+    },
+    {
+      "property_id": "S1400CV201700288",
+      "sale_date": "2017-04-17 00:00:00",
+      "tax_deed_number": "142765",
+      "certificate_number": "52088",
+      "amount_available": "4149.77",
+      "previous_owner": "Acosta/604 West Jacobs St,Somerton AZ 85350"
+    },
+    {
+      "property_id": "S1400CV201700335",
+      "sale_date": "2017-05-08 00:00:00",
+      "tax_deed_number": "143049",
+      "certificate_number": "55733 & 55732 & 55759",
+      "amount_available": "31266.04",
+      "previous_owner": "Smith/22786 Estrella Dr,San Luis AZ 85349"
+    },
+    {
+      "property_id": "S1400CV201700334",
+      "sale_date": "2017-05-08 00:00:00",
+      "tax_deed_number": "143050",
+      "certificate_number": "51949",
+      "amount_available": "10680.82",
+      "previous_owner": "Flores/2776 S Ave 2 1/2E #13,Yuma AZ 85365"
+    },
+    {
+      "property_id": "S1400CV201700398",
+      "sale_date": "2017-05-24 00:00:00",
+      "tax_deed_number": "143284",
+      "certificate_number": "52685 & 52878",
+      "amount_available": "9914.1",
+      "previous_owner": "Shaffer/1834 W Camino Soledad,Yuma AZ 85364"
+    },
+    {
+      "property_id": "S1400CV201700442",
+      "sale_date": "2017-06-08 00:00:00",
+      "tax_deed_number": "143472",
+      "certificate_number": "55373",
+      "amount_available": "878.02",
+      "previous_owner": "Brauns/2526 E County 15 1/2St,Yuma AZ 85365"
+    },
+    {
+      "property_id": "S1400CV201700450",
+      "sale_date": "2017-06-14 00:00:00",
+      "tax_deed_number": "143525",
+      "certificate_number": "55373",
+      "amount_available": "3385.2",
+      "previous_owner": "Ramirez/1120 Washington LN,San Luis AZ 85349"
+    },
+    {
+      "property_id": "S1400CV201700498",
+      "sale_date": "2017-07-05 00:00:00",
+      "tax_deed_number": "143829",
+      "certificate_number": "55137",
+      "amount_available": "68828.3",
+      "previous_owner": "Fernandez/1443 43rd Ave,Yuma AZ 85364"
+    },
+    {
+      "property_id": "S1400CV201700712",
+      "sale_date": "2017-09-18 00:00:00",
+      "tax_deed_number": "144774",
+      "certificate_number": "54437",
+      "amount_available": "7541.33",
+      "previous_owner": "Portillo/2062 S 46th Way, Yuma AZ 85364"
+    },
+    {
+      "property_id": "S1400CV201700785",
+      "sale_date": "2017-10-17 00:00:00",
+      "tax_deed_number": "145148",
+      "certificate_number": "54216",
+      "amount_available": "6991.29",
+      "previous_owner": "Seymour/1204 8th Ave,Yuma AZ 85364"
+    },
+    {
+      "property_id": "S1400CV201700956",
+      "sale_date": "2018-01-08 00:00:00",
+      "tax_deed_number": "146081",
+      "certificate_number": "53385",
+      "amount_available": "15300",
+      "previous_owner": "Ruiz-Quiros/787 N 6th Dr,San Luiz AZ 85349"
+    },
+    {
+      "property_id": "S1400CV201800121",
+      "sale_date": "2018-02-02 00:00:00",
+      "tax_deed_number": "146393",
+      "certificate_number": "53380",
+      "amount_available": "12254.53",
+      "previous_owner": "Ayala/1408 S 12th Dr,Yuma AZ 85364"
+    },
+    {
+      "property_id": "S1400CV201800156",
+      "sale_date": "2018-02-12 00:00:00",
+      "tax_deed_number": "146495",
+      "certificate_number": "53511",
+      "amount_available": "41303.8",
+      "previous_owner": "Gaxiola/6254 E 43rd Ln, Yuma, AZ 85365"
+    },
+    {
+      "property_id": "S1400CV201800420",
+      "sale_date": "2018-05-17 00:00:00",
+      "tax_deed_number": "147722",
+      "certificate_number": "53729 & 54769",
+      "amount_available": "22797.63",
+      "previous_owner": "Corza/175 E Nancy Street, San Luis, AZ 85349"
+    },
+    {
+      "property_id": "S1400CV201800487",
+      "sale_date": "2018-06-05 00:00:00",
+      "tax_deed_number": "147927",
+      "certificate_number": "57339",
+      "amount_available": "1254.69",
+      "previous_owner": "Rogers /9219 E 31st Lane, Yuma, AZ 85365"
+    },
+    {
+      "property_id": "S1400CV201800616",
+      "sale_date": "2018-07-17 00:00:00",
+      "tax_deed_number": "148481",
+      "certificate_number": "57231",
+      "amount_available": "14058.41",
+      "previous_owner": "Michael/2805 S Fern Dr, Yuma, AZ 85364"
+    },
+    {
+      "property_id": "S1400CV201800774",
+      "sale_date": "2018-09-12 00:00:00",
+      "tax_deed_number": "149237",
+      "certificate_number": "56890 & 56891 & 57339 ST AZ",
+      "amount_available": "58560.54",
+      "previous_owner": "Dean/ 13334 East 45th Street, Yuma, AZ 85367"
+    },
+    {
+      "property_id": "S1400CV201800798",
+      "sale_date": "2018-10-10 00:00:00",
+      "tax_deed_number": "149583",
+      "certificate_number": "54466",
+      "amount_available": "8609.6",
+      "previous_owner": "Carter/3560 E Cuadrilla Ln,Yuma, AZ 85365"
+    },
+    {
+      "property_id": "S1400CV201800857",
+      "sale_date": "2018-10-18 00:00:00",
+      "tax_deed_number": "149707",
+      "certificate_number": "54215",
+      "amount_available": "34017.58",
+      "previous_owner": "Ruiz/ 3184 s 32nd Avenue, Yuma, AZ 85364"
+    },
+    {
+      "property_id": "S1400CV201800865",
+      "sale_date": "2018-11-08 00:00:00",
+      "tax_deed_number": "149990",
+      "certificate_number": "54977 &  59396",
+      "amount_available": "26605.79",
+      "previous_owner": "Saenz/3168 W 31st Lane, Yuma, AZ 85364"
+    },
+    {
+      "property_id": "S1400CV201800930",
+      "sale_date": "2018-11-14 00:00:00",
+      "tax_deed_number": "150035",
+      "certificate_number": "56925",
+      "amount_available": "43061.79",
+      "previous_owner": "Martinez,1909 5th Pl, Yuma, AZ 85364"
+    },
+    {
+      "property_id": "S1400CV201801041",
+      "sale_date": "2019-01-03 00:00:00",
+      "tax_deed_number": "150610",
+      "certificate_number": "54891 & 56830",
+      "amount_available": "49936.06",
+      "previous_owner": "Shank,Bolles,8475 South Ave D, Yuma, AZ 85364"
+    },
+    {
+      "property_id": "S1400CV201900183",
+      "sale_date": "2019-03-19 00:00:00",
+      "tax_deed_number": "151607",
+      "certificate_number": "55859 & 59396",
+      "amount_available": "12125.02",
+      "previous_owner": "Tellez,8120 S Pima Ln, Yuma AZ, 85364"
+    },
+    {
+      "property_id": "S1400CV201900219",
+      "sale_date": "2019-03-26 00:00:00",
+      "tax_deed_number": "151710",
+      "certificate_number": "56881",
+      "amount_available": "13922.66",
+      "previous_owner": "Smith,1766 W 29th St,Yuma AZ 85364"
+    },
+    {
+      "property_id": "S1400CV201900257",
+      "sale_date": "2019-04-12 00:00:00",
+      "tax_deed_number": "151953",
+      "certificate_number": "55576",
+      "amount_available": "5258.89",
+      "previous_owner": "Sardina,12172 E Via Loma Vista#30,Yuma AZ 85367"
+    },
+    {
+      "property_id": "S1400CV201900305",
+      "sale_date": "2019-05-07 00:00:00",
+      "tax_deed_number": "152243",
+      "certificate_number": "55760",
+      "amount_available": "8536.13",
+      "previous_owner": "Dillard,313 S 23rd Ave,Yuma AZ 85364"
+    },
+    {
+      "property_id": "S1400CV201900416",
+      "sale_date": "2019-06-24 00:00:00",
+      "tax_deed_number": "152887",
+      "certificate_number": "59396",
+      "amount_available": "3422.98",
+      "previous_owner": "Alvarez, 4879 W 21st Place, Yuma, AZ 85364"
+    },
+    {
+      "property_id": "S1400CV201900444",
+      "sale_date": "2019-07-11 00:00:00",
+      "tax_deed_number": "153133",
+      "certificate_number": "55575",
+      "amount_available": "4323.9",
+      "previous_owner": "Warren, 2150 S 43rd Dr, Yuma, AZ 85364"
+    },
+    {
+      "property_id": "S1400CV201900442",
+      "sale_date": "2019-07-11 00:00:00",
+      "tax_deed_number": "153132",
+      "certificate_number": "59396",
+      "amount_available": "1134.26",
+      "previous_owner": "Taylor, 10236 S Spring Ave, Yuma AZ 85365"
+    },
+    {
+      "property_id": "S1400CV201900443",
+      "sale_date": "2019-07-15 00:00:00",
+      "tax_deed_number": "153184",
+      "certificate_number": "59396",
+      "amount_available": "28819.89",
+      "previous_owner": "Weidling, 14203 E Pamela De Fortuna, Yuma AZ 85367"
+    },
+    {
+      "property_id": "S1400CV201900475",
+      "sale_date": "2019-07-22 00:00:00",
+      "tax_deed_number": "153275",
+      "certificate_number": "56155",
+      "amount_available": "49616.32",
+      "previous_owner": "Lindsey,1265 S 13th Avenue , Yuma AZ 85364"
+    },
+    {
+      "property_id": "S1400CV201900539",
+      "sale_date": "2019-08-26 00:00:00",
+      "tax_deed_number": "153746",
+      "certificate_number": "59396",
+      "amount_available": "2404.95",
+      "previous_owner": "Simpson,28810 S Pacific Ave, Wellton, AZ 85356"
+    },
+    {
+      "property_id": "S1400CV201900476",
+      "sale_date": "2019-08-30 00:00:00",
+      "tax_deed_number": "153802",
+      "certificate_number": "58309",
+      "amount_available": "2359.46",
+      "previous_owner": "Pacheco,1648 E Los Olivos Dr,San Luis,AZ 85349"
+    },
+    {
+      "property_id": "S1400CV201900610",
+      "sale_date": "2019-09-20 00:00:00",
+      "tax_deed_number": "154079",
+      "certificate_number": "55577",
+      "amount_available": "10949.18",
+      "previous_owner": "Silva, 744 E Las Brisas Blvd, San Luis, AZ 85349"
+    },
+    {
+      "property_id": "S1400CV201900733",
+      "sale_date": "2019-11-13 00:00:00",
+      "tax_deed_number": "154752",
+      "certificate_number": "62664",
+      "amount_available": "27253.8",
+      "previous_owner": "Buchan, 2041 S. 5th Avenue Yuma, AZ 85364"
+    },
+    {
+      "property_id": "S1400CV201900747",
+      "sale_date": "2019-11-13 00:00:00",
+      "tax_deed_number": "154774",
+      "certificate_number": "56938",
+      "amount_available": "48489.85",
+      "previous_owner": "Rose,1552 East Kuns Court,Yuma AZ 85365"
+    },
+    {
+      "property_id": "S1400CV201900814",
+      "sale_date": "2019-12-16 00:00:00",
+      "tax_deed_number": "155189",
+      "certificate_number": "56282 & 56283",
+      "amount_available": "29672.76",
+      "previous_owner": "Bunyard, 185 S 9th Avenue, Yuma AZ 85364"
+    },
+    {
+      "property_id": "S1400CV202000009",
+      "sale_date": "2020-01-13 00:00:00",
+      "tax_deed_number": "155536",
+      "certificate_number": "57115",
+      "amount_available": "35454.02",
+      "previous_owner": "Ramirez, 841 East Las Brisas Blvd, San Luis AZ 85349"
+    },
+    {
+      "property_id": "S1400CV202000017",
+      "sale_date": "2020-01-21 00:00:00",
+      "tax_deed_number": "155609",
+      "certificate_number": "57040",
+      "amount_available": "28141.66",
+      "previous_owner": "Gomez,246 S. 17th Avenue, Yuma, AZ 85364"
+    },
+    {
+      "property_id": "S1400CV202000078",
+      "sale_date": "2020-02-10 00:00:00",
+      "tax_deed_number": "155886",
+      "certificate_number": "61290",
+      "amount_available": "3033.69",
+      "previous_owner": "Pineda, 1981 E San Pedro Street, San Luis, AZ 85349"
+    },
+    {
+      "property_id": "S1400CV202000095",
+      "sale_date": "2020-02-25 00:00:00",
+      "tax_deed_number": "156065",
+      "certificate_number": "57865",
+      "amount_available": "10504.37",
+      "previous_owner": "Beltran, 1905 W 17th Street, Yuma, AZ 85364"
+    },
+    {
+      "property_id": "S1400CV202000188",
+      "sale_date": "2020-03-25 00:00:00",
+      "tax_deed_number": "156448",
+      "certificate_number": "57508 & 57601& 57839",
+      "amount_available": "89503.54",
+      "previous_owner": "Gonzalez, 3018 W 11th Lane, Yuma, AZ 85364"
+    },
+    {
+      "property_id": "S1400CV202000193",
+      "sale_date": "2020-03-30 00:00:00",
+      "tax_deed_number": "156488",
+      "certificate_number": "59262",
+      "amount_available": "12985.94",
+      "previous_owner": "Uriatza, 3852 South Desert Air Blvd, Yuma, AZ 85365"
+    },
+    {
+      "property_id": "S1400CV202000208",
+      "sale_date": "2020-04-07 00:00:00",
+      "tax_deed_number": "156586",
+      "certificate_number": "61290",
+      "amount_available": "20397.35",
+      "previous_owner": "Rodriguez, 1591 S 33rd Dr, Yuma AZ 85364"
+    },
+    {
+      "property_id": "S1400CV202000241",
+      "sale_date": "2020-04-30 00:00:00",
+      "tax_deed_number": "156874",
+      "certificate_number": "61290",
+      "amount_available": "269",
+      "previous_owner": "Miranda, 1409 S. 12th Drive, Yuma, AZ 85364"
+    },
+    {
+      "property_id": "S1400CV202000389",
+      "sale_date": "2020-08-04 00:00:00",
+      "tax_deed_number": "158018",
+      "certificate_number": "57617",
+      "amount_available": "5834.33",
+      "previous_owner": "Hughes,406 S 21st Ave, Yuma, AZ 85364"
+    },
+    {
+      "property_id": "S1400CV202000521",
+      "sale_date": "2020-10-06 00:00:00",
+      "tax_deed_number": "158793",
+      "certificate_number": "61290",
+      "amount_available": "17202.16",
+      "previous_owner": "Kittredge,10622 E 38th Ln,Yuma,AZ 85365"
+    },
+    {
+      "property_id": "S1400CV202000706",
+      "sale_date": "2021-01-12 00:00:00",
+      "tax_deed_number": "160068",
+      "certificate_number": "59251",
+      "amount_available": "8782.02",
+      "previous_owner": "Sandoval, 272 W. Sellers Street, Somerton, AZ 85350"
+    },
+    {
+      "property_id": "S1400CV202100047",
+      "sale_date": "2021-01-29 00:00:00",
+      "tax_deed_number": "160355",
+      "certificate_number": "58572",
+      "amount_available": "48600",
+      "previous_owner": "Campuzano, 8483 S Coconino Lane, Yuma, AZ 85364"
+    },
+    {
+      "property_id": "S1400CV202100201",
+      "sale_date": "2021-04-20 00:00:00",
+      "tax_deed_number": "161421",
+      "certificate_number": "63485",
+      "amount_available": "793.18",
+      "previous_owner": "Saavedra, 805 West Ash Drive, Yuma, AZ 85364"
+    },
+    {
+      "property_id": "S1400CV202100312",
+      "sale_date": "2021-06-15 00:00:00",
+      "tax_deed_number": "162270",
+      "certificate_number": "59279",
+      "amount_available": "71577.87",
+      "previous_owner": "Byelick, 10774 S Via Salida, Yuma, AZ 85367"
+    },
+    {
+      "property_id": "S1400CV202100396",
+      "sale_date": "2021-06-30 00:00:00",
+      "tax_deed_number": "162488",
+      "certificate_number": "63485",
+      "amount_available": "111392.65",
+      "previous_owner": "Fry, 1403 W 12th Lane, Yuma, AZ 85364"
+    },
+    {
+      "property_id": "S1400CV202100493",
+      "sale_date": "2021-08-13 00:00:00",
+      "tax_deed_number": "163154",
+      "certificate_number": "59782",
+      "amount_available": "42105.07",
+      "previous_owner": "Hoover, 11560 S. Paula Ave. Yuma, AZ 85367"
+    },
+    {
+      "property_id": "S1400CV202100494",
+      "sale_date": "2021-08-20 00:00:00",
+      "tax_deed_number": "163237",
+      "certificate_number": "60003",
+      "amount_available": "65587.64",
+      "previous_owner": "Neumeyer, 10569 E. 34th Place Yuma, AZ 85365"
+    },
+    {
+      "property_id": "S1400CV202100626",
+      "sale_date": "2021-10-07 00:00:00",
+      "tax_deed_number": "163870",
+      "certificate_number": "62537 & 62538",
+      "amount_available": "43472.86",
+      "previous_owner": "Melody, 190 N. 13th Ave. Yuma, AZ 85364"
+    },
+    {
+      "property_id": "S1400CV202100674",
+      "sale_date": "2021-11-09 00:00:00",
+      "tax_deed_number": "164326",
+      "certificate_number": "60420",
+      "amount_available": "28497.36",
+      "previous_owner": "Tillery, 5115 E. 33rd Lane, Yuma, AZ 85365"
+    },
+    {
+      "property_id": "S1400CV202200087",
+      "sale_date": "2022-02-22 00:00:00",
+      "tax_deed_number": "165722",
+      "certificate_number": "61751 & 65432",
+      "amount_available": "45200.93",
+      "previous_owner": "Williams, 902 W. Westridge Drive, Yuma, AZ 85364"
+    },
+    {
+      "property_id": "S1400CV202200187",
+      "sale_date": "2022-04-18 00:00:00",
+      "tax_deed_number": "166479",
+      "certificate_number": "60990 & 60992",
+      "amount_available": "32730.04",
+      "previous_owner": "RL Enterprises, Inc. 128 W. 5th St, Yuma, AZ 85364"
+    },
+    {
+      "property_id": "S1400CV202200229",
+      "sale_date": "2022-05-03 00:00:00",
+      "tax_deed_number": "166714",
+      "certificate_number": "60961",
+      "amount_available": "48571.4",
+      "previous_owner": "Garcia, 154 W. 22nd Street, Yuma, AZ 85364"
+    },
+    {
+      "property_id": "S1400CV202200245",
+      "sale_date": "2022-05-10 00:00:00",
+      "tax_deed_number": "166836",
+      "certificate_number": "61025",
+      "amount_available": "21951.29",
+      "previous_owner": "Magana, 2829 W. 3rd Street, Yuma, AZ 85364"
+    },
+    {
+      "property_id": "S1400CV202200278",
+      "sale_date": "2022-06-14 00:00:00",
+      "tax_deed_number": "167352",
+      "certificate_number": "60960",
+      "amount_available": "28400.54",
+      "previous_owner": "Ramers, 511 E. Robin Ln, Yuma, AZ 85365"
+    },
+    {
+      "property_id": "S1400CV202200281",
+      "sale_date": "2022-06-15 00:00:00",
+      "tax_deed_number": "167381",
+      "certificate_number": "61210",
+      "amount_available": "51876.17",
+      "previous_owner": "Castaneda, 13207 E. 38th Pl. Yuma, AZ 85367"
+    },
+    {
+      "property_id": "S1400CV202200313",
+      "sale_date": "2022-06-29 00:00:00",
+      "tax_deed_number": "167603",
+      "certificate_number": "61747",
+      "amount_available": "72867.48",
+      "previous_owner": "Gonzales, 10585 E 38th St. Yuma, AZ 85365"
+    },
+    {
+      "property_id": "S1400CV202200314",
+      "sale_date": "2022-06-29 00:00:00",
+      "tax_deed_number": "167604",
+      "certificate_number": "61223",
+      "amount_available": "56181.92",
+      "previous_owner": "Mendoza, 1461 N. De la Vara Ave. San Luis, AZ 85349"
+    },
+    {
+      "property_id": "S1400CV202200337",
+      "sale_date": "2022-07-21 00:00:00",
+      "tax_deed_number": "167892",
+      "certificate_number": "68269",
+      "amount_available": "19257.42",
+      "previous_owner": "Lopez, 2025 E/ 25th Place Yuma, AZ 85364"
+    },
+    {
+      "property_id": "S1400CV202200338",
+      "sale_date": "2022-07-21 00:00:00",
+      "tax_deed_number": "167891",
+      "certificate_number": "64848",
+      "amount_available": "185382.53",
+      "previous_owner": "Bromfield, 1681 S 45th Drive, Yuma, AZ, 85364"
+    },
+    {
+      "property_id": "S1400CV202200369",
+      "sale_date": "7/21/2022 & 4/7/2023",
+      "tax_deed_number": "167890 & 171534",
+      "certificate_number": "62724 & 68104",
+      "amount_available": "$23,040.40 & $1,489.52",
+      "previous_owner": "Espinoza, 1910 S. 17th Ave Yuma, AZ 85364"
+    },
+    {
+      "property_id": "S1400CV202200417",
+      "sale_date": "2022-08-11 00:00:00",
+      "tax_deed_number": "168167",
+      "certificate_number": "64788 & 64789 & 64790",
+      "amount_available": "147846.57",
+      "previous_owner": "Smithson, 1935 S 22nd Ave, Yuma AZ 85364"
+    },
+    {
+      "property_id": "S1400CV202200424",
+      "sale_date": "2022-07-28 00:00:00",
+      "tax_deed_number": "167977",
+      "certificate_number": "61471",
+      "amount_available": "63481.6",
+      "previous_owner": "Frandsen, 93 S 37th Ave, Yuma, AZ, 85364"
+    },
+    {
+      "property_id": "S1400CV202200483",
+      "sale_date": "9/2/2022 & 1/5/2023",
+      "tax_deed_number": "168507 & 170166",
+      "certificate_number": "61756   &   63139    & 63140",
+      "amount_available": "$64,455.30 & $1,004.04",
+      "previous_owner": "Gallaher, 1536 West 13th Street, Yuma, AZ 85364"
+    },
+    {
+      "property_id": "S1400CV202200486",
+      "sale_date": "2022-09-08 00:00:00",
+      "tax_deed_number": "168570",
+      "certificate_number": "61808",
+      "amount_available": "99565.86",
+      "previous_owner": "Williams, 7530 E 40th Pl. Yuma, AZ 85365"
+    },
+    {
+      "property_id": "S1400CV202200499",
+      "sale_date": "2022-09-20 00:00:00",
+      "tax_deed_number": "168730",
+      "certificate_number": "62780",
+      "amount_available": "149557.63",
+      "previous_owner": "Woodgeard, 7103 E 26th Street Yuma, AZ 85365"
+    },
+    {
+      "property_id": "S1400CV202200500",
+      "sale_date": "2022-09-16 00:00:00",
+      "tax_deed_number": "168681",
+      "certificate_number": "62298",
+      "amount_available": "24463.29",
+      "previous_owner": "Sorenson, 1768 W 26th Drive Yuma, AZ 85364"
+    },
+    {
+      "property_id": "S1400CV202200502",
+      "sale_date": "2022-09-16 00:00:00",
+      "tax_deed_number": "168682",
+      "certificate_number": "62260",
+      "amount_available": "90678.53",
+      "previous_owner": "Porter, 4736 W 31st Lane Yuma, AZ 85364"
+    },
+    {
+      "property_id": "S1400CV202200534",
+      "sale_date": "2022-09-21 00:00:00",
+      "tax_deed_number": "168769",
+      "certificate_number": "62435",
+      "amount_available": "79211.2",
+      "previous_owner": "Nieman, 13538 E. 50th St. Yuma, AZ 85367"
+    },
+    {
+      "property_id": "S1400CV202200549",
+      "sale_date": "2022-10-11 00:00:00",
+      "tax_deed_number": "168998",
+      "certificate_number": "62135",
+      "amount_available": "37359.83",
+      "previous_owner": "Ramirez, 9350 E. Armada Dr. Yuma, AZ 85365"
+    },
+    {
+      "property_id": "S1400CV202200576",
+      "sale_date": "2022-11-04 00:00:00",
+      "tax_deed_number": "169367",
+      "certificate_number": "62085",
+      "amount_available": "6253.81",
+      "previous_owner": "Fernandez, 3856 E. Ortega St. San Luis, AZ 85349"
+    },
+    {
+      "property_id": "S1400CV202200588",
+      "sale_date": "2022-11-03 00:00:00",
+      "tax_deed_number": "169349",
+      "certificate_number": "61809",
+      "amount_available": "50316.38",
+      "previous_owner": "Lewis, 820 S. 8th Avenue, Yuma, AZ 85364"
+    },
+    {
+      "property_id": "S1400CV202200592",
+      "sale_date": "2022-11-03 00:00:00",
+      "tax_deed_number": "169348",
+      "certificate_number": "63011",
+      "amount_available": "64414.11",
+      "previous_owner": "Pettway, 12530 S. Colina Avenue, Yuma, AZ 85367"
+    },
+    {
+      "property_id": "S1400CV202200614",
+      "sale_date": "2022-11-03 00:00:00",
+      "tax_deed_number": "169350",
+      "certificate_number": "62550",
+      "amount_available": "61994.06",
+      "previous_owner": "Canada, 13518 E. 54th St. Yuma, AZ 85367"
+    },
+    {
+      "property_id": "S1400CV202200620",
+      "sale_date": "2022-11-07 00:00:00",
+      "tax_deed_number": "169382",
+      "certificate_number": "62196",
+      "amount_available": "46200.09",
+      "previous_owner": "Prieto, 3528 W. Lprenza St. Somerton, AZ 85350"
+    },
+    {
+      "property_id": "S1400CV202200625",
+      "sale_date": "2022-12-02 00:00:00",
+      "tax_deed_number": "169750",
+      "certificate_number": "68269",
+      "amount_available": "738.85",
+      "previous_owner": "Montanez-Quintero,1150 W Garvin St. Somerton, AZ 85350"
+    },
+    {
+      "property_id": "S1400CV202200631",
+      "sale_date": "2022-11-21 00:00:00",
+      "tax_deed_number": "169582",
+      "certificate_number": "63486",
+      "amount_available": "298658.81",
+      "previous_owner": "Ennis, 12847 S. Avenue 14E, Yuma, AZ 85367"
+    },
+    {
+      "property_id": "S1400CV202200671",
+      "sale_date": "12/12/2022 & 1/24/2023",
+      "tax_deed_number": "169861 & 170402",
+      "certificate_number": "62084",
+      "amount_available": "$9,887.43 & $450.00",
+      "previous_owner": "Castillo, 10203 E. 38th Place, Yuma, AZ 85365"
+    },
+    {
+      "property_id": "S1400CV202200679",
+      "sale_date": "2022-12-21 00:00:00",
+      "tax_deed_number": "170033",
+      "certificate_number": "62117",
+      "amount_available": "57958.12",
+      "previous_owner": "Fernandez, 14498 S Avenue 1E, Yuma, AZ 85365"
+    },
+    {
+      "property_id": "S1400CV202200701",
+      "sale_date": "2022-12-23 00:00:00",
+      "tax_deed_number": "170069",
+      "certificate_number": "63229",
+      "amount_available": "31088.11",
+      "previous_owner": "Green, 13633 E. 48th St. Yuma, AZ 85367"
+    },
+    {
+      "property_id": "S1400CV202200710",
+      "sale_date": "2023-01-05 00:00:00",
+      "tax_deed_number": "170167",
+      "certificate_number": "61922",
+      "amount_available": "15542.67",
+      "previous_owner": "Vaughn, 3351 W 1st Street Yuma, AZ 85364"
+    },
+    {
+      "property_id": "S1400CV202300006",
+      "sale_date": "2023-01-17 00:00:00",
+      "tax_deed_number": "170309",
+      "certificate_number": "68269",
+      "amount_available": "45651.76",
+      "previous_owner": "Lorandeall, 11305 38th Lane, Yuma, AZ 85367"
+    },
+    {
+      "property_id": "S1400CV202300066",
+      "sale_date": "2023-02-10 00:00:00",
+      "tax_deed_number": "170709",
+      "certificate_number": "63493",
+      "amount_available": "41144.61",
+      "previous_owner": "Butler, 11322 E. 39th Lane, Yuma, AZ 85367"
+    },
+    {
+      "property_id": "S1400CV202300116",
+      "sale_date": "2023-03-16 00:00:00",
+      "tax_deed_number": "171213",
+      "certificate_number": "68269",
+      "amount_available": "2659.33",
+      "previous_owner": "Bendele, 180 S. 22nd Avenue, Yuma, AZ 85364"
+    },
+    {
+      "property_id": "S1400CV202300164",
+      "sale_date": "2023-04-04 00:00:00",
+      "tax_deed_number": "171464",
+      "certificate_number": "63005",
+      "amount_available": "7842.51",
+      "previous_owner": "Kappeli-Cota,  8424 S. Pima, Yuma, AZ 85364"
+    },
+    {
+      "property_id": "S1400CV202300217",
+      "sale_date": "2023-05-04 00:00:00",
+      "tax_deed_number": "171932",
+      "certificate_number": "65680",
+      "amount_available": "38425.12",
+      "previous_owner": "Delgado, 1302 S. Sunset Drive, Yuma, AZ 85364"
+    },
+    {
+      "property_id": "S1400CV202300252",
+      "sale_date": "2023-05-17 00:00:00",
+      "tax_deed_number": "172133",
+      "certificate_number": "62990",
+      "amount_available": "52839.08",
+      "previous_owner": "Pritchard, 11650 S. Adams Avenue, Yuma, AZ 85367"
+    },
+    {
+      "property_id": "S1400CV202300274",
+      "sale_date": "2023-06-01 00:00:00",
+      "tax_deed_number": "172392",
+      "certificate_number": "63299 & 63484",
+      "amount_available": "20716.75",
+      "previous_owner": "Mckenzie, 5707 E 32nd Street #637 Yuma, AZ 85365"
+    },
+    {
+      "property_id": "S1400CV202300309",
+      "sale_date": "2023-06-13 00:00:00",
+      "tax_deed_number": "172546",
+      "certificate_number": "68265",
+      "amount_available": "42089.58",
+      "previous_owner": "Ornelas, 221 E. Spring St., Somerton, AZ 85350"
+    },
+    {
+      "property_id": "S1400CV202300341",
+      "sale_date": "6/29/2023 & 7/24/23",
+      "tax_deed_number": "172821 & 173151",
+      "certificate_number": "63259",
+      "amount_available": "$73,598.58 & $470.00",
+      "previous_owner": "Sundwall, 100321 S. Spring Ave. Yuma, AZ 85365"
+    },
+    {
+      "property_id": "S1400CV202300392",
+      "sale_date": "2023-07-11 00:00:00",
+      "tax_deed_number": "172947",
+      "certificate_number": "63302",
+      "amount_available": "65404.8",
+      "previous_owner": "Sabori Lacarra, 28562 Telegraph Ave. Welton, AZ 85356"
+    },
+    {
+      "property_id": "S1400CV202300446",
+      "sale_date": "2023-08-04 00:00:00",
+      "tax_deed_number": "173343",
+      "certificate_number": "67259",
+      "amount_available": "15447.12",
+      "previous_owner": "Macias, 4088 W. 22nd Ln.  Yuma, AZ 85364"
+    },
+    {
+      "property_id": "S1400CV202300461",
+      "sale_date": "2023-08-04 00:00:00",
+      "tax_deed_number": "173326",
+      "certificate_number": "65627",
+      "amount_available": "106040.48",
+      "previous_owner": "Domingues, 2645 S. Carol Ave.  Yuma, AZ 85365"
+    },
+    {
+      "property_id": "S1400CV202300584",
+      "sale_date": "2023-09-26 00:00:00",
+      "tax_deed_number": "174025",
+      "certificate_number": "",
+      "amount_available": "57517.54",
+      "previous_owner": "Aguilera, 4580 W. 17th Lane, Yuma, AZ 85364"
+    },
+    {
+      "property_id": "S1400CV202300655",
+      "sale_date": "2023-09-28 00:00:00",
+      "tax_deed_number": "174075",
+      "certificate_number": "63730",
+      "amount_available": "17765.34",
+      "previous_owner": "Perez, 8554 E. 41st Lane, Yuma, AZ 85365"
+    },
+    {
+      "property_id": "S1400CV202300790",
+      "sale_date": "2023-12-28 00:00:00",
+      "tax_deed_number": "175353",
+      "certificate_number": "",
+      "amount_available": "57871.99",
+      "previous_owner": "Sierra, 4777 W. 10th Lane, Yuma, AZ 85364"
+    },
+    {
+      "property_id": "S1400CV202300802",
+      "sale_date": "2023-12-28 00:00:00",
+      "tax_deed_number": "175356",
+      "certificate_number": "63801",
+      "amount_available": "52333.96",
+      "previous_owner": "Sierra, 4777 W. 10th Lane, Yuma, AZ 85364"
+    },
+    {
+      "property_id": "S1400CV202400034",
+      "sale_date": "2024-01-23 00:00:00",
+      "tax_deed_number": "175662",
+      "certificate_number": "64274",
+      "amount_available": "33963.05",
+      "previous_owner": "Zepeda, 10642 S. Camino del Sol, Unit 13, Yuma, AZ 85367"
+    },
+    {
+      "property_id": "S1400CV202400579",
+      "sale_date": "2024-08-09 00:00:00",
+      "tax_deed_number": "178764",
+      "certificate_number": "66328",
+      "amount_available": "37439.36",
+      "previous_owner": "Urias, 1111 N. Jennifer Ave, Somerton, AZ 85350"
+    },
+    {
+      "property_id": "S1400CV202400586",
+      "sale_date": "2024-08-16 00:00:00",
+      "tax_deed_number": "178901",
+      "certificate_number": "65681",
+      "amount_available": "60533.87",
+      "previous_owner": "Bixby, 11361 E 27th Street, Yuma, AZ 85367"
+    },
+    {
+      "property_id": "S1400CV202400696",
+      "sale_date": "2024-09-10 00:00:00",
+      "tax_deed_number": "179269",
+      "certificate_number": "",
+      "amount_available": "5121.97",
+      "previous_owner": "Fuentes, 13610 E 53rd Street, Yuma, AZ 85367"
+    },
+    {
+      "property_id": "S1400CV202400991",
+      "sale_date": "2024-12-17 00:00:00",
+      "tax_deed_number": "180765",
+      "certificate_number": "",
+      "amount_available": "49297.91",
+      "previous_owner": "Donato, 131 W 21st Place, Yuma, AZ 85364"
+    },
+    {
+      "property_id": "S1400CV202400992",
+      "sale_date": "2024-12-17 00:00:00",
+      "tax_deed_number": "180764",
+      "certificate_number": "67181",
+      "amount_available": "241672.02",
+      "previous_owner": "Covington, 8265 Forget Me Not Steet, Yuma, AZ 85365"
+    },
+    {
+      "property_id": "S1400CV202401011",
+      "sale_date": "2024-12-16 00:00:00",
+      "tax_deed_number": "180753",
+      "certificate_number": "67532",
+      "amount_available": "63089.24",
+      "previous_owner": "Madrid-Holguin, 719 W. Calle Amistad, Somerton, AZ 85350"
+    },
+    {
+      "property_id": "S1400CV202500141",
+      "sale_date": "2025-02-27 00:00:00",
+      "tax_deed_number": "181744",
+      "certificate_number": "67339",
+      "amount_available": "66679.95",
+      "previous_owner": "McDowell, 1897 S 22nd Avenue, Yuma, AZ 85364"
+    },
+    {
+      "property_id": "S1400CV202500282",
+      "sale_date": "2025-04-02 00:00:00",
+      "tax_deed_number": "182302",
+      "certificate_number": "",
+      "amount_available": "90587",
+      "previous_owner": "Padilla, 1431 E D Street, San Luis, AZ 85349"
+    },
+    {
+      "property_id": "S1400CV202500623",
+      "sale_date": "2025-07-07 00:00:00",
+      "tax_deed_number": "183748",
+      "certificate_number": "",
+      "amount_available": "14210.74",
+      "previous_owner": "Coufal, 10114 S Summer Avenue Yuma, AZ 85365"
+    },
+    {
+      "property_id": "S1400CV202501157",
+      "sale_date": "2025-12-02 00:00:00",
+      "tax_deed_number": "185900",
+      "certificate_number": "",
+      "amount_available": "34389.02",
+      "previous_owner": "Rodriguez, 162 E 25th Place, Yuma, AZ 85364"
+    },
+    {
+      "property_id": "S1400CV202501213",
+      "sale_date": "2025-12-16 00:00:00",
+      "tax_deed_number": "186096",
+      "certificate_number": "",
+      "amount_available": "120721.73",
+      "previous_owner": "Gauthier, 14330 E 49th Lane, Yuma, AZ 85367"
+    }
+  ],
+  "metadata": {
+    "county": "Yuma County",
+    "state": "Arizona",
+    "scrape_date": "2026-02-09T08:51:52.358639",
+    "documents_combined": 2,
+    "record_counts": {
+      "state_deeded": 101,
+      "trustee_sale": 145
+    }
+  }
+}

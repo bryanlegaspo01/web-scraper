@@ -262,7 +262,7 @@ class SumterScraper:
         try:
             dt = datetime.strptime(sale_date_pdf, "%m/%d/%Y")
             normalized = f"{dt.month}/{dt.day}/{dt.year}"
-        except ValueError:
+        except (TypeError, ValueError):
             normalized = None
 
         rows = page.query_selector_all("#ctlBodyPane_ctl07_ctl01_grdSales tbody tr")
