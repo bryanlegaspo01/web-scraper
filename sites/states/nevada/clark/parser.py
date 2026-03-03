@@ -8,6 +8,7 @@ class ClarkParser(BaseParser):
         """Standardizes currency strings into floats for filtering"""
         if not val:
             return 0.0
+
         # Removes symbols like $, commas, and non-numeric characters
         clean_val = re.sub(r"[^\d.]", "", val)
         try:
