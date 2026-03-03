@@ -23,7 +23,7 @@ proxy:
 ## Running
 
 ```bash
-python -m sites.enrichment.true_people_search.run
+python -m sites.enrichment.decodo_test.run
 ```
 
 ## Structure

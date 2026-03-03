@@ -1,0 +1,14 @@
+site:
+  url: "https://treasurer.clarkcountynv.gov/auction/auction/excessproceeds"
+  name: "Clark County Treasurer"
+
+# New settings block for the mentor's browser factory
+browser_settings:
+  engine: "playwright"
+  headless: false
+  timeout: 60
+  wait_until: "networkidle"
+  
+settings:
+  wait_min: 3
+  wait_max: 6

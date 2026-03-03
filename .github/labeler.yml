@@ -1,0 +1,72 @@
+documentation:
+  - changed-files:
+      - any-glob-to-any-file: ["**/*.md", "docs/**"]
+
+ci:
+  - changed-files:
+      - any-glob-to-any-file: [".github/workflows/**"]
+
+tests:
+  - changed-files:
+      - any-glob-to-any-file: ["tests/**", "**/*test*.py"]
+
+scraper:
+  - changed-files:
+      - any-glob-to-any-file: ["sites/**", "core/**", "**/*scrap*.py", "**/*parser.py"]
+
+cli:
+  - changed-files:
+      - any-glob-to-any-file: ["cli/**"]
+
+config:
+  - changed-files:
+      - any-glob-to-any-file: ["config/**", "**/*.yaml", "**/*.json"]
+
+state:florida:
+  - changed-files:
+      - any-glob-to-any-file: ["sites/states/florida/**"]
+
+state:arizona:
+  - changed-files:
+      - any-glob-to-any-file: ["sites/states/arizona/**"]
+
+state:alabama:
+  - changed-files:
+      - any-glob-to-any-file: ["sites/states/alabama/**"]
+
+state:arkansas:
+  - changed-files:
+      - any-glob-to-any-file: ["sites/states/arkansas/**"]
+
+state:maryland:
+  - changed-files:
+      - any-glob-to-any-file: ["sites/states/maryland/**"]
+
+state:ohio:
+  - changed-files:
+      - any-glob-to-any-file: ["sites/states/ohio/**"]
+
+state:california:
+  - changed-files:
+      - any-glob-to-any-file: ["sites/states/california/**"]
+
+enrichment:
+  - changed-files:
+      - any-glob-to-any-file: ["sites/enrichment/**"]
+
+dependencies:
+  - changed-files:
+      - any-glob-to-any-file:
+          - "pyproject.toml"
+          - "poetry.lock"
+          - "requirements*.txt"
+          - "requirements/**"
+          - "Pipfile"
+          - "Pipfile.lock"
+
+release:
+  - changed-files:
+      - any-glob-to-any-file:
+          - "CHANGELOG*"
+          - "pyproject.toml"
+          - "**/__init__.py"

@@ -2,6 +2,7 @@ from pathlib import Path
 import yaml
 from .scraper import MarionScraper
 
+
 def main():
     base = Path(__file__).parent
     config_path = base / "config.yaml"
@@ -24,6 +25,7 @@ def main():
         return 1
     
     return 0
+
 
 if __name__ == "__main__":
     main()
