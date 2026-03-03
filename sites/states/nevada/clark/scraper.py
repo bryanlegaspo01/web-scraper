@@ -24,8 +24,8 @@ class ClarkScraper(BaseScraper):
         try:
             self.page.wait_for_selector(Selectors.GRID, timeout=45000, state="attached")
             print("Grid found successfully!")
-        except Exception as e:
-            print(f"Timeout: Could not find grid. Taking debug screenshot...")
+        except Exception:
+            print("Timeout: Could not find grid. Taking debug screenshot...")
             self.page.screenshot(path="clark_error_debug.png")
             return all_pages_html
 

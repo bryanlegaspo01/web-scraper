@@ -4,7 +4,6 @@ from .auth import require_api_key
 from .jobs import job_store
 from .runner import run_scraper
 import asyncio
-from typing import Optional
 from .validators import validate_scraper_path
 from .schemas import ScrapeRequest, JobStatusResponse
 from core.logger import get_logger

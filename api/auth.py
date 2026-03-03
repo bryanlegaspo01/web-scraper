@@ -1,4 +1,4 @@
-from fastapi import Header, HTTPException, status, Depends
+from fastapi import Header, HTTPException, status
 from typing import Optional, Dict, Any
 from .key_store import get_key_context
 

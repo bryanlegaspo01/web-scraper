@@ -3,7 +3,7 @@
 import sqlite3
 from uuid import uuid4
 from datetime import datetime
-from typing import Optional, List
+from typing import Optional
 from pydantic import BaseModel, Field
 
 class Job(BaseModel):

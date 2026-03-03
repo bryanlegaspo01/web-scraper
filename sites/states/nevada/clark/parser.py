@@ -1,12 +1,13 @@
 from core.base.parser import BaseParser
-from .selectors import Selectors
 from bs4 import BeautifulSoup
 import re
 
 class ClarkParser(BaseParser):
     def clean_money(self, val):
         """Standardizes currency strings into floats for filtering"""
-        if not val: return 0.0
+        if not val: 
+            return 0.0
+        
         # Removes symbols like $, commas, and non-numeric characters
         clean_val = re.sub(r'[^\d.]', '', val)
         try:
