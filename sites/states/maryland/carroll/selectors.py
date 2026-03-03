@@ -1,5 +1,6 @@
 """CSS/XPath selectors for Carroll County"""
 
+
 class Selectors:
     """Selectors for Carroll County surplus site"""
 

@@ -10,11 +10,16 @@ from selenium.webdriver.support import expected_conditions as EC
 import csv
 import pandas as pd
 from datetime import datetime, timezone
-from selenium.common.exceptions import TimeoutException, NoSuchElementException, WebDriverException
+from selenium.common.exceptions import (
+    TimeoutException,
+    NoSuchElementException,
+    WebDriverException,
+)
 from .selectors import Selectors
-from core.base.scraper import BaseScraper  
+from core.base.scraper import BaseScraper
 
 from .parser import MarionPDFParser  # OOP parser
+
 
 class Scraper(BaseScraper):
     """Scraper for Marion County Surplus PDF + Parcel Info"""
@@ -51,6 +56,7 @@ class Scraper(BaseScraper):
             path (Path): Local path where the file will be saved.
         """
         import requests
+
         if not path.exists():
             print(f"Downloading PDF to: {path.resolve()}")
             resp = requests.get(url, timeout=30)
@@ -83,7 +89,7 @@ class Scraper(BaseScraper):
     # ----------------------
     def scrape_pdf(self) -> list[dict]:
         """Download and parse the Marion County Tax Deeds Surplus PDF."""
-        self.download_file(self.pdf_url, self.pdf_file) 
+        self.download_file(self.pdf_url, self.pdf_file)
         records = []
         parser = MarionPDFParser()
 
@@ -95,12 +101,14 @@ class Scraper(BaseScraper):
                     continue
                 page_records = parser.parse(text)
                 for rec in page_records:
-                    rec.update({
-                        "County": "Marion",
-                        "State": "FL",
-                        "Source PDF": self.pdf_url,
-                        "scraped_at": self.utc_now_iso()
-                    })
+                    rec.update(
+                        {
+                            "County": "Marion",
+                            "State": "FL",
+                            "Source PDF": self.pdf_url,
+                            "scraped_at": self.utc_now_iso(),
+                        }
+                    )
                     records.append(rec)
 
         print(f"Total records parsed from PDF: {len(records)}")
@@ -114,12 +122,14 @@ class Scraper(BaseScraper):
         if not self.valid_parcel_number(parcel_number):
             print(f"Skipping invalid parcel number: {parcel_number}")
             return {}
-    
+
         try:
             url = f"https://www.pa.marion.fl.us/PropertySearch.aspx?SearchBy=ParcelR&Parms={parcel_number}"
             driver.get(url)
             wait = WebDriverWait(driver, self.config.get("timeout", 10))
-            table = wait.until(EC.presence_of_element_located((By.CLASS_NAME, Selectors.TABLE)))
+            table = wait.until(
+                EC.presence_of_element_located((By.CLASS_NAME, Selectors.TABLE))
+            )
             rows = table.find_elements(By.TAG_NAME, Selectors.ROW)
 
             if len(rows) < 2:  # no data row
@@ -129,7 +139,9 @@ class Scraper(BaseScraper):
 
             cells = rows[1].find_elements(By.TAG_NAME, Selectors.DATA_CELL)
             if len(cells) < 5:
-                print(f"Unexpected table structure for parcel {parcel_number}, skipping.")
+                print(
+                    f"Unexpected table structure for parcel {parcel_number}, skipping."
+                )
                 self.log_failed_parcel(parcel_number)
                 return {}
 
@@ -195,7 +207,7 @@ class Scraper(BaseScraper):
                 enriched_records = df.to_dict("records")
                 print(f"Resuming {len(done_parcels)} parcels already scraped.")
             else:
-                print(f"Warning: CSV missing 'Parcel Number' column, starting fresh.")
+                print("Warning: CSV missing 'Parcel Number' column, starting fresh.")
         except Exception as e:
             print(f"Warning: Could not load progress file: {e}, starting fresh.")
 
@@ -204,7 +216,9 @@ class Scraper(BaseScraper):
         if self.config.get("headless", True):
             options.add_argument("--headless")
         options.add_argument("--disable-gpu")
-        options.add_argument(f"--window-size={self.config.get('window_size','1920,1080')}")
+        options.add_argument(
+            f"--window-size={self.config.get('window_size', '1920,1080')}"
+        )
         service = Service(ChromeDriverManager().install())
         driver = webdriver.Chrome(service=service, options=options)
 

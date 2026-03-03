@@ -1,5 +1,7 @@
 """Base parser class"""
+
 from abc import ABC, abstractmethod
+
 
 class BaseParser(ABC):
     """Base class for HTML parsers"""
