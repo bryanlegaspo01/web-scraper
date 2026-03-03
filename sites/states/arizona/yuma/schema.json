@@ -1,0 +1,24 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "county": { "type": "string" },
+    "state": { "type": "string" },
+    "scrape_date": { "type": "string", "format": "date-time" },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["sale_date", "tax_deed_number", "certificate_number", "amount_available", "previous_owner", "property_id"],
+        "properties": {
+          "sale_date": { "type": "string" },
+          "tax_deed_number": { "type": "string" },
+          "certificate_number": { "type": "string" },
+          "amount_available": { "type": ["string", "number"] },
+          "previous_owner": { "type": "string" },
+          "property_id": { "type": "string" }
+        }
+      }
+    }
+  }
+}

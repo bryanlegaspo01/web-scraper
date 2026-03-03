@@ -1,0 +1,17 @@
+site:
+  name: Yuma County
+  state: arizona
+  county: yuma
+  url: https://www.yumacountyaz.gov/government/treasurer/excess-proceeds
+  enabled: true
+
+scraping:
+  headless: true
+  wait_timeout: 20
+  page_load_timeout: 30
+  retry_attempts: 5
+  retry_delay: 2
+output:
+  data_dir: ../../../../data/arizona/yuma
+  log_dir: ../../../../logs/arizona/yuma
+  save_raw: false

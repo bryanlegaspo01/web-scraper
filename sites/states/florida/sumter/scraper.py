@@ -181,7 +181,7 @@ class SumterScraper:
                         )
                         page.click("a.btn.btn-primary.button-1")
                         page.wait_for_timeout(500)
-                    except TimeoutError:
+                    except Exception:
                         pass
 
                     # Step 3: Enter parcel
@@ -262,7 +262,7 @@ class SumterScraper:
         try:
             dt = datetime.strptime(sale_date_pdf, "%m/%d/%Y")
             normalized = f"{dt.month}/{dt.day}/{dt.year}"
-        except (ValueError, TimeoutError):
+        except (TypeError, ValueError):
             normalized = None
 
         rows = page.query_selector_all("#ctlBodyPane_ctl07_ctl01_grdSales tbody tr")
