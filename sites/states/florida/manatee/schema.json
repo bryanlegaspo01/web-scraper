@@ -1,22 +1,26 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "type": "object",
+  "required": ["county", "state", "source", "items"],
   "properties": {
-    "county": {
-      "type": "string",
-      "const": "manatee"
-    },
-    "state": {
-      "type": "string",
-      "const": "florida"
-    },
-    "source": {
-      "type": "string"
-    },
+    "county": { "type": "string", "const": "manatee" },
+    "state": { "type": "string", "const": "florida" },
+    "source": { "type": "string" },
     "items": {
       "type": "array",
       "items": {
         "type": "object",
+        "required": [
+          "case_number",
+          "sale_date",
+          "property_owner",
+          "surplus_funds",
+          "parcel_id",
+          "enrichment_status",
+          "situs_address",
+          "sale_price",
+          "pao_status"
+        ],
         "properties": {
           "case_number": {
             "type": "string",
@@ -24,47 +28,49 @@
           },
           "sale_date": {
             "type": "string",
-            "description": "Date of property sale"
+            "description": "Date of the tax deed sale"
           },
           "property_owner": {
             "type": "string",
-            "description": "Name(s) of the property owner(s)"
+            "description": "Name(s) of property owner(s)"
           },
           "surplus_funds": {
             "type": "string",
-            "description": "Amount of unclaimed surplus funds"
+            "description": "Unclaimed surplus funds amount"
           },
-          "one_year_from_sale_date": {
+          "parcel_id": {
             "type": "string",
-            "description": "Date one year after the sale date"
+            "description": "Parcel ID from RealTDM search results"
+          },
+          "enrichment_status": {
+            "type": "string",
+            "enum": ["ok", "failed", "skipped"],
+            "description": "Outcome of the RealTDM enrichment"
+          },
+          "situs_address": {
+            "type": "string",
+            "description": "Situs address from Manatee PAO (empty on failure/skip)"
+          },
+          "sale_price": {
+            "type": "string",
+            "description": "Sale price from Manatee PAO (empty on failure/skip)"
+          },
+          "pao_status": {
+            "type": "string",
+            "enum": ["ok", "failed", "skipped"],
+            "description": "Outcome of the PAO enrichment"
           }
-        },
-        "required": [
-          "case_number",
-          "sale_date",
-          "property_owner",
-          "surplus_funds",
-          "one_year_from_sale_date"
-        ]
+        }
       }
     },
     "metadata": {
       "type": "object",
       "properties": {
-        "source": {
-          "type": "string"
-        },
-        "county": {
-          "type": "string"
-        },
-        "state": {
-          "type": "string"
-        },
-        "total_records": {
-          "type": "integer"
-        }
+        "source": { "type": "string" },
+        "county": { "type": "string" },
+        "state": { "type": "string" },
+        "total_records": { "type": "integer" }
       }
     }
-  },
-  "required": ["county", "state", "source", "items"]
+  }
 }
