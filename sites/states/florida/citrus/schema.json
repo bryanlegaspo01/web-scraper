@@ -1,0 +1,49 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": ["county", "state", "items"],
+  "properties": {
+    "county": { "type": "string", "const": "citrus" },
+    "state": { "type": "string", "const": "florida" },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "county",
+          "state",
+          "source",
+          "case_number",
+          "parcel_id",
+          "legal_description",
+          "applicant_names",
+          "property_owners",
+          "property_address",
+          "surplus",
+          "sale_price"
+        ],
+        "properties": {
+          "county": { "type": "string" },
+          "state": { "type": "string" },
+          "source": { "type": "string" },
+          "case_number": { "type": "string" },
+          "parcel_id": { "type": "string" },
+          "legal_description": { "type": "string" },
+          "applicant_names": { "type": "string" },
+          "property_owners": { "type": "string" },
+          "property_address": { "type": "string" },
+          "surplus": { "type": "string" },
+          "sale_price": { "type": "string" }
+        }
+      }
+    },
+    "metadata": {
+      "type": "object",
+      "properties": {
+        "total_records": { "type": "integer" },
+        "source": { "type": "string" },
+        "scrape_date": { "type": "string" }
+      }
+    }
+  }
+}

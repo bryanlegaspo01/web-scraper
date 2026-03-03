@@ -3,6 +3,7 @@ from core.base.parser import BaseParser
 from datetime import datetime, timezone
 import logging
 
+
 class CalhounParser(BaseParser):
     def parse(self, html):
         soup = BeautifulSoup(html, "html.parser")
@@ -12,7 +13,7 @@ class CalhounParser(BaseParser):
         logging.info(f"Found {len(cards)} records")
 
         scraped_at = datetime.now(timezone.utc).isoformat()
-        
+
         for card in soup.select(".grid.border"):
             record = {
                 "file_number": "",
@@ -23,7 +24,7 @@ class CalhounParser(BaseParser):
                 "balance": "",
                 "unclaimed_date": "",
                 "appraiser_url": "",
-                "scraped_at": scraped_at
+                "scraped_at": scraped_at,
             }
 
             for field in card.select("div[tabindex='0']"):
@@ -33,22 +34,22 @@ class CalhounParser(BaseParser):
                 if not label or not value:
                     continue
 
-                l = label.text.lower()
+                label_text = label.text.lower()
                 v = value.text.strip()
 
-                if "file" in l:
+                if "file" in label_text:
                     record["file_number"] = v
-                elif "cert" in l:
+                elif "cert" in label_text:
                     record["certificate_number"] = v
-                elif "parcel" in l:
+                elif "parcel" in label_text:
                     record["parcel_id"] = v
-                elif "owner" in l:
+                elif "owner" in label_text:
                     record["owner"] = v
-                elif "sale" in l:
+                elif "sale" in label_text:
                     record["sale_date"] = v
-                elif "balance" in l:
+                elif "balance" in label_text:
                     record["balance"] = v
-                elif "unclaimed" in l:
+                elif "unclaimed" in label_text:
                     record["unclaimed_date"] = v
 
             link = card.find("a")

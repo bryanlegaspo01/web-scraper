@@ -1,7 +1,9 @@
 """Main CLI entry point"""
+
 import sys
 import importlib
 from pathlib import Path
+
 
 def run_site(site_path):
     """Run a specific site scraper
@@ -19,6 +21,7 @@ def run_site(site_path):
         print(f"Details: {e}")
         sys.exit(1)
 
+
 def list_sites():
     """List all available sites"""
     # Fix: Path is now projects_root/sites/
@@ -32,9 +35,10 @@ def list_sites():
         # Ignore the core folder and hidden files
         if state.is_dir() and not state.name.startswith('__') and state.name != "core":
             for county in sorted(state.iterdir()):
-                if county.is_dir() and not county.name.startswith('__'):
+                if county.is_dir() and not county.name.startswith("__"):
                     print(f"  {state.name}/{county.name}")
- 
+
+
 def main():
     """CLI entry point"""
     if len(sys.argv) < 2:
@@ -44,9 +48,9 @@ def main():
 
     command = sys.argv[1]
 
-    if command == 'run' and len(sys.argv) == 3:
+    if command == "run" and len(sys.argv) == 3:
         run_site(sys.argv[2])
-    elif command == 'list':
+    elif command == "list":
         list_sites()
     else:
         print(f"Unknown command: {command}")

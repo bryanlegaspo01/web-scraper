@@ -1,4 +1,5 @@
 """Base scraper class"""
+
 from abc import ABC, abstractmethod
 from pathlib import Path
 
@@ -11,7 +12,7 @@ class BaseScraper(ABC):
     def __init__(self, config, driver):
         self.config = config
         self.driver = driver
-        
+
     @abstractmethod
     def scrape(self):
         """Implement scraping logic"""

@@ -1,0 +1,24 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "county": {"type": "string"},
+    "state": {"type": "string"},
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "tax_deed_number": {"type": "string"},
+          "parcel_id": {"type": "string"},
+          "homestead": {"type": "string"},
+          "sale_date": {"type": "string"},
+          "opening_bid": {"type": "string"},
+          "winning_bid": {"type": "string"},
+          "surplus_funds": {"type": "string"},
+          "notes": {"type": "string"}
+        }
+      }
+    }
+  }
+}

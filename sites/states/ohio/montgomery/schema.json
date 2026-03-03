@@ -1,102 +1,45 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "MontgomeryCountyExcessFunds",
+  "description": "Excess funds / surplus records for Montgomery County, Ohio",
   "type": "object",
   "properties": {
-    "county": {
+    "case_number": {
       "type": "string",
-      "const": "montgomery"
+      "description": "Court case number (e.g. 2010 CV 00106)"
     },
-    "state": {
+    "defendant_name": {
+      "type": ["string", "null"],
+      "description": "Name of the defendant / former property owner"
+    },
+    "address": {
+      "type": ["string", "null"],
+      "description": "Property address from the court service tab"
+    },
+    "mailing_address": {
+      "type": ["string", "null"],
+      "description": "Mailing address extracted from the parcel detail page"
+    },
+    "surplus_fund_amount": {
+      "type": ["string", "null"],
+      "description": "Dollar amount of excess / surplus funds from the PDF"
+    },
+    "latest_sale_date": {
+      "type": ["string", "null"],
+      "description": "Date of the most recent property sale (e.g. 14-MAY-19)"
+    },
+    "latest_sale_price": {
+      "type": ["string", "null"],
+      "description": "Sale price of the most recent property sale (e.g. $43,000)"
+    },
+    "parcel_number": {
+      "type": ["string", "null"],
+      "description": "County parcel / property ID number"
+    },
+    "scraped_at": {
       "type": "string",
-      "const": "alabama"
-    },
-    "source": {
-      "type": "string"
-    },
-    "items": {
-      "type": "array",
-      "maxItems": 50,
-      "items": {
-        "type": "object",
-        "properties": {
-          "Receipt#": {
-            "type": "string",
-            "description": "Receipt number"
-          },
-          "Parcel ID": {
-            "type": "string",
-            "description": "Property parcel identification number"
-          },
-          "Owner Name": {
-            "type": "string",
-            "description": "Name of property owner"
-          },
-          "Property Address1": {
-            "type": "string",
-            "description": "Property street address"
-          },
-          "Property City": {
-            "type": "string",
-            "description": "Property city"
-          },
-          "Property Zip": {
-            "type": "string",
-            "description": "Property ZIP code"
-          },
-          "Tax & Cost": {
-            "type": "string",
-            "description": "Tax and cost amount"
-          },
-          "Adv": {
-            "type": "string",
-            "description": "Advertisement cost"
-          },
-          "EscTax & Int": {
-            "type": "string",
-            "description": "Escrow tax and interest"
-          },
-          "Grand Total": {
-            "type": "string",
-            "description": "Grand total amount"
-          },
-          "Market Value": {
-            "type": "string",
-            "description": "Property market value"
-          },
-          "15%": {
-            "type": "string",
-            "description": "15 percent value"
-          },
-          "Overbid Ern": {
-            "type": "string",
-            "description": "Overbid earnest money"
-          },
-          "Legal Description": {
-            "type": "string",
-            "description": "Legal property description"
-          }
-        },
-        "required": ["Receipt#", "Parcel ID", "Owner Name"]
-      }
-    },
-    "metadata": {
-      "type": "object",
-      "properties": {
-        "source": {
-          "type": "string"
-        },
-        "county": {
-          "type": "string"
-        },
-        "state": {
-          "type": "string"
-        },
-        "total_records": {
-          "type": "integer",
-          "maximum": 50
-        }
-      }
+      "description": "ISO 8601 timestamp of when this record was scraped"
     }
   },
-  "required": ["county", "state", "source", "items"]
+  "required": ["case_number", "scraped_at"]
 }

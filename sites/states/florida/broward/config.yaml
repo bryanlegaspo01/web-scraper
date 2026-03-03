@@ -1,0 +1,10 @@
+headless: false
+site:
+  name: Broward County
+  state: florida
+  county: broward
+  url: https://broward.deedauction.net/reports/total_sales
+  enabled: true
+
+output:
+  data_dir: data/florida/broward

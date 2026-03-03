@@ -1,240 +1,244 @@
+import requests
 from pathlib import Path
 import pdfplumber
-from selenium import webdriver
-from selenium.webdriver.chrome.options import Options
-from webdriver_manager.chrome import ChromeDriverManager
-from selenium.webdriver.chrome.service import Service
-from selenium.webdriver.common.by import By
-from selenium.webdriver.support.ui import WebDriverWait
-from selenium.webdriver.support import expected_conditions as EC
-import csv
-import pandas as pd
-from datetime import datetime, timezone
-from selenium.common.exceptions import TimeoutException, NoSuchElementException, WebDriverException
-from .selectors import Selectors
-from core.base.scraper import BaseScraper  
+import bs4
+from playwright.sync_api import sync_playwright
+import time
+from .parser import MarionParser
+from .serializer import MarionSerializer
 
-from .parser import MarionPDFParser  # OOP parser
 
-class Scraper(BaseScraper):
-    """Scraper for Marion County Surplus PDF + Parcel Info"""
-
-    def __init__(self, config: dict) -> None:
-        super().__init__(config)
-        """Initialize the Marion County scraper.
-        
-        Args:
-            config (dict): Configuration dictionary containing URLs, paths,
-                WebDriver settings, and runtime options.
-        """
+class MarionScraper:
+    def __init__(self, config):
         self.config = config
-        self.data_dir = Path(config.get("data_dir", "data/raw"))
-        self.pdf_file = self.data_dir / "marion_tax_deed_surplus.pdf"
-        if "pdf_url" not in config:
-            raise ValueError("Missing required config key: 'pdf_url'")
-        self.pdf_url = config["pdf_url"]
-        self.enriched_dir = Path(config.get("enriched_dir", "data/enriched"))
+        self.parser = MarionParser()
+        self.serializer = MarionSerializer()
 
-        # Create directories if they don't exist
-        self.data_dir.mkdir(parents=True, exist_ok=True)
-        self.enriched_dir.mkdir(parents=True, exist_ok=True)
+    # =====================================================
+    # MAIN RUN
+    # =====================================================
 
-    # ----------------------
-    # Utilities
-    # ----------------------
-    def download_file(self, url: str, path: Path):
-        """
-        Download a file from a URL if it does not already exist.
+    def run(self):
 
-        Args:
-            url (str): Source URL of the file.
-            path (Path): Local path where the file will be saved.
-        """
-        import requests
-        if not path.exists():
-            print(f"Downloading PDF to: {path.resolve()}")
-            resp = requests.get(url, timeout=30)
-            resp.raise_for_status()
-            path.write_bytes(resp.content)
-            print("Download complete.")
-        else:
-            print(f"PDF already exists at: {path.resolve()}")
+        print("Starting Marion scraper...")
 
-    @staticmethod
-    def utc_now_iso() -> str:
-        """
-        Get the current UTC time in ISO 8601 format.
+        pdf_url = self.get_latest_pdf_url()
+        print("PDF URL:", pdf_url)
 
-        Returns:
-            str: Current UTC timestamp.
-        """
-        return datetime.now(timezone.utc).isoformat()
+        pdf_records = self.extract_pdf_data(pdf_url)
+        print(f"Found {len(pdf_records)} parcels in PDF")
 
-    @staticmethod
-    def valid_parcel_number(parcel: str) -> bool:
-        """Allow parcel numbers with digits and dashes, minimum 8 digits."""
-        if not parcel:
+        all_records = []
+
+        json_file = Path(self.config["output"]["dataset_json"])
+        csv_file = Path(self.config["output"]["dataset_csv"])
+
+        # ⭐ OPEN PLAYWRIGHT ONLY ONCE (FAST)
+        with sync_playwright() as p:
+            browser = p.chromium.launch(headless=True)
+            page = browser.new_page()
+
+            page.goto(
+                "https://nvweb.marioncountyclerk.org/browserviewtd/", timeout=60000
+            )
+
+            print("Property site opened")
+
+            for idx, record in enumerate(pdf_records, start=1):
+                parcel_number = record["parcel_number"]
+
+                try:
+                    property_info = self.get_property_details(page, parcel_number)
+                except Exception as e:
+                    print(f"[Warning] Failed property fetch {parcel_number}: {e}")
+                    property_info = {}
+
+                merged_record = {**record, **property_info}
+                all_records.append(merged_record)
+
+                # Save progress every parcel
+                self.serializer.save_json(all_records, json_file)
+                self.serializer.save_csv(all_records, csv_file)
+
+                print(f"{idx}/{len(pdf_records)} processed → {parcel_number}")
+                time.sleep(1)
+
+            browser.close()
+
+        print("Scraping complete.")
+
+    # =====================================================
+    # HELPERS
+    # =====================================================
+
+    def clean_money(self, value):
+        if not value:
+            return None
+        return value.replace("$", "").replace(",", "").strip()
+
+    def looks_like_money(self, value):
+        if not value:
             return False
-        clean = parcel.replace("-", "").replace(" ", "")
-        return clean.isdigit() and len(clean) >= 8
+        v = self.clean_money(value)
+        return v.replace(".", "").isdigit()
 
-    # ----------------------
-    # PDF Scraping
-    # ----------------------
-    def scrape_pdf(self) -> list[dict]:
-        """Download and parse the Marion County Tax Deeds Surplus PDF."""
-        self.download_file(self.pdf_url, self.pdf_file) 
+    def looks_like_parcel(self, value):
+        if not value:
+            return False
+        return value.replace("-", "").isdigit()
+
+    # =====================================================
+    # PDF SECTION
+    # =====================================================
+
+    def get_latest_pdf_url(self):
+
+        url = self.config["urls"]["listing"]["surplus_pdf_page"]
+
+        res = requests.get(url, timeout=self.config["timeouts"]["request_seconds"])
+        res.raise_for_status()
+
+        soup = bs4.BeautifulSoup(res.text, "html.parser")
+
+        link = soup.select_one("a[href*='Tax-Deeds-Surplus']")
+        if not link:
+            raise Exception("PDF link not found")
+
+        return link["href"]
+
+    # -----------------------------
+
+    def extract_pdf_data(self, pdf_url):
+
+        print("Downloading PDF...")
+
+        pdf_path = Path(self.config["output"]["dataset_pdf"])
+
+        resp = requests.get(pdf_url, timeout=60)
+        resp.raise_for_status()
+        pdf_path.write_bytes(resp.content)
+
+        print("Parsing PDF...")
+
         records = []
-        parser = MarionPDFParser()
 
-        with pdfplumber.open(self.pdf_file) as pdf:
-            for page_num, page in enumerate(pdf.pages, start=1):
-                text = page.extract_text()
-                if not text:
-                    print(f"Page {page_num} has no text, skipping.")
-                    continue
-                page_records = parser.parse(text)
-                for rec in page_records:
-                    rec.update({
-                        "County": "Marion",
-                        "State": "FL",
-                        "Source PDF": self.pdf_url,
-                        "scraped_at": self.utc_now_iso()
-                    })
-                    records.append(rec)
+        with pdfplumber.open(pdf_path) as pdf:
+            for page in pdf.pages:
+                table = page.extract_table()
 
-        print(f"Total records parsed from PDF: {len(records)}")
+                if table:
+                    for row in table:
+                        if not row:
+                            continue
+
+                        parcel = None
+                        balance = None
+
+                        for cell in row:
+                            if self.looks_like_parcel(cell):
+                                parcel = cell
+                            if self.looks_like_money(cell):
+                                balance = self.clean_money(cell)
+
+                        if parcel:
+                            records.append(
+                                {
+                                    "sale_number": row[0] if len(row) > 0 else None,
+                                    "sale_date": row[1] if len(row) > 1 else None,
+                                    "tax_number": row[2] if len(row) > 2 else None,
+                                    "parcel_number": parcel,
+                                    "current_balance": balance,
+                                }
+                            )
+
+                else:
+                    text = page.extract_text()
+                    if not text:
+                        continue
+
+                    for line in text.splitlines():
+                        cols = line.split()
+
+                        parcel = None
+                        balance = None
+
+                        for col in cols:
+                            if self.looks_like_parcel(col):
+                                parcel = col
+                            if self.looks_like_money(col):
+                                balance = self.clean_money(col)
+
+                        if parcel:
+                            records.append(
+                                {
+                                    "sale_number": cols[0] if len(cols) > 0 else None,
+                                    "sale_date": cols[1] if len(cols) > 1 else None,
+                                    "tax_number": cols[2] if len(cols) > 2 else None,
+                                    "parcel_number": parcel,
+                                    "current_balance": balance,
+                                }
+                            )
+
         return records
 
-    # ----------------------
-    # Parcel Scraping
-    # ----------------------
-    def scrape_parcel(self, driver, parcel_number: str) -> dict:
-        """Scrape parcel info from Marion County Property Search safely."""
-        if not self.valid_parcel_number(parcel_number):
-            print(f"Skipping invalid parcel number: {parcel_number}")
-            return {}
-    
-        try:
-            url = f"https://www.pa.marion.fl.us/PropertySearch.aspx?SearchBy=ParcelR&Parms={parcel_number}"
-            driver.get(url)
-            wait = WebDriverWait(driver, self.config.get("timeout", 10))
-            table = wait.until(EC.presence_of_element_located((By.CLASS_NAME, Selectors.TABLE)))
-            rows = table.find_elements(By.TAG_NAME, Selectors.ROW)
+    # =====================================================
+    # PROPERTY LOOKUP
+    # =====================================================
+    def get_property_details(self, page, parcel_number):
+        """Fetch property details for a given parcel number from Marion County Clerk site."""
 
-            if len(rows) < 2:  # no data row
-                print(f"No data row found for parcel {parcel_number}, skipping.")
-                self.log_failed_parcel(parcel_number)
-                return {}
+        data = {
+            "sales_amount": None,
+            "amount_owed": None,
+            "status": None,
+            "sale_date": None,
+        }
 
-            cells = rows[1].find_elements(By.TAG_NAME, Selectors.DATA_CELL)
-            if len(cells) < 5:
-                print(f"Unexpected table structure for parcel {parcel_number}, skipping.")
-                self.log_failed_parcel(parcel_number)
-                return {}
+        print(f"Processing parcel → {parcel_number}")
 
-            owner_name = cells[4].text.strip()
-            return {"Parcel Number": parcel_number, "Owner Name": owner_name}
+        def get_col_text(row, colid):
+            try:
+                text = row.locator(f"div[colid='{colid}']").text_content()
+                return text.strip() if text else None
+            except Exception:
+                return None
 
-        except (TimeoutException, NoSuchElementException, WebDriverException) as e:
-            print(f"Error scraping parcel {parcel_number}: {e}")
-            self.log_failed_parcel(parcel_number)
-            return {}
+        page.locator("a.ng-binding", has_text="Parcel Number").first.click()
+        page.wait_for_timeout(1000)
 
-    def log_failed_parcel(self, parcel_number: str):
-        """Append failed parcel numbers to a CSV for retry."""
-        failed_file = self.enriched_dir / "failed_parcels.csv"
-        failed_file.parent.mkdir(parents=True, exist_ok=True)
-        write_header = not failed_file.exists()
-        with open(failed_file, "a", newline="", encoding="utf-8") as f:
-            writer = csv.writer(f)
-            if write_header:
-                writer.writerow(["Parcel Number"])
-            writer.writerow([parcel_number])
+        input_selector = "#txtParcelValueAlpha"
+        page.wait_for_selector(input_selector)
+        page.locator(input_selector).fill(parcel_number)
 
-    # ----------------------
-    # CSV Saving
-    # ----------------------
-    def save_csv(self, records: list[dict], path: Path):
-        """Save records to CSV file."""
-        if not records:
-            print("No records to save.")
-            return
-        path.parent.mkdir(parents=True, exist_ok=True)
-        with open(path, "w", newline="", encoding="utf-8") as f:
-            writer = csv.DictWriter(f, fieldnames=records[0].keys())
-            writer.writeheader()
-            writer.writerows(records)
-        print(f"CSV saved to: {path.resolve()}")
+        search_button_selector = (
+            "body > div:nth-child(1) > div.ng-isolate-scope > div > div.tab-pane.ng-scope.active "
+            "> div > div.ng-isolate-scope > div > div.tab-pane.ng-scope.active > form > div > div > button:nth-child(2)"
+        )
+        page.wait_for_selector(search_button_selector, timeout=20000)
+        search_button = page.locator(search_button_selector)
+        search_button.scroll_into_view_if_needed()
+        search_button.click(force=True)
 
-    # ----------------------
-    # Full Scrape
-    # ----------------------
-    def scrape(self) -> list[dict]:
-        # Step 1: parse PDF
-        records = self.scrape_pdf()
-        if not records:
-            print("No records found in PDF.")
-            return []
+        page.wait_for_selector("div[colid='deed_status']", timeout=20000)
+        page.wait_for_timeout(2000)
 
-        enriched_file = self.enriched_dir / "marion_property_search.csv"
-
-        # Step 2: load existing progress
-        enriched_records = []
-        done_parcels = set()
-        if enriched_file.exists():
-            df = pd.read_csv(enriched_file)
-            done_parcels = set(df["Parcel Number"].astype(str))
-            enriched_records = df.to_dict("records")
-            print(f"Resuming {len(done_parcels)} parcels already scraped.")
+        rows = page.locator("div.ag-row")
+        for i in range(rows.count()):
+            row = rows.nth(i)
+            status = get_col_text(row, "deed_status")
+            if status == "SOLD":
+                data["status"] = status
+                data["amount_owed"] = get_col_text(row, "trans_amt")
+                data["sales_amount"] = get_col_text(row, "bid_amt")
+                data["sale_date"] = get_col_text(row, "sale_date")
+                break
 
         try:
-            df = pd.read_csv(enriched_file)
-            if "Parcel Number" in df.columns:
-                done_parcels = set(df["Parcel Number"].astype(str))
-                enriched_records = df.to_dict("records")
-                print(f"Resuming {len(done_parcels)} parcels already scraped.")
-            else:
-                print(f"Warning: CSV missing 'Parcel Number' column, starting fresh.")
+            search_tab_selector = "body > div:nth-child(1) > div.ng-isolate-scope > ul > li:nth-child(1) > a"
+            page.wait_for_selector(search_tab_selector, timeout=10000)
+            page.locator(search_tab_selector).click()
+            page.wait_for_timeout(1500)
         except Exception as e:
-            print(f"Warning: Could not load progress file: {e}, starting fresh.")
+            print("Warning: Failed to return to search tab:", e)
 
-        # Step 3: open Chrome once
-        options = Options()
-        if self.config.get("headless", True):
-            options.add_argument("--headless")
-        options.add_argument("--disable-gpu")
-        options.add_argument(f"--window-size={self.config.get('window_size','1920,1080')}")
-        service = Service(ChromeDriverManager().install())
-        driver = webdriver.Chrome(service=service, options=options)
-
-        total = len(records)
-        SAVE_INTERVAL = 10
-        try:
-            for idx, rec in enumerate(records, start=1):
-                parcel_number = str(rec.get("Parcel Number")).strip()
-
-                # Skip if already scraped
-                if not parcel_number or parcel_number in done_parcels:
-                    continue
-
-                print(f"[{idx}/{total}] Scraping parcel {parcel_number}...")
-                result = self.scrape_parcel(driver, parcel_number)
-
-                if result:
-                    merged = {**rec, **result}
-                    enriched_records.append(merged)
-                    done_parcels.add(parcel_number)
-
-                    # Save progress periodically
-                    if len(enriched_records) % SAVE_INTERVAL == 0:
-                        self.save_csv(enriched_records, enriched_file)
-
-        finally:
-            # Always save remaining progress before exiting
-            if enriched_records:
-                self.save_csv(enriched_records, enriched_file)
-            driver.quit()
-
-        print(f"Finished scraping. Total saved: {len(enriched_records)}")
-        return enriched_records
+        return data
