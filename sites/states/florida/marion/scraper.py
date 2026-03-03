@@ -6,7 +6,6 @@ from playwright.sync_api import sync_playwright
 import time
 from .parser import MarionParser
 from .serializer import MarionSerializer
-import re
 
 
 class MarionScraper:
@@ -209,8 +208,9 @@ class MarionScraper:
 
         def get_col_text(row, colid):
             try:
-                return row.locator(f"div[colid='{colid}']").text_content().strip()
-            except:
+                text = row.locator(f"div[colid='{colid}']").text_content()
+                return text.strip() if text else None
+            except Exception:
                 return None
 
         page.locator("a.ng-binding", has_text="Parcel Number").first.click()
