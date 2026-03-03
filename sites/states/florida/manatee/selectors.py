@@ -1,15 +1,14 @@
 class Selectors:
-
     # =========================================================================
     # Phase 1 — Manatee County static site (requests + BeautifulSoup)
     # =========================================================================
 
-    TABLE              = "table"
-    ROWS               = "table tbody tr"
-    CASE_NUMBER        = "td:nth-child(1)"
-    SALE_DATE          = "td:nth-child(2)"
-    PROPERTY_OWNER     = "td:nth-child(3)"
-    SURPLUS_FUNDS      = "td:nth-child(5)"
+    TABLE = "table"
+    ROWS = "table tbody tr"
+    CASE_NUMBER = "td:nth-child(1)"
+    SALE_DATE = "td:nth-child(2)"
+    PROPERTY_OWNER = "td:nth-child(3)"
+    SURPLUS_FUNDS = "td:nth-child(5)"
     ONE_YEAR_FROM_SALE = "td:nth-child(7)"
 
     # =========================================================================
@@ -38,9 +37,9 @@ class Selectors:
     # =========================================================================
     # Phase 3 — Manatee PAO parcel page (direct HTML scrape)
     # =========================================================================
-   
+
     PAO_SITUS_ADDRESS_LABEL = "div.col-sm-2"
 
-    PAO_SALES_TABLE   = "table#tableSales"
+    PAO_SALES_TABLE = "table#tableSales"
 
     PAO_SALES_TABLE_BODY = "table#tableSales"

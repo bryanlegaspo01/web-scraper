@@ -1,7 +1,8 @@
 import re
 
+
 class MarionParser:
-    PARCEL_PATTERN = re.compile(r'\b\d{4}-\d{3}-\d{3}\b')
+    PARCEL_PATTERN = re.compile(r"\b\d{4}-\d{3}-\d{3}\b")
 
     @classmethod
     def extract_parcel(cls, text):
@@ -17,13 +18,15 @@ class MarionParser:
             return None
         return " ".join(value.split()).strip()
 
-    def build_record(self,
-                     sale_number=None,
-                     sale_date=None,
-                     tax_number=None,
-                     parcel_number=None,
-                     current_balance=None,
-                     owner_name=None):
+    def build_record(
+        self,
+        sale_number=None,
+        sale_date=None,
+        tax_number=None,
+        parcel_number=None,
+        current_balance=None,
+        owner_name=None,
+    ):
         """Return standardized record dictionary"""
         return {
             "sale_number": self.clean_text(sale_number),

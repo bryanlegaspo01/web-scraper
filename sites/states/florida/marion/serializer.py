@@ -2,6 +2,7 @@ import json
 import csv
 from pathlib import Path
 
+
 class MarionSerializer:
     def save_json(self, data, path: Path):
         path.parent.mkdir(parents=True, exist_ok=True)
@@ -16,7 +17,7 @@ class MarionSerializer:
         csv_path = Path(csv_path)
         csv_path.parent.mkdir(parents=True, exist_ok=True)
 
-         # Collect all unique keys across records
+        # Collect all unique keys across records
         fieldnames = []
         for rec in records:
             for key in rec.keys():

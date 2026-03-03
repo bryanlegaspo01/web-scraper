@@ -23,23 +23,31 @@ class ManateeParser:
             if not case_number_text:
                 continue
 
-            sale_date_cell      = row.select_one(Selectors.SALE_DATE)
+            sale_date_cell = row.select_one(Selectors.SALE_DATE)
             property_owner_cell = row.select_one(Selectors.PROPERTY_OWNER)
-            surplus_funds_cell  = row.select_one(Selectors.SURPLUS_FUNDS)
+            surplus_funds_cell = row.select_one(Selectors.SURPLUS_FUNDS)
 
-            items.append({
-                "case_number":    case_number_text,
-                "sale_date":      sale_date_cell.get_text(strip=True)      if sale_date_cell      else "",
-                "property_owner": property_owner_cell.get_text(strip=True) if property_owner_cell else "",
-                "surplus_funds":  surplus_funds_cell.get_text(strip=True)  if surplus_funds_cell  else "",
-            })
+            items.append(
+                {
+                    "case_number": case_number_text,
+                    "sale_date": sale_date_cell.get_text(strip=True)
+                    if sale_date_cell
+                    else "",
+                    "property_owner": property_owner_cell.get_text(strip=True)
+                    if property_owner_cell
+                    else "",
+                    "surplus_funds": surplus_funds_cell.get_text(strip=True)
+                    if surplus_funds_cell
+                    else "",
+                }
+            )
 
         return {
             "items": items,
             "metadata": {
-                "source":        "Manatee County Clerk",
-                "county":        "manatee",
-                "state":         "florida",
+                "source": "Manatee County Clerk",
+                "county": "manatee",
+                "state": "florida",
                 "total_records": len(items),
             },
         }

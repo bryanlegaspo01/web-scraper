@@ -23,7 +23,7 @@ def main():
     except Exception as e:
         print(f"Scraper failed: {e}")
         return 1
-    
+
     return 0
 
 

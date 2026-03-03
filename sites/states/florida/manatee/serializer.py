@@ -22,9 +22,9 @@ class ManateeSerializer:
             for item in data.get("items", [])
         ]
         return {
-            "county":   "manatee",
-            "state":    "florida",
-            "source":   "Manatee County Clerk",
-            "items":    items,
+            "county": "manatee",
+            "state": "florida",
+            "source": "Manatee County Clerk",
+            "items": items,
             "metadata": data.get("metadata", {}),
         }

@@ -17,7 +17,7 @@ def run_scraper(
     config: dict[str, Any],
     *,
     save_json: bool = False,
-    json_file: str = "columbia_data.json"
+    json_file: str = "columbia_data.json",
 ) -> list[dict[str, Any]]:
     """
     Fetch webpage, parse table, return list of records.
@@ -47,9 +47,7 @@ def run_scraper(
         soup = BeautifulSoup(response.text, "lxml")
 
     except FeatureNotFound:
-        logger.warning(
-            "lxml parser not available, falling back to html.parser"
-        )
+        logger.warning("lxml parser not available, falling back to html.parser")
         soup = BeautifulSoup(response.text, "html.parser")
 
     records = ColumbiaParser.parse_table(soup, source_url=url)
@@ -73,10 +71,7 @@ PROPERTY_URL = "https://search.ccpafl.com"
 
 
 async def scrape_property(
-    page,
-    parcel_id: str,
-    owner_name: str,
-    unclaimed_amount: float
+    page, parcel_id: str, owner_name: str, unclaimed_amount: float
 ):
     """
     Scrape Columbia County property details for a given parcel
@@ -94,7 +89,7 @@ async def scrape_property(
     try:
         await page.fill(
             "#tab-search-quick > div.unified-searches > div:nth-child(1) > form > input.dropdown",
-            parcel_id
+            parcel_id,
         )
         await page.wait_for_timeout(500)
         await page.click(
@@ -109,7 +104,7 @@ async def scrape_property(
     try:
         await page.wait_for_selector(
             "#tab-search-quick > div.wide > table > tbody > tr > td:nth-child(1) > a",
-            timeout=30000
+            timeout=30000,
         )
         await page.click(
             "#tab-search-quick > div.wide > table > tbody > tr > td:nth-child(1) > a"
@@ -123,8 +118,7 @@ async def scrape_property(
     # Wait for property table
     try:
         await page.wait_for_selector(
-            "#content > main > section.sale > div > table.grid2",
-            timeout=30000
+            "#content > main > section.sale > div > table.grid2", timeout=30000
         )
         rows = await page.query_selector_all(
             "#content > main > section.sale > div > table.grid2 tbody tr"
@@ -135,7 +129,7 @@ async def scrape_property(
 
     # Clean owner name for matching
     owner_only = owner_name.split(",")[0].strip()
-    owner_clean = re.sub(r'[^A-Z ]', '', owner_only.upper()).strip()
+    owner_clean = re.sub(r"[^A-Z ]", "", owner_only.upper()).strip()
     owner_parts = owner_clean.split()
     if len(owner_parts) >= 2:
         owner_first = owner_parts[0]
@@ -155,27 +149,33 @@ async def scrape_property(
     # Loop through rows
     for row in rows:
         type_text = (
-            await (await row.query_selector("td:nth-child(5)")).text_content()
-        ).strip() if await row.query_selector("td:nth-child(5)") else ""
+            (await (await row.query_selector("td:nth-child(5)")).text_content()).strip()
+            if await row.query_selector("td:nth-child(5)")
+            else ""
+        )
 
         date_text = (
-            await (await row.query_selector("td:nth-child(2)")).text_content()
-        ).strip() if await row.query_selector("td:nth-child(2)") else ""
+            (await (await row.query_selector("td:nth-child(2)")).text_content()).strip()
+            if await row.query_selector("td:nth-child(2)")
+            else ""
+        )
 
         ownership_text = (
-            await (await row.query_selector("td:nth-child(8)")).text_content()
-        ).strip() if await row.query_selector("td:nth-child(8)") else ""
+            (await (await row.query_selector("td:nth-child(8)")).text_content()).strip()
+            if await row.query_selector("td:nth-child(8)")
+            else ""
+        )
 
         if not ownership_text:
             continue
 
         # Only match Grantor
-        grantor_match = re.search(r'Grantor:\s*(.*)', ownership_text, re.I)
+        grantor_match = re.search(r"Grantor:\s*(.*)", ownership_text, re.I)
         if not grantor_match:
             continue
 
         grantor = grantor_match.group(1).strip()
-        grantor_clean = re.sub(r'[^A-Z ]', '', grantor.upper()).strip()
+        grantor_clean = re.sub(r"[^A-Z ]", "", grantor.upper()).strip()
         grantor_parts = grantor_clean.split()
 
         if len(grantor_parts) >= 2:
@@ -190,8 +190,10 @@ async def scrape_property(
         clerk_match = "CLERK" in grantor_clean
 
         sales_text = (
-            await (await row.query_selector("td:nth-child(7)")).text_content()
-        ).strip() if await row.query_selector("td:nth-child(7)") else ""
+            (await (await row.query_selector("td:nth-child(7)")).text_content()).strip()
+            if await row.query_selector("td:nth-child(7)")
+            else ""
+        )
 
         try:
             price = float(sales_text.replace("$", "").replace(",", ""))
@@ -231,7 +233,7 @@ async def scrape_property(
         parcel_id,
         status,
         sales_price,
-        amount_owed
+        amount_owed,
     )
 
     return sales_price, amount_owed, status
