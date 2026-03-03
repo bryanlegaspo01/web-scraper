@@ -2,9 +2,11 @@ from pydantic import BaseModel, HttpUrl, Field
 from typing import Optional
 from datetime import datetime
 
+
 # Request body for /scrape
 class ScrapeRequest(BaseModel):
     webhook_url: Optional[HttpUrl] = None
+
 
 # Response model for GET /jobs/{job_id}
 class JobStatusResponse(BaseModel):

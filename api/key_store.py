@@ -30,13 +30,15 @@ def generate_api_key(name: str, owner: str) -> str:
 
     keys = _load_keys()
 
-    keys.append({
-        "key_hash": key_hash,
-        "name": name,
-        "owner": owner,
-        "created_at": datetime.utcnow().isoformat(),
-        "active": True
-    })
+    keys.append(
+        {
+            "key_hash": key_hash,
+            "name": name,
+            "owner": owner,
+            "created_at": datetime.utcnow().isoformat(),
+            "active": True,
+        }
+    )
 
     _save_keys(keys)
 

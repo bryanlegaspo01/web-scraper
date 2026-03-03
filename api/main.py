@@ -14,20 +14,21 @@ logger = get_logger(__name__, log_file="logs/api.log")
 
 API_HOST = os.getenv("API_HOST", "http://localhost:8000")
 
+
 # Health check
 @app.get("/health")
 async def health():
     return {"status": "ok"}
 
+
 # Create scrape job
 @app.post("/api/v1/scrape/{state}/{county}")
 async def create_scrape_job(
-    state: str,
-    county: str,
-    request: ScrapeRequest,
-    api_key=Depends(require_api_key)
+    state: str, county: str, request: ScrapeRequest, api_key=Depends(require_api_key)
 ):
-    logger.info(f"Received scrape request: {state}/{county}, webhook: {request.webhook_url}")
+    logger.info(
+        f"Received scrape request: {state}/{county}, webhook: {request.webhook_url}"
+    )
 
     try:
         validate_scraper_path(state, county)
@@ -38,7 +39,7 @@ async def create_scrape_job(
     job = job_store.create_job(
         state=state,
         county=county,
-        webhook_url=str(request.webhook_url) if request.webhook_url else None
+        webhook_url=str(request.webhook_url) if request.webhook_url else None,
     )
 
     # Generate webhook URL if none provided
@@ -56,9 +57,10 @@ async def create_scrape_job(
             "job_id": job.id,
             "status": job.status,
             "webhook_url": job.webhook_url,
-            "message": "Job queued"
-        }
+            "message": "Job queued",
+        },
     )
+
 
 # Get job status
 @app.get("/api/v1/jobs/{job_id}", response_model=JobStatusResponse)
@@ -67,6 +69,7 @@ async def get_job_status(job_id: str, api_key=Depends(require_api_key)):
     if not job:
         raise HTTPException(status_code=404, detail="Job not found")
     return job
+
 
 # Internal webhook receiver for testing
 @app.post("/api/v1/webhooks/{job_id}")

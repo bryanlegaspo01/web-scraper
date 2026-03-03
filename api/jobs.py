@@ -6,6 +6,7 @@ from datetime import datetime
 from typing import Optional
 from pydantic import BaseModel, Field
 
+
 class Job(BaseModel):
     id: str = Field(default_factory=lambda: str(uuid4()))
     state: str
@@ -16,6 +17,7 @@ class Job(BaseModel):
     updated_at: datetime = Field(default_factory=datetime.utcnow)
     result: Optional[str] = None
     error: Optional[str] = None
+
 
 class JobStore:
     def __init__(self, db_path: str = "jobs.db"):
@@ -38,12 +40,22 @@ class JobStore:
                 )
             """)
 
-    def create_job(self, state: str, county: str, webhook_url: Optional[str] = None) -> Job:
+    def create_job(
+        self, state: str, county: str, webhook_url: Optional[str] = None
+    ) -> Job:
         job = Job(state=state, county=county, webhook_url=webhook_url)
         with sqlite3.connect(self.db_path) as conn:
             conn.execute(
                 "INSERT INTO jobs (id, state, county, status, webhook_url, created_at, updated_at) VALUES (?, ?, ?, ?, ?, ?, ?)",
-                (job.id, job.state, job.county, job.status, str(job.webhook_url), job.created_at.isoformat(), job.updated_at.isoformat())
+                (
+                    job.id,
+                    job.state,
+                    job.county,
+                    job.status,
+                    str(job.webhook_url),
+                    job.created_at.isoformat(),
+                    job.updated_at.isoformat(),
+                ),
             )
         return job
 
@@ -60,7 +72,7 @@ class JobStore:
         with sqlite3.connect(self.db_path) as conn:
             conn.execute(
                 "UPDATE jobs SET status = ?, updated_at = ? WHERE id = ?",
-                (status, now, job_id)
+                (status, now, job_id),
             )
 
     def update_webhook_url(self, job_id: str, webhook_url: str):
@@ -68,7 +80,7 @@ class JobStore:
         with sqlite3.connect(self.db_path) as conn:
             conn.execute(
                 "UPDATE jobs SET webhook_url = ?, updated_at = ? WHERE id = ?",
-                (webhook_url, now, job_id)
+                (webhook_url, now, job_id),
             )
 
     def complete_job(self, job_id: str, result: str):
@@ -76,7 +88,7 @@ class JobStore:
         with sqlite3.connect(self.db_path) as conn:
             conn.execute(
                 "UPDATE jobs SET status = 'completed', result = ?, updated_at = ? WHERE id = ?",
-                (result, now, job_id)
+                (result, now, job_id),
             )
 
     def fail_job(self, job_id: str, error: str):
@@ -84,8 +96,9 @@ class JobStore:
         with sqlite3.connect(self.db_path) as conn:
             conn.execute(
                 "UPDATE jobs SET status = 'failed', error = ?, updated_at = ? WHERE id = ?",
-                (error, now, job_id)
+                (error, now, job_id),
             )
+
 
 # Global store
 job_store = JobStore()

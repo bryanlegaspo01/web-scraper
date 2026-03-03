@@ -4,6 +4,7 @@ from core.logger import get_logger
 
 logger = get_logger(__name__, log_file="logs/keys.log")
 
+
 def main():
     parser = argparse.ArgumentParser(description="Manage API keys")
     subparsers = parser.add_subparsers(dest="command")

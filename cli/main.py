@@ -33,7 +33,7 @@ def list_sites():
     print("Available sites:")
     for state in sorted(base_path.iterdir()):
         # Ignore the core folder and hidden files
-        if state.is_dir() and not state.name.startswith('__') and state.name != "core":
+        if state.is_dir() and not state.name.startswith("__") and state.name != "core":
             for county in sorted(state.iterdir()):
                 if county.is_dir() and not county.name.startswith("__"):
                     print(f"  {state.name}/{county.name}")
@@ -56,5 +56,6 @@ def main():
         print(f"Unknown command: {command}")
         sys.exit(1)
 
-if __name__ == '__main__':
+
+if __name__ == "__main__":
     main()
