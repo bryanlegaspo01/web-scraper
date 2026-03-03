@@ -10,38 +10,39 @@ from .serializer import CollierSerializer
 
 
 def main():
-    # Load configuration
     base_path = Path(__file__).parent
     with open(base_path / "config.yaml") as f:
         config = yaml.safe_load(f)
 
-    # Initialize logger
     logger = get_logger("florida.collier")
     logger.info("Starting Collier County PDF scraper")
 
     try:
-        # Scrape the PDF
         scraper = CollierScraper(config)
-        pdf_text = scraper.scrape()
-        logger.info("PDF downloaded and text extracted successfully")
 
-        # Parse the PDF text
+        # PDF bytes
+        pdf_bytes = scraper.scrape()
+        logger.info("PDF downloaded successfully (bytes)")
+
         parser = CollierParser()
-        parsed_data = parser.parse(pdf_text)
+        parsed_data = parser.parse(pdf_bytes)
 
-        # Serialize for backend
         serializer = CollierSerializer()
         final_data = serializer.serialize(parsed_data)
+
+        # Multi-site enrichment
+        if config.get("appraiser", {}).get("enabled", False):
+            final_data["items"] = scraper.enrich_items_with_appraiser(
+                final_data.get("items", []), logger=logger
+            )
 
         logger.info(
             f"Scraped {len(final_data.get('items', []))} records from Collier County"
         )
 
-        # Save to file
         output_dir = Path(config["output"]["data_dir"])
         output_dir.mkdir(parents=True, exist_ok=True)
 
-        # Create filename with today's date
         today = datetime.now().strftime("%Y-%m-%d")
         output_file = output_dir / f"{today}.json"
 
@@ -50,14 +51,11 @@ def main():
 
         logger.info(f"Data saved to {output_file}")
 
-        # Save as CSV
         csv_file = output_dir / f"{today}.csv"
         if final_data.get("items"):
             with open(csv_file, "w", newline="", encoding="utf-8") as f:
-                # Get field names from the first item
                 fieldnames = list(final_data["items"][0].keys())
                 writer = csv.DictWriter(f, fieldnames=fieldnames)
-
                 writer.writeheader()
                 writer.writerows(final_data["items"])
 
