@@ -1,13 +1,11 @@
 # Arkansas COSL Scraper
 
-This scraper extracts excess property data for all Arkansas counties from [cosl.org](https://www.cosl.org).
+This scraper extracts excess property data for all Arkansas counties from [cosl.org](https://www.cosl.org/Home/Excess/).
 
 ## Features
 
-- **Scrapes A–Z owner name index**: Systematically crawls the entire alphabetized database.
-- **Pagination**: Automatically iterates through all available pages per letter.
-- **Deep Scraping**: Fetches specific details from each individual "View" page.
-- **Data Extraction**:
+- **Excel Download**: Navigates to the COSL Excess List page and locates the downloadable Excel file via the `far fa-file-excel` icon. No A–Z pagination required.
+- **Data Extraction** (from Excel columns):
   - Owner Name
   - Parcel Number
   - County
@@ -15,6 +13,7 @@ This scraper extracts excess property data for all Arkansas counties from [cosl.
   - Legal Description
   - Owner Address
   - Deed & Deed Date
+  - **Foreclosure Type** *(new)*: `"Tax Lien"` if a lien holder name is present; `"Tax Sale"` otherwise.
 - **Incremental Storage**: Writes rows to `JSONL` format one-by-one to prevent data loss.
 - **Reliability**: Built-in retry logic to handle network fluctuations or site timeouts.
 
