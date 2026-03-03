@@ -52,3 +52,10 @@ build/
 
 # Website
 msedgedriver.exe
+
+# Local debugging artifacts
+/check_*.py
+/debug_*.py
+/inspect_*.py
+/test_*.py
+*.log
