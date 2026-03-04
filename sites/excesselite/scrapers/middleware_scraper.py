@@ -81,7 +81,9 @@ LEADS_CSV = "excesselite_leads.csv"
 SUBMITTED_JSON = "submitted.json"
 FAILED_JSON = "failed.json"
 DEFAULT_LOCK_FILE = os.path.join(LOGS_DIR, "excesselite_hourly.lock")
-DEFAULT_LOCK_TIMEOUT_SECONDS = int(os.getenv("EXCESSELITE_LOCK_TIMEOUT_SECONDS", "7200"))
+DEFAULT_LOCK_TIMEOUT_SECONDS = int(
+    os.getenv("EXCESSELITE_LOCK_TIMEOUT_SECONDS", "7200")
+)
 
 
 def _require_credentials() -> Tuple[str, str]:
@@ -368,7 +370,9 @@ class MiddlewareRunLock:
             if os.path.exists(self.lock_file_path):
                 os.remove(self.lock_file_path)
         except OSError as exc:
-            self.logger.warning("Failed to release middleware lock %s: %s", self.lock_file_path, exc)
+            self.logger.warning(
+                "Failed to release middleware lock %s: %s", self.lock_file_path, exc
+            )
         finally:
             self.acquired = False
 
@@ -885,7 +889,9 @@ class ExcessEliteMiddlewareScraper:
             autofilled_rows_count = 0
             for row in lead_rows:
                 dto = map_excesselite_row_to_create_lead_dto(row)
-                autofilled_fields = (dto.get("_meta") or {}).get("autofilled_fields", [])
+                autofilled_fields = (dto.get("_meta") or {}).get(
+                    "autofilled_fields", []
+                )
                 if autofilled_fields:
                     autofilled_rows_count += 1
                 mapped_entries.append(
@@ -921,7 +927,9 @@ class ExcessEliteMiddlewareScraper:
 
                 def _submit_one(entry: Dict, reason: str = "") -> None:
                     payload = {
-                        key: value for key, value in entry["dto"].items() if key != "_meta"
+                        key: value
+                        for key, value in entry["dto"].items()
+                        if key != "_meta"
                     }
                     result = client.send_one(payload)
                     if result["ok"]:
@@ -970,7 +978,10 @@ class ExcessEliteMiddlewareScraper:
                                 )
                             continue
 
-                        if batch_result["transport_error"] or batch_result["auth_error"]:
+                        if (
+                            batch_result["transport_error"]
+                            or batch_result["auth_error"]
+                        ):
                             raise RuntimeError(
                                 f"Backend batch submit failed status={batch_result['status_code']} error={batch_result['error']}"
                             )
@@ -1031,7 +1042,8 @@ class ExcessEliteMiddlewareScraper:
                         "county": item.get("county", ""),
                         "source": "intersection",
                         "lead_count": item.get("mortgage_lead_count", ""),
-                        "lead_link": item.get("mortgage_lead_link", "") or item.get("tax_lead_link", ""),
+                        "lead_link": item.get("mortgage_lead_link", "")
+                        or item.get("tax_lead_link", ""),
                     }
                 )
 
@@ -1074,14 +1086,18 @@ class ExcessEliteMiddlewareScraper:
                 state_name = (row.get("state") or "").strip()
                 if not state_name:
                     continue
-                intersection_by_state[state_name] = intersection_by_state.get(state_name, 0) + 1
+                intersection_by_state[state_name] = (
+                    intersection_by_state.get(state_name, 0) + 1
+                )
 
             lead_rows_by_state: Dict[str, int] = {}
             for row in lead_rows:
                 state_name = (row.get("state") or "").strip()
                 if not state_name:
                     continue
-                lead_rows_by_state[state_name] = lead_rows_by_state.get(state_name, 0) + 1
+                lead_rows_by_state[state_name] = (
+                    lead_rows_by_state.get(state_name, 0) + 1
+                )
 
             matched_states = metadata.get("matched_states", []) or []
             skipped_states = metadata.get("skipped_states", []) or []
