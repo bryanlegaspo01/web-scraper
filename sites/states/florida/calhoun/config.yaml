@@ -1,10 +1,7 @@
-county: calhoun
-url: https://calhounclerk.com/county-recorder/tax-deed-surplus/
-
-selenium:
-  headless: false
-  page_timeout: 30
-  popup_timeout: 5
-
-output:
-  format: json
+name: "Florida Calhoun Surplus"
+base_url: "https://calhounclerk.com/county-recorder/tax-deed-surplus/"
+output_path: "data/florida/calhoun/data.json"
+# Aggressive delays to avoid block
+min_delay: 5
+max_delay: 12
+stealth: true

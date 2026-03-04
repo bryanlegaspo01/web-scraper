@@ -1,61 +1,36 @@
 from bs4 import BeautifulSoup
-from core.base.parser import BaseParser
-from datetime import datetime, timezone
-import logging
 
 
-class CalhounParser(BaseParser):
-    def parse(self, html):
-        soup = BeautifulSoup(html, "html.parser")
-        records = []
+class CalhounParser:
+    @staticmethod
+    def parse_clerk_card(card_html):
+        soup = BeautifulSoup(card_html, "lxml")
+        data = {}
+        # Find all label/strong pairs
+        items = soup.find_all("div", tabindex="0")
+        for item in items:
+            label = item.find("label")
+            value = item.find("strong")
+            if label and value:
+                key = (
+                    label.get_text(strip=True)
+                    .replace("#", "No")
+                    .replace(" ", "_")
+                    .lower()
+                )
+                data[key] = value.get_text(strip=True)
+        return data
 
-        cards = soup.select(".grid.border")
-        logging.info(f"Found {len(cards)} records")
-
-        scraped_at = datetime.now(timezone.utc).isoformat()
-
-        for card in soup.select(".grid.border"):
-            record = {
-                "file_number": "",
-                "certificate_number": "",
-                "parcel_id": "",
-                "owner": "",
-                "sale_date": "",
-                "balance": "",
-                "unclaimed_date": "",
-                "appraiser_url": "",
-                "scraped_at": scraped_at,
-            }
-
-            for field in card.select("div[tabindex='0']"):
-                label = field.find("label")
-                value = field.find("strong")
-
-                if not label or not value:
-                    continue
-
-                label_text = label.text.lower()
-                v = value.text.strip()
-
-                if "file" in label_text:
-                    record["file_number"] = v
-                elif "cert" in label_text:
-                    record["certificate_number"] = v
-                elif "parcel" in label_text:
-                    record["parcel_id"] = v
-                elif "owner" in label_text:
-                    record["owner"] = v
-                elif "sale" in label_text:
-                    record["sale_date"] = v
-                elif "balance" in label_text:
-                    record["balance"] = v
-                elif "unclaimed" in label_text:
-                    record["unclaimed_date"] = v
-
-            link = card.find("a")
-            if link:
-                record["appraiser_url"] = link.get("href", "")
-
-            records.append(record)
-
-        return records
+    @staticmethod
+    def parse_beacon_summary(html):
+        soup = BeautifulSoup(html, "lxml")
+        info = {}
+        # Schneider Corp / Beacon usually uses this table class for summaries
+        rows = soup.select("table.tabular-data-two-column tr")
+        for row in rows:
+            th = row.find("th")
+            td = row.find("td")
+            if th and td:
+                key = "appraiser_" + th.get_text(strip=True).replace(" ", "_").lower()
+                info[key] = td.get_text(strip=True)
+        return info
