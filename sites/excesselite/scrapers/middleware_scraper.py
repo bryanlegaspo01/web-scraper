@@ -18,15 +18,28 @@ from urllib.parse import unquote, urljoin
 from playwright.sync_api import sync_playwright
 import yaml
 
-REPO_ROOT = Path(__file__).resolve().parents[3]
-if str(REPO_ROOT) not in sys.path:
-    sys.path.append(str(REPO_ROOT))
+try:
+    from core.backend.client import BackendClient
+    from sites.excesselite.mappers.surplus_api_mapper import (
+        build_dedupe_key,
+        map_excesselite_row_to_create_lead_dto,
+    )
+except ModuleNotFoundError:
+    REPO_ROOT = Path(__file__).resolve().parents[3]
+    if str(REPO_ROOT) not in sys.path:
+        sys.path.append(str(REPO_ROOT))
 
-from core.backend.client import BackendClient
-from sites.excesselite.mappers.surplus_api_mapper import (
-    build_dedupe_key,
-    map_excesselite_row_to_create_lead_dto,
-)
+    backend_client_module = importlib.import_module("core.backend.client")
+    mapper_module = importlib.import_module(
+        "sites.excesselite.mappers.surplus_api_mapper"
+    )
+    BackendClient = backend_client_module.BackendClient
+    build_dedupe_key = mapper_module.build_dedupe_key
+    map_excesselite_row_to_create_lead_dto = (
+        mapper_module.map_excesselite_row_to_create_lead_dto
+    )
+
+REPO_ROOT = Path(__file__).resolve().parents[3]
 
 try:
     from config import (
