@@ -18,4 +18,4 @@ COPY . .
 RUN mkdir -p /app/logs /app/data && chmod 755 /app/logs /app/data
 
 # Tell the container to run your FastAPI app
-CMD ["uvicorn", "api.main:app", "--host", "0.0.0.0", "--port", "8000"]
+CMD ["uvicorn", "api.main:app", "--host", "0.0.0.0", "--port", "8080"]
