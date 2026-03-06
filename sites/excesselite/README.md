@@ -47,6 +47,8 @@ Useful options:
 - `--headless` or `--no-headless`
 - `--output-dir <repo-root>/output/custom`
 - `--storage-state <repo-root>/output/excesselite_storage_state.json`
+- `--lock-file <repo-root>/logs/excesselite/excesselite_hourly.lock`
+- `--lock-timeout-seconds 7200`
 
 Example dry-run for one state:
 
@@ -125,3 +127,29 @@ python scrapers/mortgageLeadScraper.py --states Ohio,Georgia --no-headless
 ```
 
 Both standalone scripts continue to use Playwright and `SCRAPER_EMAIL` / `SCRAPER_PASSWORD`.
+
+## DigitalOcean schedule
+
+For App Platform scheduled jobs, run the repository helper:
+
+```bash
+bash scheduler/scripts/run_excesselite_hourly.sh ohio
+```
+
+Use one scheduled job per state in DigitalOcean. This command runs a single state, writes to state-scoped output (`output/excesselite/<state>`), uses a state lock file (`logs/excesselite/excesselite_<state>.lock`), and writes `STATE_RESULT` log lines.
+
+Per-state schedule: `0 * * * *` (UTC).
+
+All-states scheduled job command:
+
+```bash
+bash scheduler/scripts/run_excesselite_hourly.sh
+```
+
+All-states schedule: `0 0 */4 * *` (UTC). This mode uses `logs/excesselite/excesselite_hourly.lock` and `output/excesselite_storage_state.json`.
+
+Single-state ad-hoc run:
+
+```bash
+python run.py --state ohio --headless
+```

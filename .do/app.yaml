@@ -1,0 +1,1330 @@
+name: surplus-scraper
+region: nyc
+
+jobs:
+  - name: excesselite-alabama-hourly
+    environment_slug: python
+    github:
+      branch: main
+      deploy_on_push: false
+      repo: SURPL-GRP/surplus-scraper
+    source_dir: /
+    run_command: bash scheduler/scripts/run_excesselite_hourly.sh alabama
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-1gb
+    kind: SCHEDULED
+    schedule:
+      cron: "0 * * * *"
+      time_zone: UTC
+    envs:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+        scope: RUN_TIME
+      - key: SCRAPER_EMAIL
+        value: ${SCRAPER_EMAIL}
+        scope: RUN_TIME
+        type: SECRET
+      - key: SCRAPER_PASSWORD
+        value: ${SCRAPER_PASSWORD}
+        scope: RUN_TIME
+        type: SECRET
+  - name: excesselite-alaska-hourly
+    environment_slug: python
+    github:
+      branch: main
+      deploy_on_push: false
+      repo: SURPL-GRP/surplus-scraper
+    source_dir: /
+    run_command: bash scheduler/scripts/run_excesselite_hourly.sh alaska
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-1gb
+    kind: SCHEDULED
+    schedule:
+      cron: "0 * * * *"
+      time_zone: UTC
+    envs:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+        scope: RUN_TIME
+      - key: SCRAPER_EMAIL
+        value: ${SCRAPER_EMAIL}
+        scope: RUN_TIME
+        type: SECRET
+      - key: SCRAPER_PASSWORD
+        value: ${SCRAPER_PASSWORD}
+        scope: RUN_TIME
+        type: SECRET
+  - name: excesselite-colorado-hourly
+    environment_slug: python
+    github:
+      branch: main
+      deploy_on_push: false
+      repo: SURPL-GRP/surplus-scraper
+    source_dir: /
+    run_command: bash scheduler/scripts/run_excesselite_hourly.sh colorado
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-1gb
+    kind: SCHEDULED
+    schedule:
+      cron: "0 * * * *"
+      time_zone: UTC
+    envs:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+        scope: RUN_TIME
+      - key: SCRAPER_EMAIL
+        value: ${SCRAPER_EMAIL}
+        scope: RUN_TIME
+        type: SECRET
+      - key: SCRAPER_PASSWORD
+        value: ${SCRAPER_PASSWORD}
+        scope: RUN_TIME
+        type: SECRET
+  - name: excesselite-connecticut-hourly
+    environment_slug: python
+    github:
+      branch: main
+      deploy_on_push: false
+      repo: SURPL-GRP/surplus-scraper
+    source_dir: /
+    run_command: bash scheduler/scripts/run_excesselite_hourly.sh connecticut
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-1gb
+    kind: SCHEDULED
+    schedule:
+      cron: "0 * * * *"
+      time_zone: UTC
+    envs:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+        scope: RUN_TIME
+      - key: SCRAPER_EMAIL
+        value: ${SCRAPER_EMAIL}
+        scope: RUN_TIME
+        type: SECRET
+      - key: SCRAPER_PASSWORD
+        value: ${SCRAPER_PASSWORD}
+        scope: RUN_TIME
+        type: SECRET
+  - name: excesselite-delaware-hourly
+    environment_slug: python
+    github:
+      branch: main
+      deploy_on_push: false
+      repo: SURPL-GRP/surplus-scraper
+    source_dir: /
+    run_command: bash scheduler/scripts/run_excesselite_hourly.sh delaware
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-1gb
+    kind: SCHEDULED
+    schedule:
+      cron: "0 * * * *"
+      time_zone: UTC
+    envs:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+        scope: RUN_TIME
+      - key: SCRAPER_EMAIL
+        value: ${SCRAPER_EMAIL}
+        scope: RUN_TIME
+        type: SECRET
+      - key: SCRAPER_PASSWORD
+        value: ${SCRAPER_PASSWORD}
+        scope: RUN_TIME
+        type: SECRET
+  - name: excesselite-georgia-hourly
+    environment_slug: python
+    github:
+      branch: main
+      deploy_on_push: false
+      repo: SURPL-GRP/surplus-scraper
+    source_dir: /
+    run_command: bash scheduler/scripts/run_excesselite_hourly.sh georgia
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-1gb
+    kind: SCHEDULED
+    schedule:
+      cron: "0 * * * *"
+      time_zone: UTC
+    envs:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+        scope: RUN_TIME
+      - key: SCRAPER_EMAIL
+        value: ${SCRAPER_EMAIL}
+        scope: RUN_TIME
+        type: SECRET
+      - key: SCRAPER_PASSWORD
+        value: ${SCRAPER_PASSWORD}
+        scope: RUN_TIME
+        type: SECRET
+  - name: excesselite-hawaii-hourly
+    environment_slug: python
+    github:
+      branch: main
+      deploy_on_push: false
+      repo: SURPL-GRP/surplus-scraper
+    source_dir: /
+    run_command: bash scheduler/scripts/run_excesselite_hourly.sh hawaii
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-1gb
+    kind: SCHEDULED
+    schedule:
+      cron: "0 * * * *"
+      time_zone: UTC
+    envs:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+        scope: RUN_TIME
+      - key: SCRAPER_EMAIL
+        value: ${SCRAPER_EMAIL}
+        scope: RUN_TIME
+        type: SECRET
+      - key: SCRAPER_PASSWORD
+        value: ${SCRAPER_PASSWORD}
+        scope: RUN_TIME
+        type: SECRET
+  - name: excesselite-idaho-hourly
+    environment_slug: python
+    github:
+      branch: main
+      deploy_on_push: false
+      repo: SURPL-GRP/surplus-scraper
+    source_dir: /
+    run_command: bash scheduler/scripts/run_excesselite_hourly.sh idaho
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-1gb
+    kind: SCHEDULED
+    schedule:
+      cron: "0 * * * *"
+      time_zone: UTC
+    envs:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+        scope: RUN_TIME
+      - key: SCRAPER_EMAIL
+        value: ${SCRAPER_EMAIL}
+        scope: RUN_TIME
+        type: SECRET
+      - key: SCRAPER_PASSWORD
+        value: ${SCRAPER_PASSWORD}
+        scope: RUN_TIME
+        type: SECRET
+  - name: excesselite-illinois-hourly
+    environment_slug: python
+    github:
+      branch: main
+      deploy_on_push: false
+      repo: SURPL-GRP/surplus-scraper
+    source_dir: /
+    run_command: bash scheduler/scripts/run_excesselite_hourly.sh illinois
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-1gb
+    kind: SCHEDULED
+    schedule:
+      cron: "0 * * * *"
+      time_zone: UTC
+    envs:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+        scope: RUN_TIME
+      - key: SCRAPER_EMAIL
+        value: ${SCRAPER_EMAIL}
+        scope: RUN_TIME
+        type: SECRET
+      - key: SCRAPER_PASSWORD
+        value: ${SCRAPER_PASSWORD}
+        scope: RUN_TIME
+        type: SECRET
+  - name: excesselite-indiana-hourly
+    environment_slug: python
+    github:
+      branch: main
+      deploy_on_push: false
+      repo: SURPL-GRP/surplus-scraper
+    source_dir: /
+    run_command: bash scheduler/scripts/run_excesselite_hourly.sh indiana
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-1gb
+    kind: SCHEDULED
+    schedule:
+      cron: "0 * * * *"
+      time_zone: UTC
+    envs:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+        scope: RUN_TIME
+      - key: SCRAPER_EMAIL
+        value: ${SCRAPER_EMAIL}
+        scope: RUN_TIME
+        type: SECRET
+      - key: SCRAPER_PASSWORD
+        value: ${SCRAPER_PASSWORD}
+        scope: RUN_TIME
+        type: SECRET
+  - name: excesselite-iowa-hourly
+    environment_slug: python
+    github:
+      branch: main
+      deploy_on_push: false
+      repo: SURPL-GRP/surplus-scraper
+    source_dir: /
+    run_command: bash scheduler/scripts/run_excesselite_hourly.sh iowa
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-1gb
+    kind: SCHEDULED
+    schedule:
+      cron: "0 * * * *"
+      time_zone: UTC
+    envs:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+        scope: RUN_TIME
+      - key: SCRAPER_EMAIL
+        value: ${SCRAPER_EMAIL}
+        scope: RUN_TIME
+        type: SECRET
+      - key: SCRAPER_PASSWORD
+        value: ${SCRAPER_PASSWORD}
+        scope: RUN_TIME
+        type: SECRET
+  - name: excesselite-kansas-hourly
+    environment_slug: python
+    github:
+      branch: main
+      deploy_on_push: false
+      repo: SURPL-GRP/surplus-scraper
+    source_dir: /
+    run_command: bash scheduler/scripts/run_excesselite_hourly.sh kansas
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-1gb
+    kind: SCHEDULED
+    schedule:
+      cron: "0 * * * *"
+      time_zone: UTC
+    envs:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+        scope: RUN_TIME
+      - key: SCRAPER_EMAIL
+        value: ${SCRAPER_EMAIL}
+        scope: RUN_TIME
+        type: SECRET
+      - key: SCRAPER_PASSWORD
+        value: ${SCRAPER_PASSWORD}
+        scope: RUN_TIME
+        type: SECRET
+  - name: excesselite-kentucky-hourly
+    environment_slug: python
+    github:
+      branch: main
+      deploy_on_push: false
+      repo: SURPL-GRP/surplus-scraper
+    source_dir: /
+    run_command: bash scheduler/scripts/run_excesselite_hourly.sh kentucky
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-1gb
+    kind: SCHEDULED
+    schedule:
+      cron: "0 * * * *"
+      time_zone: UTC
+    envs:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+        scope: RUN_TIME
+      - key: SCRAPER_EMAIL
+        value: ${SCRAPER_EMAIL}
+        scope: RUN_TIME
+        type: SECRET
+      - key: SCRAPER_PASSWORD
+        value: ${SCRAPER_PASSWORD}
+        scope: RUN_TIME
+        type: SECRET
+  - name: excesselite-louisiana-hourly
+    environment_slug: python
+    github:
+      branch: main
+      deploy_on_push: false
+      repo: SURPL-GRP/surplus-scraper
+    source_dir: /
+    run_command: bash scheduler/scripts/run_excesselite_hourly.sh louisiana
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-1gb
+    kind: SCHEDULED
+    schedule:
+      cron: "0 * * * *"
+      time_zone: UTC
+    envs:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+        scope: RUN_TIME
+      - key: SCRAPER_EMAIL
+        value: ${SCRAPER_EMAIL}
+        scope: RUN_TIME
+        type: SECRET
+      - key: SCRAPER_PASSWORD
+        value: ${SCRAPER_PASSWORD}
+        scope: RUN_TIME
+        type: SECRET
+  - name: excesselite-maine-hourly
+    environment_slug: python
+    github:
+      branch: main
+      deploy_on_push: false
+      repo: SURPL-GRP/surplus-scraper
+    source_dir: /
+    run_command: bash scheduler/scripts/run_excesselite_hourly.sh maine
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-1gb
+    kind: SCHEDULED
+    schedule:
+      cron: "0 * * * *"
+      time_zone: UTC
+    envs:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+        scope: RUN_TIME
+      - key: SCRAPER_EMAIL
+        value: ${SCRAPER_EMAIL}
+        scope: RUN_TIME
+        type: SECRET
+      - key: SCRAPER_PASSWORD
+        value: ${SCRAPER_PASSWORD}
+        scope: RUN_TIME
+        type: SECRET
+  - name: excesselite-massachusetts-hourly
+    environment_slug: python
+    github:
+      branch: main
+      deploy_on_push: false
+      repo: SURPL-GRP/surplus-scraper
+    source_dir: /
+    run_command: bash scheduler/scripts/run_excesselite_hourly.sh massachusetts
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-1gb
+    kind: SCHEDULED
+    schedule:
+      cron: "0 * * * *"
+      time_zone: UTC
+    envs:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+        scope: RUN_TIME
+      - key: SCRAPER_EMAIL
+        value: ${SCRAPER_EMAIL}
+        scope: RUN_TIME
+        type: SECRET
+      - key: SCRAPER_PASSWORD
+        value: ${SCRAPER_PASSWORD}
+        scope: RUN_TIME
+        type: SECRET
+  - name: excesselite-michigan-hourly
+    environment_slug: python
+    github:
+      branch: main
+      deploy_on_push: false
+      repo: SURPL-GRP/surplus-scraper
+    source_dir: /
+    run_command: bash scheduler/scripts/run_excesselite_hourly.sh michigan
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-1gb
+    kind: SCHEDULED
+    schedule:
+      cron: "0 * * * *"
+      time_zone: UTC
+    envs:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+        scope: RUN_TIME
+      - key: SCRAPER_EMAIL
+        value: ${SCRAPER_EMAIL}
+        scope: RUN_TIME
+        type: SECRET
+      - key: SCRAPER_PASSWORD
+        value: ${SCRAPER_PASSWORD}
+        scope: RUN_TIME
+        type: SECRET
+  - name: excesselite-minnesota-hourly
+    environment_slug: python
+    github:
+      branch: main
+      deploy_on_push: false
+      repo: SURPL-GRP/surplus-scraper
+    source_dir: /
+    run_command: bash scheduler/scripts/run_excesselite_hourly.sh minnesota
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-1gb
+    kind: SCHEDULED
+    schedule:
+      cron: "0 * * * *"
+      time_zone: UTC
+    envs:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+        scope: RUN_TIME
+      - key: SCRAPER_EMAIL
+        value: ${SCRAPER_EMAIL}
+        scope: RUN_TIME
+        type: SECRET
+      - key: SCRAPER_PASSWORD
+        value: ${SCRAPER_PASSWORD}
+        scope: RUN_TIME
+        type: SECRET
+  - name: excesselite-mississippi-hourly
+    environment_slug: python
+    github:
+      branch: main
+      deploy_on_push: false
+      repo: SURPL-GRP/surplus-scraper
+    source_dir: /
+    run_command: bash scheduler/scripts/run_excesselite_hourly.sh mississippi
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-1gb
+    kind: SCHEDULED
+    schedule:
+      cron: "0 * * * *"
+      time_zone: UTC
+    envs:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+        scope: RUN_TIME
+      - key: SCRAPER_EMAIL
+        value: ${SCRAPER_EMAIL}
+        scope: RUN_TIME
+        type: SECRET
+      - key: SCRAPER_PASSWORD
+        value: ${SCRAPER_PASSWORD}
+        scope: RUN_TIME
+        type: SECRET
+  - name: excesselite-missouri-hourly
+    environment_slug: python
+    github:
+      branch: main
+      deploy_on_push: false
+      repo: SURPL-GRP/surplus-scraper
+    source_dir: /
+    run_command: bash scheduler/scripts/run_excesselite_hourly.sh missouri
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-1gb
+    kind: SCHEDULED
+    schedule:
+      cron: "0 * * * *"
+      time_zone: UTC
+    envs:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+        scope: RUN_TIME
+      - key: SCRAPER_EMAIL
+        value: ${SCRAPER_EMAIL}
+        scope: RUN_TIME
+        type: SECRET
+      - key: SCRAPER_PASSWORD
+        value: ${SCRAPER_PASSWORD}
+        scope: RUN_TIME
+        type: SECRET
+  - name: excesselite-montana-hourly
+    environment_slug: python
+    github:
+      branch: main
+      deploy_on_push: false
+      repo: SURPL-GRP/surplus-scraper
+    source_dir: /
+    run_command: bash scheduler/scripts/run_excesselite_hourly.sh montana
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-1gb
+    kind: SCHEDULED
+    schedule:
+      cron: "0 * * * *"
+      time_zone: UTC
+    envs:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+        scope: RUN_TIME
+      - key: SCRAPER_EMAIL
+        value: ${SCRAPER_EMAIL}
+        scope: RUN_TIME
+        type: SECRET
+      - key: SCRAPER_PASSWORD
+        value: ${SCRAPER_PASSWORD}
+        scope: RUN_TIME
+        type: SECRET
+  - name: excesselite-nebraska-hourly
+    environment_slug: python
+    github:
+      branch: main
+      deploy_on_push: false
+      repo: SURPL-GRP/surplus-scraper
+    source_dir: /
+    run_command: bash scheduler/scripts/run_excesselite_hourly.sh nebraska
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-1gb
+    kind: SCHEDULED
+    schedule:
+      cron: "0 * * * *"
+      time_zone: UTC
+    envs:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+        scope: RUN_TIME
+      - key: SCRAPER_EMAIL
+        value: ${SCRAPER_EMAIL}
+        scope: RUN_TIME
+        type: SECRET
+      - key: SCRAPER_PASSWORD
+        value: ${SCRAPER_PASSWORD}
+        scope: RUN_TIME
+        type: SECRET
+  - name: excesselite-new-hampshire-hourly
+    environment_slug: python
+    github:
+      branch: main
+      deploy_on_push: false
+      repo: SURPL-GRP/surplus-scraper
+    source_dir: /
+    run_command: bash scheduler/scripts/run_excesselite_hourly.sh "new hampshire"
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-1gb
+    kind: SCHEDULED
+    schedule:
+      cron: "0 * * * *"
+      time_zone: UTC
+    envs:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+        scope: RUN_TIME
+      - key: SCRAPER_EMAIL
+        value: ${SCRAPER_EMAIL}
+        scope: RUN_TIME
+        type: SECRET
+      - key: SCRAPER_PASSWORD
+        value: ${SCRAPER_PASSWORD}
+        scope: RUN_TIME
+        type: SECRET
+  - name: excesselite-new-jersey-hourly
+    environment_slug: python
+    github:
+      branch: main
+      deploy_on_push: false
+      repo: SURPL-GRP/surplus-scraper
+    source_dir: /
+    run_command: bash scheduler/scripts/run_excesselite_hourly.sh "new jersey"
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-1gb
+    kind: SCHEDULED
+    schedule:
+      cron: "0 * * * *"
+      time_zone: UTC
+    envs:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+        scope: RUN_TIME
+      - key: SCRAPER_EMAIL
+        value: ${SCRAPER_EMAIL}
+        scope: RUN_TIME
+        type: SECRET
+      - key: SCRAPER_PASSWORD
+        value: ${SCRAPER_PASSWORD}
+        scope: RUN_TIME
+        type: SECRET
+  - name: excesselite-new-mexico-hourly
+    environment_slug: python
+    github:
+      branch: main
+      deploy_on_push: false
+      repo: SURPL-GRP/surplus-scraper
+    source_dir: /
+    run_command: bash scheduler/scripts/run_excesselite_hourly.sh "new mexico"
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-1gb
+    kind: SCHEDULED
+    schedule:
+      cron: "0 * * * *"
+      time_zone: UTC
+    envs:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+        scope: RUN_TIME
+      - key: SCRAPER_EMAIL
+        value: ${SCRAPER_EMAIL}
+        scope: RUN_TIME
+        type: SECRET
+      - key: SCRAPER_PASSWORD
+        value: ${SCRAPER_PASSWORD}
+        scope: RUN_TIME
+        type: SECRET
+  - name: excesselite-new-york-hourly
+    environment_slug: python
+    github:
+      branch: main
+      deploy_on_push: false
+      repo: SURPL-GRP/surplus-scraper
+    source_dir: /
+    run_command: bash scheduler/scripts/run_excesselite_hourly.sh "new york"
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-1gb
+    kind: SCHEDULED
+    schedule:
+      cron: "0 * * * *"
+      time_zone: UTC
+    envs:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+        scope: RUN_TIME
+      - key: SCRAPER_EMAIL
+        value: ${SCRAPER_EMAIL}
+        scope: RUN_TIME
+        type: SECRET
+      - key: SCRAPER_PASSWORD
+        value: ${SCRAPER_PASSWORD}
+        scope: RUN_TIME
+        type: SECRET
+  - name: excesselite-north-carolina-hourly
+    environment_slug: python
+    github:
+      branch: main
+      deploy_on_push: false
+      repo: SURPL-GRP/surplus-scraper
+    source_dir: /
+    run_command: bash scheduler/scripts/run_excesselite_hourly.sh "north carolina"
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-1gb
+    kind: SCHEDULED
+    schedule:
+      cron: "0 * * * *"
+      time_zone: UTC
+    envs:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+        scope: RUN_TIME
+      - key: SCRAPER_EMAIL
+        value: ${SCRAPER_EMAIL}
+        scope: RUN_TIME
+        type: SECRET
+      - key: SCRAPER_PASSWORD
+        value: ${SCRAPER_PASSWORD}
+        scope: RUN_TIME
+        type: SECRET
+  - name: excesselite-north-dakota-hourly
+    environment_slug: python
+    github:
+      branch: main
+      deploy_on_push: false
+      repo: SURPL-GRP/surplus-scraper
+    source_dir: /
+    run_command: bash scheduler/scripts/run_excesselite_hourly.sh "north dakota"
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-1gb
+    kind: SCHEDULED
+    schedule:
+      cron: "0 * * * *"
+      time_zone: UTC
+    envs:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+        scope: RUN_TIME
+      - key: SCRAPER_EMAIL
+        value: ${SCRAPER_EMAIL}
+        scope: RUN_TIME
+        type: SECRET
+      - key: SCRAPER_PASSWORD
+        value: ${SCRAPER_PASSWORD}
+        scope: RUN_TIME
+        type: SECRET
+  - name: excesselite-oklahoma-hourly
+    environment_slug: python
+    github:
+      branch: main
+      deploy_on_push: false
+      repo: SURPL-GRP/surplus-scraper
+    source_dir: /
+    run_command: bash scheduler/scripts/run_excesselite_hourly.sh oklahoma
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-1gb
+    kind: SCHEDULED
+    schedule:
+      cron: "0 * * * *"
+      time_zone: UTC
+    envs:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+        scope: RUN_TIME
+      - key: SCRAPER_EMAIL
+        value: ${SCRAPER_EMAIL}
+        scope: RUN_TIME
+        type: SECRET
+      - key: SCRAPER_PASSWORD
+        value: ${SCRAPER_PASSWORD}
+        scope: RUN_TIME
+        type: SECRET
+  - name: excesselite-oregon-hourly
+    environment_slug: python
+    github:
+      branch: main
+      deploy_on_push: false
+      repo: SURPL-GRP/surplus-scraper
+    source_dir: /
+    run_command: bash scheduler/scripts/run_excesselite_hourly.sh oregon
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-1gb
+    kind: SCHEDULED
+    schedule:
+      cron: "0 * * * *"
+      time_zone: UTC
+    envs:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+        scope: RUN_TIME
+      - key: SCRAPER_EMAIL
+        value: ${SCRAPER_EMAIL}
+        scope: RUN_TIME
+        type: SECRET
+      - key: SCRAPER_PASSWORD
+        value: ${SCRAPER_PASSWORD}
+        scope: RUN_TIME
+        type: SECRET
+  - name: excesselite-pennsylvania-hourly
+    environment_slug: python
+    github:
+      branch: main
+      deploy_on_push: false
+      repo: SURPL-GRP/surplus-scraper
+    source_dir: /
+    run_command: bash scheduler/scripts/run_excesselite_hourly.sh pennsylvania
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-1gb
+    kind: SCHEDULED
+    schedule:
+      cron: "0 * * * *"
+      time_zone: UTC
+    envs:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+        scope: RUN_TIME
+      - key: SCRAPER_EMAIL
+        value: ${SCRAPER_EMAIL}
+        scope: RUN_TIME
+        type: SECRET
+      - key: SCRAPER_PASSWORD
+        value: ${SCRAPER_PASSWORD}
+        scope: RUN_TIME
+        type: SECRET
+  - name: excesselite-rhode-island-hourly
+    environment_slug: python
+    github:
+      branch: main
+      deploy_on_push: false
+      repo: SURPL-GRP/surplus-scraper
+    source_dir: /
+    run_command: bash scheduler/scripts/run_excesselite_hourly.sh "rhode island"
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-1gb
+    kind: SCHEDULED
+    schedule:
+      cron: "0 * * * *"
+      time_zone: UTC
+    envs:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+        scope: RUN_TIME
+      - key: SCRAPER_EMAIL
+        value: ${SCRAPER_EMAIL}
+        scope: RUN_TIME
+        type: SECRET
+      - key: SCRAPER_PASSWORD
+        value: ${SCRAPER_PASSWORD}
+        scope: RUN_TIME
+        type: SECRET
+  - name: excesselite-south-carolina-hourly
+    environment_slug: python
+    github:
+      branch: main
+      deploy_on_push: false
+      repo: SURPL-GRP/surplus-scraper
+    source_dir: /
+    run_command: bash scheduler/scripts/run_excesselite_hourly.sh "south carolina"
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-1gb
+    kind: SCHEDULED
+    schedule:
+      cron: "0 * * * *"
+      time_zone: UTC
+    envs:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+        scope: RUN_TIME
+      - key: SCRAPER_EMAIL
+        value: ${SCRAPER_EMAIL}
+        scope: RUN_TIME
+        type: SECRET
+      - key: SCRAPER_PASSWORD
+        value: ${SCRAPER_PASSWORD}
+        scope: RUN_TIME
+        type: SECRET
+  - name: excesselite-south-dakota-hourly
+    environment_slug: python
+    github:
+      branch: main
+      deploy_on_push: false
+      repo: SURPL-GRP/surplus-scraper
+    source_dir: /
+    run_command: bash scheduler/scripts/run_excesselite_hourly.sh "south dakota"
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-1gb
+    kind: SCHEDULED
+    schedule:
+      cron: "0 * * * *"
+      time_zone: UTC
+    envs:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+        scope: RUN_TIME
+      - key: SCRAPER_EMAIL
+        value: ${SCRAPER_EMAIL}
+        scope: RUN_TIME
+        type: SECRET
+      - key: SCRAPER_PASSWORD
+        value: ${SCRAPER_PASSWORD}
+        scope: RUN_TIME
+        type: SECRET
+  - name: excesselite-tennessee-hourly
+    environment_slug: python
+    github:
+      branch: main
+      deploy_on_push: false
+      repo: SURPL-GRP/surplus-scraper
+    source_dir: /
+    run_command: bash scheduler/scripts/run_excesselite_hourly.sh tennessee
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-1gb
+    kind: SCHEDULED
+    schedule:
+      cron: "0 * * * *"
+      time_zone: UTC
+    envs:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+        scope: RUN_TIME
+      - key: SCRAPER_EMAIL
+        value: ${SCRAPER_EMAIL}
+        scope: RUN_TIME
+        type: SECRET
+      - key: SCRAPER_PASSWORD
+        value: ${SCRAPER_PASSWORD}
+        scope: RUN_TIME
+        type: SECRET
+  - name: excesselite-texas-hourly
+    environment_slug: python
+    github:
+      branch: main
+      deploy_on_push: false
+      repo: SURPL-GRP/surplus-scraper
+    source_dir: /
+    run_command: bash scheduler/scripts/run_excesselite_hourly.sh texas
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-1gb
+    kind: SCHEDULED
+    schedule:
+      cron: "0 * * * *"
+      time_zone: UTC
+    envs:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+        scope: RUN_TIME
+      - key: SCRAPER_EMAIL
+        value: ${SCRAPER_EMAIL}
+        scope: RUN_TIME
+        type: SECRET
+      - key: SCRAPER_PASSWORD
+        value: ${SCRAPER_PASSWORD}
+        scope: RUN_TIME
+        type: SECRET
+  - name: excesselite-utah-hourly
+    environment_slug: python
+    github:
+      branch: main
+      deploy_on_push: false
+      repo: SURPL-GRP/surplus-scraper
+    source_dir: /
+    run_command: bash scheduler/scripts/run_excesselite_hourly.sh utah
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-1gb
+    kind: SCHEDULED
+    schedule:
+      cron: "0 * * * *"
+      time_zone: UTC
+    envs:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+        scope: RUN_TIME
+      - key: SCRAPER_EMAIL
+        value: ${SCRAPER_EMAIL}
+        scope: RUN_TIME
+        type: SECRET
+      - key: SCRAPER_PASSWORD
+        value: ${SCRAPER_PASSWORD}
+        scope: RUN_TIME
+        type: SECRET
+  - name: excesselite-vermont-hourly
+    environment_slug: python
+    github:
+      branch: main
+      deploy_on_push: false
+      repo: SURPL-GRP/surplus-scraper
+    source_dir: /
+    run_command: bash scheduler/scripts/run_excesselite_hourly.sh vermont
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-1gb
+    kind: SCHEDULED
+    schedule:
+      cron: "0 * * * *"
+      time_zone: UTC
+    envs:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+        scope: RUN_TIME
+      - key: SCRAPER_EMAIL
+        value: ${SCRAPER_EMAIL}
+        scope: RUN_TIME
+        type: SECRET
+      - key: SCRAPER_PASSWORD
+        value: ${SCRAPER_PASSWORD}
+        scope: RUN_TIME
+        type: SECRET
+  - name: excesselite-virginia-hourly
+    environment_slug: python
+    github:
+      branch: main
+      deploy_on_push: false
+      repo: SURPL-GRP/surplus-scraper
+    source_dir: /
+    run_command: bash scheduler/scripts/run_excesselite_hourly.sh virginia
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-1gb
+    kind: SCHEDULED
+    schedule:
+      cron: "0 * * * *"
+      time_zone: UTC
+    envs:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+        scope: RUN_TIME
+      - key: SCRAPER_EMAIL
+        value: ${SCRAPER_EMAIL}
+        scope: RUN_TIME
+        type: SECRET
+      - key: SCRAPER_PASSWORD
+        value: ${SCRAPER_PASSWORD}
+        scope: RUN_TIME
+        type: SECRET
+  - name: excesselite-washington-hourly
+    environment_slug: python
+    github:
+      branch: main
+      deploy_on_push: false
+      repo: SURPL-GRP/surplus-scraper
+    source_dir: /
+    run_command: bash scheduler/scripts/run_excesselite_hourly.sh washington
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-1gb
+    kind: SCHEDULED
+    schedule:
+      cron: "0 * * * *"
+      time_zone: UTC
+    envs:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+        scope: RUN_TIME
+      - key: SCRAPER_EMAIL
+        value: ${SCRAPER_EMAIL}
+        scope: RUN_TIME
+        type: SECRET
+      - key: SCRAPER_PASSWORD
+        value: ${SCRAPER_PASSWORD}
+        scope: RUN_TIME
+        type: SECRET
+  - name: excesselite-west-virginia-hourly
+    environment_slug: python
+    github:
+      branch: main
+      deploy_on_push: false
+      repo: SURPL-GRP/surplus-scraper
+    source_dir: /
+    run_command: bash scheduler/scripts/run_excesselite_hourly.sh "west virginia"
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-1gb
+    kind: SCHEDULED
+    schedule:
+      cron: "0 * * * *"
+      time_zone: UTC
+    envs:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+        scope: RUN_TIME
+      - key: SCRAPER_EMAIL
+        value: ${SCRAPER_EMAIL}
+        scope: RUN_TIME
+        type: SECRET
+      - key: SCRAPER_PASSWORD
+        value: ${SCRAPER_PASSWORD}
+        scope: RUN_TIME
+        type: SECRET
+  - name: excesselite-wisconsin-hourly
+    environment_slug: python
+    github:
+      branch: main
+      deploy_on_push: false
+      repo: SURPL-GRP/surplus-scraper
+    source_dir: /
+    run_command: bash scheduler/scripts/run_excesselite_hourly.sh wisconsin
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-1gb
+    kind: SCHEDULED
+    schedule:
+      cron: "0 * * * *"
+      time_zone: UTC
+    envs:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+        scope: RUN_TIME
+      - key: SCRAPER_EMAIL
+        value: ${SCRAPER_EMAIL}
+        scope: RUN_TIME
+        type: SECRET
+      - key: SCRAPER_PASSWORD
+        value: ${SCRAPER_PASSWORD}
+        scope: RUN_TIME
+        type: SECRET
+  - name: excesselite-wyoming-hourly
+    environment_slug: python
+    github:
+      branch: main
+      deploy_on_push: false
+      repo: SURPL-GRP/surplus-scraper
+    source_dir: /
+    run_command: bash scheduler/scripts/run_excesselite_hourly.sh wyoming
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-1gb
+    kind: SCHEDULED
+    schedule:
+      cron: "0 * * * *"
+      time_zone: UTC
+    envs:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+        scope: RUN_TIME
+      - key: SCRAPER_EMAIL
+        value: ${SCRAPER_EMAIL}
+        scope: RUN_TIME
+        type: SECRET
+      - key: SCRAPER_PASSWORD
+        value: ${SCRAPER_PASSWORD}
+        scope: RUN_TIME
+        type: SECRET
+  - name: excesselite-arizona-hourly
+    environment_slug: python
+    github:
+      branch: main
+      deploy_on_push: false
+      repo: SURPL-GRP/surplus-scraper
+    source_dir: /
+    run_command: bash scheduler/scripts/run_excesselite_hourly.sh arizona
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-1gb
+    kind: SCHEDULED
+    schedule:
+      cron: "0 * * * *"
+      time_zone: UTC
+    envs:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+        scope: RUN_TIME
+      - key: SCRAPER_EMAIL
+        value: ${SCRAPER_EMAIL}
+        scope: RUN_TIME
+        type: SECRET
+      - key: SCRAPER_PASSWORD
+        value: ${SCRAPER_PASSWORD}
+        scope: RUN_TIME
+        type: SECRET
+  - name: excesselite-arkansas-hourly
+    environment_slug: python
+    github:
+      branch: main
+      deploy_on_push: false
+      repo: SURPL-GRP/surplus-scraper
+    source_dir: /
+    run_command: bash scheduler/scripts/run_excesselite_hourly.sh arkansas
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-1gb
+    kind: SCHEDULED
+    schedule:
+      cron: "0 * * * *"
+      time_zone: UTC
+    envs:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+        scope: RUN_TIME
+      - key: SCRAPER_EMAIL
+        value: ${SCRAPER_EMAIL}
+        scope: RUN_TIME
+        type: SECRET
+      - key: SCRAPER_PASSWORD
+        value: ${SCRAPER_PASSWORD}
+        scope: RUN_TIME
+        type: SECRET
+  - name: excesselite-california-hourly
+    environment_slug: python
+    github:
+      branch: main
+      deploy_on_push: false
+      repo: SURPL-GRP/surplus-scraper
+    source_dir: /
+    run_command: bash scheduler/scripts/run_excesselite_hourly.sh california
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-1gb
+    kind: SCHEDULED
+    schedule:
+      cron: "0 * * * *"
+      time_zone: UTC
+    envs:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+        scope: RUN_TIME
+      - key: SCRAPER_EMAIL
+        value: ${SCRAPER_EMAIL}
+        scope: RUN_TIME
+        type: SECRET
+      - key: SCRAPER_PASSWORD
+        value: ${SCRAPER_PASSWORD}
+        scope: RUN_TIME
+        type: SECRET
+  - name: excesselite-florida-hourly
+    environment_slug: python
+    github:
+      branch: main
+      deploy_on_push: false
+      repo: SURPL-GRP/surplus-scraper
+    source_dir: /
+    run_command: bash scheduler/scripts/run_excesselite_hourly.sh florida
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-1gb
+    kind: SCHEDULED
+    schedule:
+      cron: "0 * * * *"
+      time_zone: UTC
+    envs:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+        scope: RUN_TIME
+      - key: SCRAPER_EMAIL
+        value: ${SCRAPER_EMAIL}
+        scope: RUN_TIME
+        type: SECRET
+      - key: SCRAPER_PASSWORD
+        value: ${SCRAPER_PASSWORD}
+        scope: RUN_TIME
+        type: SECRET
+  - name: excesselite-maryland-hourly
+    environment_slug: python
+    github:
+      branch: main
+      deploy_on_push: false
+      repo: SURPL-GRP/surplus-scraper
+    source_dir: /
+    run_command: bash scheduler/scripts/run_excesselite_hourly.sh maryland
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-1gb
+    kind: SCHEDULED
+    schedule:
+      cron: "0 * * * *"
+      time_zone: UTC
+    envs:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+        scope: RUN_TIME
+      - key: SCRAPER_EMAIL
+        value: ${SCRAPER_EMAIL}
+        scope: RUN_TIME
+        type: SECRET
+      - key: SCRAPER_PASSWORD
+        value: ${SCRAPER_PASSWORD}
+        scope: RUN_TIME
+        type: SECRET
+  - name: excesselite-nevada-hourly
+    environment_slug: python
+    github:
+      branch: main
+      deploy_on_push: false
+      repo: SURPL-GRP/surplus-scraper
+    source_dir: /
+    run_command: bash scheduler/scripts/run_excesselite_hourly.sh nevada
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-1gb
+    kind: SCHEDULED
+    schedule:
+      cron: "0 * * * *"
+      time_zone: UTC
+    envs:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+        scope: RUN_TIME
+      - key: SCRAPER_EMAIL
+        value: ${SCRAPER_EMAIL}
+        scope: RUN_TIME
+        type: SECRET
+      - key: SCRAPER_PASSWORD
+        value: ${SCRAPER_PASSWORD}
+        scope: RUN_TIME
+        type: SECRET
+  - name: excesselite-ohio-hourly
+    environment_slug: python
+    github:
+      branch: main
+      deploy_on_push: false
+      repo: SURPL-GRP/surplus-scraper
+    source_dir: /
+    run_command: bash scheduler/scripts/run_excesselite_hourly.sh ohio
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-1gb
+    kind: SCHEDULED
+    schedule:
+      cron: "0 * * * *"
+      time_zone: UTC
+    envs:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+        scope: RUN_TIME
+      - key: SCRAPER_EMAIL
+        value: ${SCRAPER_EMAIL}
+        scope: RUN_TIME
+        type: SECRET
+      - key: SCRAPER_PASSWORD
+        value: ${SCRAPER_PASSWORD}
+        scope: RUN_TIME
+        type: SECRET
+  - name: excesselite-all-states
+    environment_slug: python
+    github:
+      branch: main
+      deploy_on_push: false
+      repo: SURPL-GRP/surplus-scraper
+    source_dir: /
+    run_command: bash scheduler/scripts/run_excesselite_hourly.sh
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-1gb
+    kind: SCHEDULED
+    schedule:
+      cron: "0 0 */4 * *"
+      time_zone: UTC
+    envs:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+        scope: RUN_TIME
+      - key: SCRAPER_EMAIL
+        value: ${SCRAPER_EMAIL}
+        scope: RUN_TIME
+        type: SECRET
+      - key: SCRAPER_PASSWORD
+        value: ${SCRAPER_PASSWORD}
+        scope: RUN_TIME
+        type: SECRET

@@ -1,5 +1,37 @@
 # Cron-like job configuration
 jobs:
+  - name: excesselite_alabama_hourly
+    command: "bash scheduler/scripts/run_excesselite_hourly.sh alabama"
+    schedule: "0 * * * *"  # hourly UTC
+
+  - name: excesselite_arizona_hourly
+    command: "bash scheduler/scripts/run_excesselite_hourly.sh arizona"
+    schedule: "0 * * * *"  # hourly UTC
+
+  - name: excesselite_arkansas_hourly
+    command: "bash scheduler/scripts/run_excesselite_hourly.sh arkansas"
+    schedule: "0 * * * *"  # hourly UTC
+
+  - name: excesselite_california_hourly
+    command: "bash scheduler/scripts/run_excesselite_hourly.sh california"
+    schedule: "0 * * * *"  # hourly UTC
+
+  - name: excesselite_florida_hourly
+    command: "bash scheduler/scripts/run_excesselite_hourly.sh florida"
+    schedule: "0 * * * *"  # hourly UTC
+
+  - name: excesselite_maryland_hourly
+    command: "bash scheduler/scripts/run_excesselite_hourly.sh maryland"
+    schedule: "0 * * * *"  # hourly UTC
+
+  - name: excesselite_nevada_hourly
+    command: "bash scheduler/scripts/run_excesselite_hourly.sh nevada"
+    schedule: "0 * * * *"  # hourly UTC
+
+  - name: excesselite_ohio_hourly
+    command: "bash scheduler/scripts/run_excesselite_hourly.sh ohio"
+    schedule: "0 * * * *"  # hourly UTC
+
   - name: california_all
     sites:
       - california/los_angeles
