@@ -1,6 +1,7 @@
 """Logging setup"""
 
 import logging
+import os
 
 
 def get_logger(name, log_file=None):
@@ -24,9 +25,13 @@ def get_logger(name, log_file=None):
 
     # File handler (optional)
     if log_file:
-        fh = logging.FileHandler(log_file)
-        fh.setLevel(logging.INFO)
-        fh.setFormatter(formatter)
-        logger.addHandler(fh)
+        try:
+            os.makedirs(os.path.dirname(log_file), exist_ok=True)
+            fh = logging.FileHandler(log_file)
+            fh.setLevel(logging.INFO)
+            fh.setFormatter(formatter)
+            logger.addHandler(fh)
+        except OSError as e:
+            logger.warning("Could not create log file %s: %s", log_file, e)
 
     return logger
