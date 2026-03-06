@@ -20,5 +20,4 @@ class JobStatusResponse(BaseModel):
     created_at: datetime
     updated_at: datetime
 
-    class Config:
-        allow_population_by_field_name = True
+    model_config = {"populate_by_name": True}

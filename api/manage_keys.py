@@ -1,5 +1,5 @@
 import argparse
-from key_store import generate_api_key, revoke_api_key
+from .key_store import generate_api_key, revoke_api_key
 from core.logger import get_logger
 
 logger = get_logger(__name__, log_file="logs/keys.log")
