@@ -4,7 +4,7 @@ from .webhooks import send_webhook
 from core.logger import get_logger
 from datetime import datetime
 
-SCRAPER_TIMEOUT = 600  # 10 minutes
+SCRAPER_TIMEOUT = 1800  # 30 minutes
 logger = get_logger(__name__, log_file="logs/api.log")
 
 

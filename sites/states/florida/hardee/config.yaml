@@ -1,0 +1,17 @@
+site:
+  name: Hardee County
+  state: florida
+  county: hardee
+  url: https://www.hardeeclerk.com/departments/tax-deeds/tax-deed-sales/
+  enabled: true
+
+# Add this section to align with the new core structure
+browser:
+  engine: playwright
+  headless: false
+  timeout: 60
+
+scraping:
+  wait_timeout: 20
+  page_load_timeout: 30
+  retry_attempts: 3
