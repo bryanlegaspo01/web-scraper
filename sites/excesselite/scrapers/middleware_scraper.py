@@ -14,6 +14,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Dict, List, Optional, Set, Tuple
 from urllib.parse import unquote, urljoin
+from memory_profiler import profile
 
 from playwright.sync_api import sync_playwright
 import yaml
@@ -64,7 +65,7 @@ except (ModuleNotFoundError, ImportError):
     BASE_URL = local_config.BASE_URL
     DEFAULT_TIMEOUT = local_config.DEFAULT_TIMEOUT
     EMAIL = local_config.EMAIL
-    LOGIN_URL = local_config.LOGIN_URL
+    LOGIN_URL = local_   g.LOGIN_URL
     LOGS_DIR = local_config.LOGS_DIR
     OUTPUT_DIR = local_config.OUTPUT_DIR
     PASSWORD = local_config.PASSWORD
@@ -1775,7 +1776,7 @@ def parse_args():
     )
     return parser.parse_args()
 
-
+@profile
 def main():
     args = parse_args()
     scraper = ExcessEliteMiddlewareScraper(
